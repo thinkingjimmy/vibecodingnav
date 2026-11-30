@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "11-30",
+    kind: "board",
+    source: "convex.dev / theslopindex.com",
+    text: tx(
+      "**Convex 124 题与 Slop**：先核对哈希，仍是 124 题、2026-11-18 16:28:13 SGT。有指南 27 行，无指南 28 行。有指南 Argon 与没有模型页的 Neon 精确值都是 0.9879032258064516（显示 98.79），并列第 1，来源 Argon 在前。这是重跑，不是把 99.19 收成一位小数。Fable 有指南显示 92.2，第 10。无指南第 1 是 GPT-6.2 Astra，精确值 0.9133064516129032（显示 91.33）。Fable 无指南显示 90.32，第 4。112 题归档未改。Slop 70 行重算，捕获时间 Mon, 30 Nov 2026 01:04:45 GMT，2,808 票。机械文件仍是 full-merged-v6。第 1 仍是 DeepSeek V4.1 Flash，来源 24.30。Particle 1 第 19，来源 34.45，没有模型页。WebDev 公开页仍是 Cloudflare 403，159 行快照未改。",
+      "**Convex 124 tasks and Slop**: the hash was checked first. It is still 124 tasks, minted 2026-11-18 16:28:13 SGT. With Guidelines has 27 rows and No Guidelines has 28. With Guidelines, Argon and Neon, which has no model page, are both exactly 0.9879032258064516 (display 98.79) and share #1, with Argon first. That is a rerun, not one-decimal rounding of 99.19. With Guidelines, Fable displays 92.2 at #10. No Guidelines #1 is GPT-6.2 Astra at exactly 0.9133064516129032 (display 91.33). No Guidelines Fable displays 90.32 at #4. The 112-task archive was not changed. The Slop Index recomputed all 70 rows, captured Mon, 30 Nov 2026 01:04:45 GMT, at 2,808 votes. The mechanical file is still full-merged-v6. #1 is still DeepSeek V4.1 Flash at source 24.30. Particle 1 is #19 at source 34.45 and has no model page. The WebDev page is still Cloudflare 403, so the 159-row snapshot was not changed.",
+    ),
+  },
+  {
     date: "11-27",
     kind: "board",
     source: "developer.android.com / theslopindex.com",
