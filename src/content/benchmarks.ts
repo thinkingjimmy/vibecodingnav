@@ -72,34 +72,67 @@ const androidArchived: BenchmarkVersion = {
 const frontiercodeCurrent: BenchmarkVersion = {
   id: "2.0",
   label: tx("2.0", "2.0"),
-  asOf: "2026-10-27",
+  asOf: "2026-12-01",
   current: true,
   aliases: ["2", "frontiercode-2-0"],
   table: "frontiercode",
-  trackedCount: 102,
+  trackedCount: 144,
   measures: tx(
     "通用可合并性：维护者会不会合并这份 PR。2.0 为 132 题套件。任务由维护者编写，用单元测试、评分细则与验证器打分。不公平的联网使用会被清零。在本站作为 general 榜，同时出现在 Web 前端、Android 与 CLI / DevOps 场景。",
     "General mergeability: would the maintainer actually merge this PR? 2.0 is a 132-task suite. Maintainer-crafted tasks, graded by unit tests, rubrics, and verifiers. Runs flagged for unfair internet use are zeroed. On this site it is a general board and appears in the Web frontend, Android, and CLI / DevOps scenarios.",
   ),
   method: tx(
-    "Cognition 的 FrontierCode 2.0（当前修订）。公开页默认 Main 集；本站按「All reasoning levels」收录全部（模型 × 推理档）行，不截断。名次 # 按该模型在 Main 上最高分推理档排序。完整 JSON 含 Obsidian 3（公开 HTML 表省略该行）；本站按完整 JSON 收录。Score 是 rubric 加权聚合；Pass rate、Flag rate、Cost / rollout、Output tokens 与来源列一致。",
-    "Cognition's FrontierCode 2.0 (current revision). The public page defaults to the Main set; this site imports every (model × reasoning effort) row from All reasoning levels, untruncated. The # column ranks models by their best Main effort. The complete JSON includes Obsidian 3 (omitted from the public HTML table); this site keeps the complete JSON. Score is the weighted rubric aggregate; Pass rate, Flag rate, Cost / rollout, and Output tokens match the source columns.",
+    "Cognition 的 FrontierCode 2.0，当前 Main 集。公开 data.json 的 subsets.main 是 132。本站按全部推理档收录 144 行，不截断。名次 # 按该模型在 Main 上最高分推理档排序。页面分数是一位小数。Score、Pass rate、Flag rate、Cost / rollout、Output tokens 与来源列一致。",
+    "Cognition's FrontierCode 2.0, current Main set. The public data.json sets subsets.main to 132. This site imports all 144 reasoning-effort rows, untruncated. The # column ranks models by their best Main effort. The page shows one decimal. Score, Pass rate, Flag rate, Cost / rollout, and Output tokens match the source columns.",
   ),
   scoreMeaning: tx(
     "百分比是可合并性 Score（越高越好）。不公平联网被标记的 run 记 0。综合分按通过率口径：相对榜首比值归一化。",
     "The percent is the mergeability Score (higher is better). Runs flagged for unfair internet use score 0. Composite treats it as a rate board: ratio to the leader.",
   ),
   caveats: tx(
-    "Main 与 Extended 是两套任务集；本站只收录默认 Main。公开 HTML 榜省略 Obsidian 3，完整 data.json 以 Obsidian 3 high ~46.8% 居首，其次 Claude Opus 5.5 max ~45.5%。SWE-* / Beam / Obsidian / Inkling / Mistral 等没有站内模型页时只保留来源名。1.1 仍完整保留为历史版本。",
-    "Main and Extended are separate task sets; this page keeps the default Main board only. The public HTML table omits Obsidian 3; the complete data.json leads with Obsidian 3 high ~46.8%, then Claude Opus 5.5 max ~45.5%. Rows such as SWE-* / Beam / Obsidian / Inkling / Mistral without a model page keep the source label only. Version 1.1 stays complete as an archived revision.",
+    "本站只收录默认 Main。2026-12-01 的 data.json 以 Claude Fable 5.2 xhigh 50.2% 居首（精确值 0.5018），Claude Opus 5.5 max 47.3%（精确值 0.4734）。页面 changelog 写 2026-10-27 起这是 132 题套件，2026-11-11 全部结果因扫描器更新而重算。2026-10-28 的 102 行快照单独可选，不和今天的分数相减。今天没有的模型，包括那份快照里的 Obsidian 3，不是 0 分。SWE-*、Beam、Inkling、Mistral、Neon、Hydrogen、GPT-6.2 Astra、GPT-6.2 Sol 没有模型页。1.1 仍完整保留。",
+    "This page keeps the default Main board only. The 2026-12-01 data.json leads with Claude Fable 5.2 xhigh at 50.2% (exact 0.5018), then Claude Opus 5.5 max at 47.3% (exact 0.4734). The page changelog says the 132-task suite has been current since 2026-10-27, and that all results were rescored on 2026-11-11 after the scanner change. The 2026-10-28 snapshot of 102 rows stays selectable and is not subtracted from today's scores. A model absent today, including Obsidian 3 from that snapshot, is not a zero. SWE-*, Beam, Inkling, Mistral, Neon, Hydrogen, GPT-6.2 Astra, and GPT-6.2 Sol have no model page. Version 1.1 stays complete.",
   ),
   updateCadence: tx(
-    "修订 2.0 为当前版本（changelog 2026-10-27）。本页于 2026-10-28 从 https://cognition.com/data/frontier-code-2.0/data.json 同步 102 行（26 个模型的全部推理档）。旧 frontiercode-leaderboard/data.json 仍只有 v1/v1_1，不作当前源。",
-    "Revision 2.0 is current (changelog 2026-10-27). This page synced 102 rows (all reasoning levels for 26 models) from https://cognition.com/data/frontier-code-2.0/data.json on 2026-10-28. The older frontiercode-leaderboard/data.json still only has v1/v1_1 and is not treated as current.",
+    "2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 同步。响应 Last-Modified 是 Tue, 01 Dec 2026 00:49:20 GMT。subsets.main 是 132。36 个模型、144 行。页面日期仍标 Nov 24, 2026。旧 frontiercode-leaderboard/data.json 今天是 404。",
+    "Synced on 2026-12-01 from https://cognition.com/data/frontier-code-2.0/data.json. The response Last-Modified is Tue, 01 Dec 2026 00:49:20 GMT. subsets.main is 132. 36 models, 144 rows. The page date still reads Nov 24, 2026. The older frontiercode-leaderboard/data.json returns 404 today.",
   ),
   links: [
     { label: "cognition.com/frontiercode", href: "https://cognition.com/frontiercode" },
     { label: "cognition.com/blog/frontier-code-2.0", href: "https://cognition.com/blog/frontier-code-2.0" },
+    { label: "data/frontier-code-2.0/data.json", href: "https://cognition.com/data/frontier-code-2.0/data.json" },
+  ],
+};
+
+const frontiercodeOct: BenchmarkVersion = {
+  id: "2026-10-28",
+  label: tx("10-28", "10-28"),
+  asOf: "2026-10-28",
+  archived: true,
+  table: "frontiercode",
+  trackedCount: 102,
+  measures: tx(
+    "2026-10-28 抓到的 FrontierCode 2.0 快照，102 行、26 个模型。不和 2026-12-01 的 Main 分数相减。",
+    "The FrontierCode 2.0 snapshot fetched on 2026-10-28: 102 rows, 26 models. It is not subtracted from the 2026-12-01 Main scores.",
+  ),
+  method: tx(
+    "当时的完整 data.json。名次按该模型最高分推理档。Obsidian 3 high 是 46.8%。",
+    "The complete data.json from that fetch. Rank is the model's best reasoning effort. Obsidian 3 high is 46.8%.",
+  ),
+  scoreMeaning: tx(
+    "百分比是当时的可合并性 Score。不拿到今天的 132 题 Main 上比较。",
+    "The percent is that fetch's mergeability Score. It is not compared with today's 132-task Main set.",
+  ),
+  caveats: tx(
+    "这是历史快照。公开页没有把这份快照写成 100 题。今天没有的模型不是 0 分，也不从这里补行。",
+    "This is a historical snapshot. The public page does not describe this snapshot as 100 tasks. A model absent today is not a zero, and its row is not copied forward from here.",
+  ),
+  updateCadence: tx(
+    "2026-10-28 从 frontier-code-2.0/data.json 同步，现作为可选历史版本保留。",
+    "Synced from frontier-code-2.0/data.json on 2026-10-28 and kept as a selectable archive.",
+  ),
+  links: [
+    { label: "cognition.com/frontiercode", href: "https://cognition.com/frontiercode" },
     { label: "data/frontier-code-2.0/data.json", href: "https://cognition.com/data/frontier-code-2.0/data.json" },
   ],
 };
@@ -263,9 +296,9 @@ export const benchmarks: Benchmark[] = [
     shortName: "Slop Index",
     scoreUnit: "",
     compositeKind: "rate",
-    asOf: "2026-11-30",
-    votes: "2,808",
-    trackedCount: 70,
+    asOf: "2026-12-01",
+    votes: "2,872",
+    trackedCount: 87,
     table: "score",
     domain: tx("文档与文案", "Docs and copy"),
     measures: tx(
@@ -273,20 +306,20 @@ export const benchmarks: Benchmark[] = [
       "How chatbot-like a model's writing is across email, blog/essays, tweets, and Discord chat. Higher scores mean less chatbot-like writing.",
     ),
     method: tx(
-      "Slashy 的 The Slop Index。对 70 个前沿模型在 4 个领域、112 个场景上各采多样本，对照 2022 年前真人写作基线。综合分为现场盲测竞技场（40%）加上简洁、模板化、节奏、AI 套话四条机械轴（各 15%）。来源榜 Slop Score 0–100，越高越渣，#1 最渣；本站已反转为最少 slop 为 #1，分数用 100 − 页面四舍五入后的 Slop Score。开放数据在 GitHub。",
-      "Slashy's The Slop Index. Seventy frontier models, 112 scenarios in four domains, compared with pre-2022 human writing. The blend is a live blind arena (40%) plus conciseness, templating, rhythm, and AI tells (15% each). The source Slop Score is 0–100, higher = worse, #1 = sloppiest; this site inverts so least slop is #1 and stores 100 − the page-rounded Slop Score. Open data is on GitHub.",
+      "Slashy 的 The Slop Index。当前机械文件是 full-merged-v8，87 个模型、96,955 条生成，4 个领域、112 个场景，对照 2022 年前真人写作基线。综合分仍是现场盲测竞技场（40%）加上简洁、模板化、节奏、AI 套话四条机械轴（各 15%）。机械轴在文件里的全部模型上做 min-max。来源榜 Slop Score 0–100，越高越渣；本站已反转为最少 slop 为 #1，分数仍是 100 − 页面 Math.round 后的整数。开放数据在 GitHub。",
+      "Slashy's The Slop Index. The mechanical file is now full-merged-v8: 87 models, 96,955 generations, 112 scenarios in four domains, compared with pre-2022 human writing. The blend is still a live blind arena (40%) plus conciseness, templating, rhythm, and AI tells (15% each). Mechanical axes are min-max normalized across every model in the file. The source Slop Score is 0–100, higher = worse; this site inverts so least slop is #1 and still stores 100 − the page's Math.round integer. Open data is on GitHub.",
     ),
     scoreMeaning: tx(
       "本站分数 = 100 − 来源 Slop Score，越高越像真人。来源榜把最高 slop 排第 1；这里已反转，最少 slop 为第 1。综合分按通过率比值相对榜首归一化。",
       "This site's score is 100 − the source Slop Score; higher is more human-like. The source ranks the highest slop as #1; ranks here are inverted so least slop is #1. Composite uses the pass-rate ratio to the leader.",
     ),
     caveats: tx(
-      "竞技场票数仍在累计，前排会随新票小幅换位。差零点几个来源分不是换了一位冠军，也没有因此把接近的分数并成并列。机械轴相对本榜内模型归一化。这张榜不衡量代码或界面质量。",
-      "Arena votes are still accumulating, so the front can swap on a small margin. A few tenths of a source point is not a new champion, and close scores are not forced into a tie. Mechanical axes are normalized within this board. It does not measure code or UI quality.",
+      "v8 把模型从 70 扩到 87，机械轴重新做 min-max。和公开 full-merged-v6 文件逐项对照，原来 70 个模型的机械轴数值没有变。综合分移动是归一化集合变了，加上现场票，不是这些模型的机械分变差。页面默认隐藏 superseded_by 的旧版本；分数仍按全部 87 个模型计算。本站保留全部 87 行。这张榜不衡量代码或界面质量。",
+      "v8 grows the set from 70 models to 87 and redoes the min-max. Checked against the public full-merged-v6 file, the original 70 models' mechanical axis values are unchanged. A composite move is the new normalization set plus live votes, not those models' mechanical scores getting worse. The page hides superseded_by rows by default; the score is still computed across all 87. This site keeps all 87 rows. It does not measure code or UI quality.",
     ),
     updateCadence: tx(
-      "来源 https://theslopindex.com/leaderboard 。2026-11-30 重算。机械文件仍是 /bench.json 的 full-merged-v6（70 个模型、77,943 条生成，etag 与 Last-Modified 都和 11-27 相同，Last-Modified 仍是 Fri, 27 Nov 2026 00:55:07 GMT）。人群 Elo 来自页面使用的 /api/leaderboard?mode=v1&domain=all。该接口没有 Last-Modified，本次响应 Date 是 Mon, 30 Nov 2026 01:04:45 GMT，2,808 票，70 行都有 Elo。页面用 Math.round。本站分数仍是 100 − 该整数。第 1 仍是 DeepSeek V4.1 Flash，来源从 25.70 到 24.30，页面 24，本站 76。没有模型页的 Muse Ember 仍是第 2，来源 26.87。没有模型页的 Mercury 2.5 第 7，来源 29.75。没有模型页的 Particle 1 第 19，来源 34.45。GPT-6 Astra Pro 第 21，仍不在前 20。",
-      "Source https://theslopindex.com/leaderboard . Recomputed 2026-11-30. The mechanical file is still /bench.json run full-merged-v6 (70 models, 77,943 generations). The etag and Last-Modified are the same as Nov 27; Last-Modified is still Fri, 27 Nov 2026 00:55:07 GMT. Crowd Elo comes from the page's /api/leaderboard?mode=v1&domain=all. That response has no Last-Modified. This fetch's Date header was Mon, 30 Nov 2026 01:04:45 GMT, at 2,808 votes, and all 70 rows have Elo. The page uses Math.round. This site still stores 100 − that integer. #1 is still DeepSeek V4.1 Flash. Its source score moved from 25.70 to 24.30, page 24, this site 76. Muse Ember, which has no model page, is still #2 at source 26.87. Mercury 2.5, which has no model page, is #7 at source 29.75. Particle 1, which has no model page, is #19 at source 34.45. GPT-6 Astra Pro is #21, still outside the top 20.",
+      "来源 https://theslopindex.com/leaderboard 。2026-12-01 重算。机械文件是 /bench.json 的 full-merged-v8（87 个模型、96,955 条生成）。响应 Last-Modified 是 Mon, 30 Nov 2026 23:55:00 GMT，etag 已变。权重仍是 40/15/15/15/15，页面仍用 Math.round，本站分数仍是 100 − 该整数。和公开 full-merged-v6（70 个模型、77,943 条生成）对照，这 70 个模型的机械轴数值全部相同。人群 Elo 的响应 Date 是 Tue, 01 Dec 2026 01:09:59 GMT，2,872 票，87 行都有 Elo。全表第 1 是没有模型页的 Muse Ember，来源 25.15，页面 25，本站 75，人群 Elo 1639。DeepSeek V4.1 Flash 是第 2，来源 26.52，页面 27，本站 73，人群 Elo 1580。它的机械轴没变；名次移动来自 87 模型重新归一化，以及 Ember 的现场票。页面默认会把它藏起来，因为 superseded_by 指向 deepseek-v4.1-flash-1017。本站仍保留这一行。",
+      "Source https://theslopindex.com/leaderboard . Recomputed 2026-12-01. The mechanical file is /bench.json run full-merged-v8 (87 models, 96,955 generations). Last-Modified is Mon, 30 Nov 2026 23:55:00 GMT, and the etag changed. Weights are still 40/15/15/15/15. The page still uses Math.round. This site still stores 100 − that integer. Against the public full-merged-v6 file (70 models, 77,943 generations), those 70 models' mechanical axis values are identical. Crowd Elo's Date header was Tue, 01 Dec 2026 01:09:59 GMT, at 2,872 votes, and all 87 rows have Elo. On the full table #1 is Muse Ember, which has no model page, at source 25.15, page 25, this site 75, crowd Elo 1639. DeepSeek V4.1 Flash is #2 at source 26.52, page 27, this site 73, crowd Elo 1580. Its mechanical axes did not change. The rank move is the 87-model renormalization plus Ember's live votes. The page hides it by default because superseded_by points at deepseek-v4.1-flash-1017. This site keeps the row.",
     ),
     links: [
       { label: "theslopindex.com/leaderboard", href: "https://theslopindex.com/leaderboard" },
@@ -442,8 +475,8 @@ export const benchmarks: Benchmark[] = [
     shortName: "Convex",
     scoreUnit: "%",
     compositeKind: "rate",
-    asOf: "2026-11-30",
-    trackedCount: 28,
+    asOf: "2026-12-01",
+    trackedCount: 30,
     kind: "framework",
     version: "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     domain: tx("框架官方评测", "Framework eval"),
@@ -466,8 +499,8 @@ export const benchmarks: Benchmark[] = [
       "Convex writes the tasks and grades them. The current default is 124 tasks, hash 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453, minted 2026-11-18 16:28:13 SGT. No Guidelines and With Guidelines are compared only inside the same version. A model absent from the 124-task board is waiting for a rerun. It was not removed and it is not a zero. The 112-task results stay on the archived version and are not subtracted from 124-task scores. The public With Guidelines category has no experiment field; experiment=with_guidelines still returns a server error.",
     ),
     updateCadence: tx(
-      "2026-11-30 先核对版本再抓取。公开客户端的 With Guidelines 仍然没有 experiment 字段；experiment=with_guidelines 和 experiment=null 仍是服务器错误。空参数是有指南，experiment=no_guidelines 是无指南。当前仍是 124 题，哈希 32c305f6…，发布时间仍是 2026-11-18 16:28:13 SGT。有指南 27 行，无指南 28 行。有指南 Argon 与没有模型页的 Neon 精确值都是 0.9879032258064516（显示 98.79，各 2 次，最近一次都是 2026-11-27 12:07 UTC），并列第 1，来源 Argon 在前。这是重跑，不是把上一轮的 0.9919354838709677（显示 99.19）收成一位小数。Fable 有指南精确值 0.9220430107526881（显示 92.2，3 次，最近一次 2026-11-28 00:10:50 UTC），第 10。无指南第 1 是 GPT-6.2 Astra，精确值 0.9133064516129032（显示 91.33，4 次），单独第 1。Fable 无指南精确值 0.9032258064516130（显示 90.32，3 次，最近一次 2026-11-28 00:10:53 UTC），第 4。Opus 无指南是 0.9032258064516129，显示也是 90.32，但精确值更低，所以是第 5，不是并列。112 题归档没有重写，无指南仍是 2026-11-12。这次没有导入网页列。",
-      "Fetched on 2026-11-30 after checking the version. The public With Guidelines category still has no experiment field. experiment=with_guidelines and experiment=null still return a server error. An empty query is With Guidelines, and experiment=no_guidelines is No Guidelines. It is still 124 tasks, hash 32c305f6…, minted 2026-11-18 16:28:13 SGT. With Guidelines has 27 rows and No Guidelines has 28. With Guidelines, Argon and Neon, which has no model page, are both exactly 0.9879032258064516 (display 98.79, 2 runs each, latest 2026-11-27 12:07 UTC) and share #1, with Argon first. That is a rerun, not one-decimal rounding of the previous 0.9919354838709677 (display 99.19). With Guidelines, Fable is exactly 0.9220430107526881 (display 92.2, 3 runs, latest 2026-11-28 00:10:50 UTC) at #10. No Guidelines #1 is GPT-6.2 Astra at exactly 0.9133064516129032 (display 91.33, 4 runs), alone. No Guidelines Fable is exactly 0.9032258064516130 (display 90.32, 3 runs, latest 2026-11-28 00:10:53 UTC) at #4. Opus without guidelines is 0.9032258064516129. It also displays 90.32, but the exact value is lower, so it is #5, not a tie. The 112-task archive was not rewritten, and its No Guidelines column is still 2026-11-12. The web column was not imported.",
+      "2026-12-01 先核对版本再抓取。公开客户端的 With Guidelines 仍然没有 experiment 字段；experiment=with_guidelines 和 experiment=null 仍是服务器错误。空参数是有指南，experiment=no_guidelines 是无指南。当前仍是 124 题，哈希 32c305f6…，发布时间仍是 2026-11-18 16:28:13 SGT。有指南 30 行，无指南 30 行。有指南 Argon 精确值仍是 0.9879032258064516（显示 98.79，2 次，最近一次仍是 2026-11-27 12:07:10 UTC），现在单独第 1。Neon 重跑为 0.6774193548387096（显示 67.74，3 次，最近一次 2026-11-30 12:07:05 UTC），第 21。Step 5 Preview 是 0.6774193548387097，显示也是 67.74，但精确值更高，所以是第 20，不是并列。无指南第 1 是 GPT-6.1 Sol，精确值仍是 0.9072580645161290（显示 90.73，2 次，最近一次仍是 2026-11-28 08:05:52 UTC）。这不是 Sol 重跑。GPT-6.2 Astra 重跑为 0.7483870967741936（显示 74.84，5 次，最近一次 2026-11-30 04:06:18 UTC），第 11。GPT-6.1 Terra 两列都是 2026-12-01 的 1 次运行：有指南精确值 0.0806451612903226（显示 8.06），无指南 0.0322580645161290（显示 3.23）。行保留，不写成已经可比的正式成绩。112 题归档没有重写，无指南仍是 2026-11-12。这次没有导入网页列。",
+      "Fetched on 2026-12-01 after checking the version. The public With Guidelines category still has no experiment field. experiment=with_guidelines and experiment=null still return a server error. An empty query is With Guidelines, and experiment=no_guidelines is No Guidelines. It is still 124 tasks, hash 32c305f6…, minted 2026-11-18 16:28:13 SGT. With Guidelines has 30 rows and No Guidelines has 30. With Guidelines, Argon is still exactly 0.9879032258064516 (display 98.79, 2 runs, latest still 2026-11-27 12:07:10 UTC) and is now alone at #1. Neon reran to 0.6774193548387096 (display 67.74, 3 runs, latest 2026-11-30 12:07:05 UTC) at #21. Step 5 Preview is 0.6774193548387097. It also displays 67.74, but the exact value is higher, so it is #20, not a tie. No Guidelines #1 is GPT-6.1 Sol, still exactly 0.9072580645161290 (display 90.73, 2 runs, latest still 2026-11-28 08:05:52 UTC). That is not a Sol rerun. GPT-6.2 Astra reran to 0.7483870967741936 (display 74.84, 5 runs, latest 2026-11-30 04:06:18 UTC) at #11. GPT-6.1 Terra is one run on 2026-12-01 in both columns: With Guidelines is exactly 0.0806451612903226 (display 8.06), and No Guidelines is 0.0322580645161290 (display 3.23). The rows stay. They are not presented as a finished comparison. The 112-task archive was not rewritten, and its No Guidelines column is still 2026-11-12. The web column was not imported.",
     ),
     links: [
       { label: "convex.dev/evals", href: "https://www.convex.dev/evals" },
@@ -479,15 +512,15 @@ export const benchmarks: Benchmark[] = [
       {
         id: "124",
         label: tx("124 题", "124 tasks"),
-        asOf: "2026-11-30",
+        asOf: "2026-12-01",
         current: true,
         aliases: ["32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453"],
-        trackedCount: 28,
+        trackedCount: 30,
         measures: tx("当前版本，124 题。只收录已经在这一版重跑过的模型。", "Current version, 124 tasks. Only models already rerun on this version are listed."),
         method: tx("无指南是基线。有指南是同一 124 题版本的另一列。这次没有导入网页列。", "No Guidelines is the baseline. With Guidelines is another column on the same 124-task version. The web column was not imported this time."),
         scoreMeaning: tx("通过率保留两位小数。缺的一列是待重跑，不是 0。", "Pass rate kept to two decimals. A missing column is pending, not zero."),
-        caveats: tx("无指南 28 行，有指南 27 行。Gemini 4 Neon、GPT-6.2 Astra、GPT-6.2 Sol、Hy4 flash、Step 5 Preview、MiniMax M3.1 Flash 没有模型页。还没出现在 124 题里的模型，112 题成绩不搬进这张表，也不是 0 分。", "No Guidelines has 28 rows and With Guidelines has 27. Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol, Hy4 flash, Step 5 Preview, and MiniMax M3.1 Flash have no model page. A model that is still absent from the 124-task board does not have its 112-task score copied here, and it is not a zero."),
-        updateCadence: tx("2026-11-30 抓取。哈希未变，仍是 124 题，发布于 2026-11-18 16:28:13 SGT。这是同一版本上重跑出来的行，不是 112 题。", "Fetched 2026-11-30. The hash is unchanged. It is still 124 tasks, minted 2026-11-18 16:28:13 SGT. These are rerun rows on that same version, not the 112-task board."),
+        caveats: tx("无指南 30 行，有指南 30 行。Gemini 4 Neon、GPT-6.2 Astra、GPT-6.2 Sol、Hy4 flash、Step 5 Preview、MiniMax M3.1 Flash、Muse Ember 没有模型页。GPT-6.1 Terra 两列都是 2026-12-01 的 1 次运行，行保留，不把它写成已经可比的正式成绩，也不标成取消资格。还没出现在 124 题里的模型，112 题成绩不搬进这张表，也不是 0 分。", "No Guidelines has 30 rows and With Guidelines has 30. Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol, Hy4 flash, Step 5 Preview, MiniMax M3.1 Flash, and Muse Ember have no model page. GPT-6.1 Terra is one run on 2026-12-01 in both columns. The row stays. It is not presented as a finished comparison, and it is not marked disqualified. A model that is still absent from the 124-task board does not have its 112-task score copied here, and it is not a zero."),
+        updateCadence: tx("2026-12-01 抓取。哈希未变，仍是 124 题，发布于 2026-11-18 16:28:13 SGT。有指南 30 行，无指南 30 行。这是同一版本上的重跑和新行，不是 112 题。", "Fetched 2026-12-01. The hash is unchanged. It is still 124 tasks, minted 2026-11-18 16:28:13 SGT. With Guidelines has 30 rows and No Guidelines has 30. These are reruns and new rows on that same version, not the 112-task board."),
       },
       {
         id: "112",
@@ -551,7 +584,7 @@ export const benchmarks: Benchmark[] = [
     caveats: frontiercodeCurrent.caveats,
     updateCadence: frontiercodeCurrent.updateCadence,
     links: frontiercodeCurrent.links ?? [],
-    versions: [frontiercodeCurrent, frontiercodeArchived],
+    versions: [frontiercodeCurrent, frontiercodeOct, frontiercodeArchived],
   },
   {
     slug: "deepswe-v1-1",

@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-01",
+    kind: "board",
+    source: "cognition.com/frontiercode",
+    text: tx(
+      "**FrontierCode、Convex 与 Slop**：图生网页和 WebDev 公开页仍是 Cloudflare 403，快照未改。FrontierCode 当前 Main 是 132 题，144 行。Fable 5.2 xhigh 精确值 0.5018（页面 50.2%），第 1。Opus 5.5 max 精确值 0.4734（页面 47.3%），第 2。2026-10-28 的 102 行快照单独保留，不相减。Convex 仍是 124 题同一哈希。有指南、无指南都是 30 行。有指南 Argon 精确值仍是 0.9879032258064516，单独第 1。无指南第 1 是 GPT-6.1 Sol，精确值仍是 0.9072580645161290，不是重跑。Slop 换成 full-merged-v8，87 行，2,872 票。原来 70 个模型的机械轴没变。全表第 1 是没有模型页的 Muse Ember，来源 25.15。",
+      "**FrontierCode, Convex, and Slop**: the image-to-webdev and WebDev pages are still Cloudflare 403, so those snapshots were not changed. FrontierCode's current Main set is 132 tasks and 144 rows. Fable 5.2 xhigh is exactly 0.5018 (page 50.2%) at #1. Opus 5.5 max is exactly 0.4734 (page 47.3%) at #2. The 2026-10-28 snapshot of 102 rows stays separate and is not subtracted. Convex is still the same 124-task hash. Both columns have 30 rows. With Guidelines, Argon is still exactly 0.9879032258064516 and is alone at #1. No Guidelines #1 is GPT-6.1 Sol, still exactly 0.9072580645161290, not a rerun. Slop moved to full-merged-v8, 87 rows, 2,872 votes. The original 70 models' mechanical axes did not change. On the full table #1 is Muse Ember, which has no model page, at source 25.15.",
+    ),
+  },
+  {
     date: "11-30",
     kind: "board",
     source: "convex.dev / theslopindex.com",

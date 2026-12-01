@@ -13,7 +13,7 @@ test("chinese home shows the scenario boards", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "场景榜单" })).toBeVisible();
   await expect(page.locator("section", { has: page.getByRole("heading", { name: "场景榜单" }) }).locator("article")).toHaveCount(4);
   await expect(page.getByRole("link", { name: /写文档和文案/ })).toBeVisible();
-  await expect(page.locator("section", { has: page.getByRole("heading", { name: "场景榜单" }) }).locator("article").first().getByText("96").first()).toBeVisible();
+  await expect(page.locator("section", { has: page.getByRole("heading", { name: "场景榜单" }) }).locator("article").first().getByText("95").first()).toBeVisible();
   await expect(page.getByText("#1 · #1 · #1 · —")).toHaveCount(0);
   await expect(page.getByRole("link", { name: /查看更多/ }).first()).toBeVisible();
   await expect(page.getByText("查看完整榜单")).toHaveCount(0);
@@ -196,10 +196,14 @@ test("source board filter and header stay under the nav while scrolling", async 
   await expect(page.getByRole("columnheader", { name: "标记率" })).toBeVisible();
   await expect(page.getByRole("columnheader", { name: "单次成本" })).toBeVisible();
   await expect(page.getByRole("columnheader", { name: "输出 tokens" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Claude Fable 5\.2/ }).first()).toBeVisible();
+  await expect(page.getByText("50.2%").first()).toBeVisible();
+  await expect(page.getByRole("link", { name: /Claude Opus 5\.5/ }).first()).toBeVisible();
+  await expect(page.getByText("47.3%").first()).toBeVisible();
+  await page.getByRole("button", { name: "10-28" }).click();
+  await expect(page).toHaveURL(/v=2026-10-28/);
   await expect(page.getByText("Obsidian 3").first()).toBeVisible();
   await expect(page.getByText("46.8%").first()).toBeVisible();
-  await expect(page.getByRole("link", { name: /Claude Opus 5\.5/ }).first()).toBeVisible();
-  await expect(page.getByText("45.5%").first()).toBeVisible();
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   const navFc = await box("header.sticky");
   const headFc = await box("[data-board-head] th");
@@ -333,7 +337,7 @@ test("web scenario scoring modal and fused table sticky head", async ({ page }) 
   await expect(scoringDialog.getByText("综合分怎么算")).toBeVisible();
   await expect(scoringDialog.getByRole("heading", { name: "公式" })).toBeVisible();
   await expect(scoringDialog.getByRole("heading", { name: "一个例子" })).toBeVisible();
-  await expect(scoringDialog.getByText(/Claude Fable 5\.2 的综合分是 87/)).toBeVisible();
+  await expect(scoringDialog.getByText(/Claude Fable 5\.2 的综合分是 92/)).toBeVisible();
   await expect(scoringDialog.getByText(/拿下 LMArena WebDev 第 1/)).toBeVisible();
   await expect(scoringDialog.getByText("Esc 关闭")).toHaveCount(0);
   const scoringClose = scoringDialog.getByRole("button", { name: "关闭" });

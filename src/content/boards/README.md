@@ -6,22 +6,23 @@
 webdev.json: LMArena WebDev 159 行，2026-11-17 从 lmarena.ai/leaderboard/webdev 的公开榜解析（页面日期 2026-11-13，1,007,405 票）。158 行有正式名次。Claude Fable 5.2 xHigh 是正式第 1（1826，1,445 票）。新增正式行 qwen4-max-xhigh 第 6（1750，初步，1,814 票），无 modelSlug。gemini-4-hydrogen-high 现为第 11（1704，初步）。1 行 provisional=autoeval 仍是 Ernie 5.5 Flash Preview（1668，votes N/A，无 rank）。上一份的 glm-5v-turbo 这次没有出现。主榜 Cost/Task (P50) 列在可读抓取中为空，未入库。2026-11-25 和 2026-11-26 公开页都返回 Cloudflare 403，没有改分数、日期或 gemini-4-hydrogen-high；快照里没有 Neon，也没有写入新的 AutoEval 行
 convex-no.json: Convex 112 题 No Guidelines 的历史快照，44 行，2026-11-12，本轮未改。哈希 92a60e0bb2f156b5ac44e6ea3f5d03a91deb434b9d002d14819d1fc2b6e35cdb
 convex-with.json: Convex 112 题 With Guidelines 的历史快照，2026-11-18，本轮未改。不和 124 题混表
-convex-124-no.json: 当前 124 题 No Guidelines，2026-11-30 抓取，哈希未变，28 行。GPT-6.2 Astra 精确值 0.9133064516129032，单独第 1。Fable 5.2 精确值 0.9032258064516130，第 4。MiMo-V2.6-Flash 只在这一列。Gemini 4 Neon、GPT-6.2 Astra、GPT-6.2 Sol、Hy4 flash、Step 5 Preview、MiniMax M3.1 Flash 没有 modelSlug
-convex-124-with.json: 当前 124 题 With Guidelines，同一哈希，2026-11-30，27 行。Argon 与 Gemini 4 Neon 精确值都是 0.9879032258064516，并列第 1，来源 Argon 在前。Fable 5.2 精确值 0.9220430107526881，第 10。没有把 112 题旧行并进来
+convex-124-no.json: 当前 124 题 No Guidelines，2026-12-01 抓取，哈希未变，30 行。GPT-6.1 Sol 精确值仍是 0.9072580645161290，单独第 1，不是重跑。GPT-6.2 Astra 重跑为 0.7483870967741936，第 11。GPT-6.1 Terra 是 2026-12-01 的 1 次运行，精确值 0.0322580645161290。Muse Ember 没有 modelSlug
+convex-124-with.json: 当前 124 题 With Guidelines，同一哈希，2026-12-01，30 行。Argon 精确值仍是 0.9879032258064516，单独第 1，没有重跑。Neon 重跑为 0.6774193548387096，第 21。GPT-6.1 Terra 是 2026-12-01 的 1 次运行，精确值 0.0806451612903226。没有把 112 题旧行并进来
 image-to-webdev.json: LMArena Image-to-WebDev 66 行，2026-11-17 从 lmarena.ai/leaderboard/image-to-webdev 解析，榜单日期 2026-11-13，213,813 票。新增正式行 qwen4-max-xhigh 第 6（1674，初步），无 modelSlug。MiMo-V2.6-Flash 第 21。DeepSeek 20260910 第 13、20261017 第 14，两行分开。pareto 只属于帕累托页列出的 6 个模型；paretoTaskCost 是该页印出的单任务成本（Opus $7.48、Sonnet $2.35、GPT-6 Sol Max $1.93、Muse $1.19、DeepSeek 20260910 $0.06、MiMo $0.05）；paretoPrice 与 blend 仍是榜上 token 价的 (输入 + 3×输出) / 4，因为主榜没有单任务成本数值。上一份的 glm-5v-turbo 这次没有出现
 android-1.json: Android Bench 历史版本 1.0 的 32 行，基准 slug 是 android-bench。2026-11-09 与页面 August 11th 表逐格核对，32 行一致，未改
 android-long.json: Android Bench 当前版本 2.0 长程的 22 行。2026-11-27 从 developer.android.com/bench 解析，页面写 Latest results as of November 25th。Claude Fable 5.2（max）与 Claude Sonnet 5.5（max）都是 40.0，并列第 1，来源 Fable 在前。Gemini 4 Neon、Qwen4-Max、Gemini 4 Hydrogen、Inkling 2 Small 没有 modelSlug。1.0 未改
 terminal.json: Terminal-Bench 4.0 的 35 行 display
 sudo.json: sudo L7 公开主榜 25 行，2026-11-24 解析（页面 Last Published Fri Nov 20 2026 20:09:14 GMT，响应 Last-Modified Tue, 24 Nov 2026 00:26:30 GMT，不含 DAYJOB / GDP.xlsx）。CMS rank 全是 1。Qwen 4 Max 是 22.8%，第 12，没有 modelSlug，不并进 Qwen 3.8 Max。Hy4 Preview 仍是 15.6%，单独第 18
 deepswe.json: DeepSWE v1.1 的 28 行 Best 配置，2026-10-11 从 https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json 抓取（generated_at 2026-09-22）；每模型只保留 Pass@1 最高的一档推理配置
-frontiercode.json: FrontierCode 2.0 Main 的 102 行（26 模型 × 全部推理档），2026-10-28 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取；# 为最佳推理档名次；完整 JSON 含 Obsidian 3（公开 HTML 表省略）
+frontiercode.json: FrontierCode 2.0 当前 Main，2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取。subsets.main 是 132。36 个模型、144 行。Claude Fable 5.2 xhigh 精确值 0.5018，页面 50.2%。不和 10-28 快照相减
+frontiercode-2026-10-28.json: FrontierCode 2.0 的 2026-10-28 快照，102 行、26 个模型。Obsidian 3 high 46.8%。可选历史版本，不补进当前榜
 frontiercode-1.json: FrontierCode 1.1 Main 的 130 行归档，2026-10-13 从旧 data.json 的 v1_1 抓取
-slop-index.json: The Slop Index 70 行，2026-11-30 用 theslopindex.com/bench.json（full-merged-v6，70 个模型、77,943 条生成，etag 与 Last-Modified 仍是 Fri, 27 Nov 2026 00:55:07 GMT）和页面使用的 /api/leaderboard?mode=v1&domain=all 重算。响应 Date 为 Mon, 30 Nov 2026 01:04:45 GMT，2,808 票，70 行都有 Elo。页面整数是 Math.round。本站分数仍是 100 − 该整数。第 1 仍是 DeepSeek V4.1 Flash，来源 24.30。Particle 1 没有 modelSlug，第 19，来源 34.45、页面 34、本站 66
+slop-index.json: The Slop Index 87 行，2026-12-01 用 theslopindex.com/bench.json（full-merged-v8，87 个模型、96,955 条生成，Last-Modified Mon, 30 Nov 2026 23:55:00 GMT）和 /api/leaderboard?mode=v1&domain=all 重算。响应 Date 为 Tue, 01 Dec 2026 01:09:59 GMT，2,872 票。权重仍是 40/15/15/15/15，页面整数仍是 Math.round，本站分数仍是 100 − 该整数。和公开 full-merged-v6 对照，原来 70 个模型的机械轴数值没有变。全表第 1 是 Muse Ember，来源 25.15，没有 modelSlug。DeepSeek V4.1 Flash 第 2，来源 26.52
 eqbench-creative-writing.json: EQ-Bench Creative Writing v3 146 行，2026-10-29 从 eqbench.com/creative_writing.html 的 creative_writing.js（v=1.0.91）嵌入 CSV 抓取；主指标归一化 Elo（越高越好）
 
 这些文件是来源页的逐行副本。`results.ts` 只做模型页映射，不删行、不重排。框架评测的行写在 `results.ts`，不进这些 JSON。Slop Index 是唯一在入库前反转名次与分数方向的榜，说明写在基准与场景文案里。
 
-Android 的两份 JSON、FrontierCode 的两份 JSON 各自是同一个基准的两个版本，不是两个场景列。场景、首页和 90 天判断只用 `current`。ReactBench、Terminal-Bench、Convex 仍是单条 `version` 字符串，没有第二份可核对的原榜，所以不拆成 `versions`。
+Android 的两份 JSON、FrontierCode 的三份 JSON 各自是同一个基准的不同版本，不是两个场景列。场景、首页和 90 天判断只用 `current`。ReactBench、Terminal-Bench、Convex 仍是单条 `version` 字符串，没有第二份可核对的原榜，所以不拆成 `versions`。
 
 ## 融合表的模型对齐
 

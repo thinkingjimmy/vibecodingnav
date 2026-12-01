@@ -9,6 +9,7 @@ import android1 from "./boards/android-1.json";
 import androidLong from "./boards/android-long.json";
 import deepsweRows from "./boards/deepswe.json";
 import frontiercodeRows from "./boards/frontiercode.json";
+import frontiercodeOctRows from "./boards/frontiercode-2026-10-28.json";
 import frontiercode1Rows from "./boards/frontiercode-1.json";
 import sudoRows from "./boards/sudo.json";
 import terminalRows from "./boards/terminal.json";
@@ -126,6 +127,7 @@ const CONVEX_MODEL: Record<string, { slug: string; effort?: string }> = {
   "anthropic/claude-sonnet-5": { slug: "claude-sonnet-5" },
   "anthropic/claude-haiku-5.5": { slug: "claude-haiku-5-5" },
   "openai/gpt-6-astra": { slug: "gpt-6-astra" },
+  "openai/gpt-6.1-terra": { slug: "gpt-6-1-terra" },
   "openai/gpt-6.1-sol": { slug: "gpt-6-1-sol" },
   "openai/gpt-6-luna": { slug: "gpt-6-luna" },
   "openai/gpt-5.6-sol": { slug: "gpt-5-6-sol" },
@@ -273,11 +275,12 @@ export const results: Result[] = [
   ...board("lmarena-webdev", "2026-11-13", webdevRows as BoardJson[]),
   ...board("lmarena-image-to-webdev", "2026-11-13", imageToWebdevRows as BoardJson[]),
   ...board("terminal-bench-4", "2026-10-06", terminalRows as BoardJson[]),
-  ...board("slop-index", "2026-11-30", slopIndexRows as BoardJson[]),
+  ...board("slop-index", "2026-12-01", slopIndexRows as BoardJson[]),
   ...board("eqbench-creative-writing", "2026-10-29", eqbenchCreativeWritingRows as BoardJson[]),
   ...board("sudo-l7", "2026-11-24", sudoRows as BoardJson[]),
   ...board("deepswe-v1-1", "2026-09-22", deepsweRows as BoardJson[]),
-  ...board("frontiercode", "2026-10-27", frontiercodeRows as BoardJson[], "2.0"),
+  ...board("frontiercode", "2026-12-01", frontiercodeRows as BoardJson[], "2.0"),
+  ...board("frontiercode", "2026-10-28", frontiercodeOctRows as BoardJson[], "2026-10-28"),
   ...board("frontiercode", "2026-10-13", frontiercode1Rows as BoardJson[], "1.1"),
   ...board("android-bench", "2026-11-27", androidLong as BoardJson[], "2.0"),
   ...board("android-bench", "2026-10-06", android1 as BoardJson[], "1.0"),
@@ -323,8 +326,8 @@ export const results: Result[] = [
   fw("nextjs-evals", "2026-10-30", "gpt-6-luna", 90, { arm: "assisted", effort: "high", setting: "high · Codex" }),
   fw("nextjs-evals", "2026-10-30", "minimax-m3", 90, { arm: "assisted", setting: "OpenCode" }),
   fw("nextjs-evals", "2026-10-30", "kimi-k2-7-code", 90, { arm: "assisted", setting: "OpenCode" }),
-  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-11-30", "124"),
-  ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-11-30", "124"),
+  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-01", "124"),
+  ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-12-01", "124"),
   ...convexArm(convexNoRows as ConvexSource[], "baseline", "2026-11-12", "112"),
   ...convexArm(convexWithRows as ConvexSource[], "assisted", "2026-11-18", "112"),
   fw("convex-evals", "2026-10-08", "gemini-4-argon", 95.76, { version: "112", arm: "web", runCost: "$2.77", setting: "4 runs" }),
