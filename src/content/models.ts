@@ -95,7 +95,7 @@ export const models: Model[] = [
       "First on EQ-Bench Creative Writing v3 (Elo 2176.9). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. Sixth on sudo L7 at 31.1%.",
     ),
     why: [
-      tx("EQ-Bench Creative Writing Elo 仍居首。Slop 全表第 1 是没有模型页的 Muse Ember，来源 25.15。DeepSeek V4.1 Flash 是第 2，来源 26.52。GPT-5.6 Sol 是第 3，来源 29.81。这是 v8 重新归一化，不是机械分变差。", "Still first on Creative Writing Elo. On the full Slop table, Muse Ember, which has no model page, is #1 at source 25.15. DeepSeek V4.1 Flash is #2 at source 26.52. GPT-5.6 Sol is #3 at source 29.81. That is the v8 renormalization, not a worse mechanical score."),
+      tx("EQ-Bench Creative Writing Elo 仍居首。Slop 全表第 1 是 DeepSeek V4.1 Flash，来源 23.84，人群 Elo 仍是 1580。没有模型页的 Muse Ember 是第 2，来源 25.82，Elo 1616（21 局）。GPT-5.6 Sol 是第 4，来源 27.32。机械轴没变，移动来自归一化和少局数投票。", "Still first on Creative Writing Elo. On the full Slop table, DeepSeek V4.1 Flash is #1 at source 23.84, and its crowd Elo is still 1580. Muse Ember, which has no model page, is #2 at source 25.82, Elo 1616 (21 games). GPT-5.6 Sol is #4 at source 27.32. The mechanical axes did not change. The move is normalization plus a small number of votes."),
       tx("WebDev 比第一名 Fable 5.2 低 63 分。", "63 points behind Fable 5.2, first on WebDev."),
     ],
     whyNot: [tx("输出 $50 / 百万 tokens，前端和终端都有价格减半甚至更低的邻近名次。", "Output is $50 per million tokens. Nearby ranks cost half of that, or less.")],
@@ -186,10 +186,10 @@ export const models: Model[] = [
     fetchedAt: "2026-11-12",
     headlines: ["lmarena-webdev", "convex-evals"],
     summary: tx(
-      "WebDev 正式第 1（xHigh，1826，1,445 票）。sudo L7 第 1（Adaptive/Max，52.2%）。FrontierCode 当前 132 题 Main 的最高档是 xhigh 50.2%（精确值 0.5018），第 1。2026-10-28 的快照不和这张榜相减。当前 Convex 124 题无指南第 2，精确值仍是 0.9032258064516130（显示 90.32，3 次，最近一次仍是 2026-11-28 00:10:53 UTC）。有指南第 7，精确值仍是 0.9220430107526881（显示 92.2，3 次，最近一次仍是 2026-11-28 00:10:50 UTC）。有指南第 1 现在是 Argon 单独，精确值仍是 0.9879032258064516（显示 98.79）。112 题历史版本仍是无指南 95.54%（2026-11-12）和有指南 98.81%（3 次，精确值 0.9880952380952381）。那份历史榜 Argon 是 98.66%（10 次，精确值 0.9866071428571429），分差约 0.0015，不是有意义的胜出。不要把 112 题和 124 题相减。和 Fable 5.1 不是同一行。",
-      "Official #1 on WebDev (xHigh, 1826, 1,445 votes). First on sudo L7 (Adaptive/Max, 52.2%). On the current FrontierCode 132-task Main set its best effort is xhigh at 50.2% (exact 0.5018), #1. The 2026-10-28 snapshot is not subtracted from that board. On the current Convex 124-task board, No Guidelines is #2, still exactly 0.9032258064516130 (display 90.32, 3 runs, latest still 2026-11-28 00:10:53 UTC). With Guidelines is #7, still exactly 0.9220430107526881 (display 92.2, 3 runs, latest still 2026-11-28 00:10:50 UTC). With Guidelines #1 is now Argon alone, still exactly 0.9879032258064516 (display 98.79). The archived 112-task version is still 95.54% without guidelines (2026-11-12) and 98.81% with guidelines (3 runs, exact 0.9880952380952381). On that archive Argon is 98.66% (10 runs, exact 0.9866071428571429). The gap is about 0.0015, not a meaningful win. Do not subtract the 112-task scores from the 124-task scores. A different row from Fable 5.1.",
+      "WebDev 正式第 1（xHigh，1826，1,445 票）。sudo L7 第 1（Adaptive/Max，52.2%）。FrontierCode 当前 132 题 Main 的最高档是 xhigh 50.2%（精确值 0.5018），第 1。2026-10-28 的快照不和这张榜相减。当前 Convex 124 题无指南第 1，精确值 0.9569892473118280（显示 95.7，3 次，最近一次 2026-12-02 00:24:26 UTC）。有指南第 1，精确值 0.9946236559139785（显示 99.46，3 次，最近一次 2026-12-02 00:23:18 UTC）。两次都是新跑：最近一次更晚，次数仍是 3。有指南第 2 是 Opus 与 Argon 并列，精确值都是 0.9879032258064516（显示 98.79），来源 Opus 在前。Argon 仍是 11-27 的那次。112 题历史版本仍是无指南 95.54%（2026-11-12）和有指南 98.81%（3 次，精确值 0.9880952380952381）。那份历史榜 Argon 是 98.66%（10 次，精确值 0.9866071428571429），分差约 0.0015，不是有意义的胜出。不要把 112 题和 124 题相减。和 Fable 5.1 不是同一行。",
+      "Official #1 on WebDev (xHigh, 1826, 1,445 votes). First on sudo L7 (Adaptive/Max, 52.2%). On the current FrontierCode 132-task Main set its best effort is xhigh at 50.2% (exact 0.5018), #1. The 2026-10-28 snapshot is not subtracted from that board. On the current Convex 124-task board, No Guidelines is #1 at exactly 0.9569892473118280 (display 95.7, 3 runs, latest 2026-12-02 00:24:26 UTC). With Guidelines is #1 at exactly 0.9946236559139785 (display 99.46, 3 runs, latest 2026-12-02 00:23:18 UTC). Both are new runs: the latest time moved forward and the run count is still 3. With Guidelines #2 is Opus tied with Argon, both exactly 0.9879032258064516 (display 98.79), Opus first. Argon is still the Nov 27 run. The archived 112-task version is still 95.54% without guidelines (2026-11-12) and 98.81% with guidelines (3 runs, exact 0.9880952380952381). On that archive Argon is 98.66% (10 runs, exact 0.9866071428571429). The gap is about 0.0015, not a meaningful win. Do not subtract the 112-task scores from the 124-task scores. A different row from Fable 5.1.",
     ),
-    why: [tx("WebDev 正式第 1。FrontierCode 当前 Main 最高档 50.2%。124 题有指南第 1 现在是 Argon 单独。这些分数都不和旧版本相减。", "Official #1 on WebDev. Best effort on the current FrontierCode Main set is 50.2%. On the 124-task with-guidelines column, Argon is now alone at #1. None of these scores are subtracted from an older version.")],
+    why: [tx("WebDev 正式第 1。FrontierCode 当前 Main 最高档 50.2%。124 题两列今天都是第 1，都是 12-02 的新跑。不和 112 题相减。", "Official #1 on WebDev. Best effort on the current FrontierCode Main set is 50.2%. Both 124-task columns are #1 today, and both are new runs from Dec 2. They are not subtracted from the 112-task scores.")],
     whyNot: [
       tx("WebDev 1,445 票，置信区间 +19/−19，名次范围 1–2，和 Opus 5.5 Max 1816 仍可能互换。", "WebDev has 1,445 votes, a +19/−19 interval, and a 1–2 rank band, so it can still trade places with Opus 5.5 Max at 1816."),
       tx("有指南的 98.81% 不要写成对 Argon 的明确胜出。精确分差约 0.0015，Fable 3 次，Argon 10 次。", "Do not call the 98.81% with-guidelines score a clear win over Argon. The exact gap is about 0.0015, with 3 runs for Fable and 10 for Argon."),
@@ -267,8 +267,8 @@ export const models: Model[] = [
     fetchedAt: "2026-10-29",
     headlines: ["lmarena-webdev", "android-bench", "convex-evals"],
     summary: tx(
-      "WebDev 第 4（high，1768，初步）。Android Bench 2.0 长程第 10（high，23.3%，antigravity-sdk）。当前 Convex 124 题无指南第 4，精确值仍是 0.8897849462365591（显示 88.98，3 次）；有指南第 4，精确值仍是 0.9462365591397850（显示 94.62，3 次）。112 题快照有指南仍是 95.09%（2 次，精确值 0.9508928571428572），与 Grok 4.5 并列第 10。那是另一版本，不相减。与 Gemini 4 Argon 不是同一行。",
-      "4th on WebDev at high effort (1768, preliminary). 10th on Android Bench 2.0 long-horizon (high, 23.3%, antigravity-sdk). On the current Convex 124-task board, No Guidelines is #4, still exactly 0.8897849462365591 (display 88.98, 3 runs), and With Guidelines is #4, still exactly 0.9462365591397850 (display 94.62, 3 runs). The archived 112-task with-guidelines snapshot is still 95.09% (2 runs, exact 0.9508928571428572) and ties Grok 4.5 at #10. That is another version and is not subtracted. A different row from Gemini 4 Argon.",
+      "WebDev 第 4（high，1768，初步）。Android Bench 2.0 长程第 10（high，23.3%，antigravity-sdk）。当前 Convex 124 题无指南第 7，精确值仍是 0.8897849462365591（显示 88.98，3 次）；有指南第 9，精确值仍是 0.9462365591397850（显示 94.62，3 次）。112 题快照有指南仍是 95.09%（2 次，精确值 0.9508928571428572），与 Grok 4.5 并列第 10。那是另一版本，不相减。与 Gemini 4 Argon 不是同一行。",
+      "4th on WebDev at high effort (1768, preliminary). 10th on Android Bench 2.0 long-horizon (high, 23.3%, antigravity-sdk). On the current Convex 124-task board, No Guidelines is #7, still exactly 0.8897849462365591 (display 88.98, 3 runs), and With Guidelines is #9, still exactly 0.9462365591397850 (display 94.62, 3 runs). The archived 112-task with-guidelines snapshot is still 95.09% (2 runs, exact 0.9508928571428572) and ties Grok 4.5 at #10. That is another version and is not subtracted. A different row from Gemini 4 Argon.",
     ),
     why: [tx("WebDev 已进前五，价格与 Sonnet 同档。", "Already inside the WebDev top five, same token price band as Sonnet.")],
     whyNot: [
@@ -549,7 +549,7 @@ export const models: Model[] = [
     context: "1M",
     priceLabel: "$0.30 / $1.20",
     fetchedAt: "2026-10-20",
-    summary: tx("Slop 全表第 2：来源 slop 26.52，页面 27，本站 73，人群 Elo 1580。机械轴相对 full-merged-v6 没有变。名次移动是 v8 的 87 个模型重新归一化，不是机械分变差。没有模型页的 Muse Ember 是第 1，来源 25.15。页面默认会把这一行藏起来，本站保留。WebDev 20261017（max）第 19，1661；20260910（max）第 33，1621。图生网页仍是 11 月 13 日快照。Android 长程第 15 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "2nd on the full Slop table: source slop 26.52, the page shows 27, this site stores 73, crowd Elo 1580. Its mechanical axes match full-merged-v6. The rank move is v8 renormalizing 87 models, not a worse mechanical score. Muse Ember, which has no model page, is #1 at source 25.15. The page hides this row by default; this site keeps it. WebDev 20261017 (max) is #19 at 1661; 20260910 (max) is #33 at 1621. Image-to-WebDev is still the Nov 13 snapshot. Android long-horizon #15 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
+    summary: tx("Slop 全表第 1：来源 slop 23.84，页面 24，本站 76，人群 Elo 1580（52 局）。机械分仍是 22.3，和昨天逐项相同。名次移动是 Elo 轴重新归一化，不是机械分变好。没有模型页的 Muse Ember 是第 2，来源 25.82，Elo 1616（21 局）。局数还少。页面默认会把这一行藏起来，本站保留。WebDev 20261017（max）第 19，1661；20260910（max）第 33，1621。图生网页仍是 11 月 13 日快照。Android 长程第 15 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "1st on the full Slop table: source slop 23.84, the page shows 24, this site stores 76, crowd Elo 1580 (52 games). The mechanical score is still 22.3 and matches yesterday item by item. The rank move is the Elo axis being normalized again, not a better mechanical score. Muse Ember, which has no model page, is #2 at source 25.82, Elo 1616 (21 games). The vote counts are still small. The page hides this row by default; this site keeps it. WebDev 20261017 (max) is #19 at 1661; 20260910 (max) is #33 at 1621. Image-to-WebDev is still the Nov 13 snapshot. Android long-horizon #15 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
     why: [tx("MIT，20261017 档在 WebDev 第 19。两档日期在原榜上分开保留。", "MIT. The 20261017 tier is 19th on WebDev. The two dated tiers stay separate on the source board.")],
     whyNot: [tx("融合表仍按既有 modelSlug 取这两档里名次更好的一行，没有新合成第三档。Android 那一行的 closed 标记不要改写成 MIT。", "The fused table still keeps the better rank of these two tiers under the existing model slug; no third tier was merged in. Do not rewrite the Android row's closed-weight mark as MIT.")],
   }),
@@ -593,7 +593,7 @@ export const models: Model[] = [
     vendorName: "OpenAI",
     license: "proprietary",
     licenseLabel: prop,
-    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 3：来源 slop 29.81，页面 30，本站 70。机械轴相对 v6 没变，移动来自 v8 重新归一化。第 1 是没有模型页的 Muse Ember，第 2 是 DeepSeek V4.1 Flash。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #3: source slop 29.81, the page shows 30, this site stores 70. The mechanical axes match v6; the move is the v8 renormalization. #1 is Muse Ember, which has no model page, and #2 is DeepSeek V4.1 Flash."),
+    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 4：来源 slop 27.32，页面 27，本站 73。机械轴没变，移动来自归一化和少局数投票。第 1 是 DeepSeek V4.1 Flash，第 2 是没有模型页的 Muse Ember。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #4: source slop 27.32, the page shows 27, this site stores 73. The mechanical axes did not change. The move is normalization plus a small number of votes. #1 is DeepSeek V4.1 Flash and #2 is Muse Ember, which has no model page."),
     why: [tx("标准任务前三，和 Anthropic 前两名几乎打平。", "Top three on standard tasks, nearly tied with the two Anthropic leaders.")],
     whyNot: [tx("成本 $150，和榜首同一量级。", "At $150, the cost is in the same range as the leader.")],
   }),
@@ -628,14 +628,14 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["android-bench"],
     summary: tx(
-      "The Slop Index 反转后第 13（来源 slop 33.59，页面 34，本站 66）。机械轴相对 v6 没变。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
-      "13th on The Slop Index after inversion (source slop 33.59, page 34, this site 66). The mechanical axes match v6. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
+      "The Slop Index 反转后第 15（来源 slop 30.98，页面 31，本站 69）。机械轴没变，移动来自归一化。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
+      "15th on The Slop Index after inversion (source slop 30.98, page 31, this site 69). The mechanical axes did not change. The move is normalization. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
     ),
     why: [
       tx("Android 标准任务只比第一低约 4 个点，成本约为二十四分之一。", "On Android standard tasks, about four points behind first at roughly a twenty-fourth of the cost."),
     ],
     whyNot: [
-      tx("Slop 全表第 1 是没有模型页的 Muse Ember。这一行是第 13。机械轴没变。", "On the full Slop table, Muse Ember, which has no model page, is #1. This row is #13. The mechanical axes did not change."),
+      tx("Slop 全表第 1 是 DeepSeek V4.1 Flash。这一行是第 15。机械轴没变。", "On the full Slop table, DeepSeek V4.1 Flash is #1. This row is #15. The mechanical axes did not change."),
       tx("同系列在长程榜只有 10.7% 的是 GPT 6 Luna。复杂多模块工作不要用便宜档单挑。", "The cheap long-horizon row in this family is GPT 6 Luna at 10.7%. Do not give multi-module work to the cheap tier alone."),
     ],
   }),
@@ -701,11 +701,11 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["slop-index"],
     summary: tx(
-      "The Slop Index 反转后第 10（来源 slop 32.30，页面 32，本站 68）。机械轴相对 v6 没变。第 1 是没有模型页的 Muse Ember。Android Bench 2.0 长程第 14（max，20.7%，claude-code）。当前 Convex 124 题无指南与 Muse Wonder 精确值相同，0.7822580645161290（显示 78.23），并列第 8；有指南第 8，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
-      "10th on The Slop Index after inversion (source slop 32.30, page 32, this site 68). The mechanical axes match v6. #1 is Muse Ember, which has no model page. 14th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). On the current Convex 124-task board it ties Muse Wonder without guidelines at exactly 0.7822580645161290 (display 78.23, shared #8). With guidelines it is #8, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
+      "The Slop Index 反转后第 12（来源 slop 30.39，页面 30，本站 70）。机械轴没变。第 1 是 DeepSeek V4.1 Flash。Android Bench 2.0 长程第 14（max，20.7%，claude-code）。当前 Convex 124 题无指南与 Muse Wonder 精确值相同，0.7822580645161290（显示 78.23），并列第 12；有指南第 14，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
+      "12th on The Slop Index after inversion (source slop 30.39, page 30, this site 70). The mechanical axes did not change. DeepSeek V4.1 Flash is #1. 14th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). On the current Convex 124-task board it ties Muse Wonder without guidelines at exactly 0.7822580645161290 (display 78.23, shared #12). With guidelines it is #14, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
     ),
     why: [
-      tx("写文档主榜反转后看现场综合分；token 价格 $0.3。Slop 全表第 1 是没有模型页的 Muse Ember。", "The inverted docs board follows the live composite; token price $0.3. On the full Slop table, Muse Ember, which has no model page, is #1."),
+      tx("写文档主榜反转后看现场综合分；token 价格 $0.3。Slop 全表第 1 是 DeepSeek V4.1 Flash。机械轴没变。", "The inverted docs board follows the live composite; token price $0.3. On the full Slop table, DeepSeek V4.1 Flash is #1. The mechanical axes did not change."),
       tx("Convex 基线上成本仍是前排里最低的一档之一。", "Still among the lowest costs on the Convex baseline."),
     ],
     whyNot: [
@@ -720,8 +720,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 17（来源 slop 35.10，页面 35，本站 65）。机械轴相对 v6 没变。ReactBench v1.2 最高一行是 high 档 25.6%。",
-      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 17th on The Slop Index after inversion (source slop 35.10, page 35, this site 65). The mechanical axes match v6. Its best ReactBench v1.2 row is high at 25.6%.",
+      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 19（来源 slop 32.26，页面 32，本站 68）。机械轴没变。ReactBench v1.2 最高一行是 high 档 25.6%。",
+      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 19th on The Slop Index after inversion (source slop 32.26, page 32, this site 68). The mechanical axes did not change. Its best ReactBench v1.2 row is high at 25.6%.",
     ),
     why: [tx("Convex 基线仍在中段，成本 $3.99。", "Still mid-board on the Convex baseline, at $3.99.")],
     whyNot: [tx("没有网页臂的成绩。缺测不是 0 分，也不要和 Convex 分数加在一起。", "No web-arm score. A missing run is not a zero, and it is not added to the Convex score.")],

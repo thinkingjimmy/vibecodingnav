@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-02",
+    kind: "board",
+    source: "convex.dev / theslopindex.com",
+    text: tx(
+      "**Convex 与 Slop**：先核对哈希，仍是 124 题、2026-11-18 16:28:13 SGT。有指南、无指南都是 32 行。有指南 Fable 精确值 0.9946236559139785（显示 99.46，3 次，最近一次 2026-12-02 00:23:18 UTC），第 1，是新跑。Opus 与 Argon 精确值都是 0.9879032258064516（显示 98.79），并列第 2，来源 Opus 在前。Argon 仍是 11-27 的 2 次。有指南的 GPT-6 Luna 最近一次退回 2026-11-20，次数 2 降到 1，精确值回到 0.8467741935483871。这是撤回，不是自己涨回去。GPT-6.1 Terra 两列都不在名单里，没有补回。Slop 87 行重算，2,911 票，捕获时间 Wed, 02 Dec 2026 01:08:57 GMT。机械轴和昨天逐项相同。全表第 1 是 DeepSeek V4.1 Flash，来源 23.84，Elo 仍是 1580。Muse Ember 第 2，来源 25.82，Elo 1616（21 局）。移动来自归一化和少局数投票。Web、Android、CLI 综合分没变。",
+      "**Convex and Slop**: the hash was checked first. It is still 124 tasks, minted 2026-11-18 16:28:13 SGT. Both columns have 32 rows. With Guidelines, Fable is exactly 0.9946236559139785 (display 99.46, 3 runs, latest 2026-12-02 00:23:18 UTC) at #1. That is a new run. Opus and Argon are both exactly 0.9879032258064516 (display 98.79) and share #2, with Opus first. Argon is still the 2 runs from Nov 27. With Guidelines, GPT-6 Luna's latest run rolled back to 2026-11-20 and the run count fell from 2 to 1. The exact value is back to 0.8467741935483871. That is a retraction, not a score that rose on its own. GPT-6.1 Terra is absent from both columns and was not copied back. The Slop Index recomputed all 87 rows at 2,911 votes, captured Wed, 02 Dec 2026 01:08:57 GMT. The mechanical axes match yesterday item by item. On the full table #1 is DeepSeek V4.1 Flash at source 23.84, Elo still 1580. Muse Ember is #2 at source 25.82, Elo 1616 (21 games). The move is normalization plus a small number of votes. The Web, Android, and CLI composites did not change.",
+    ),
+  },
+  {
     date: "12-01",
     kind: "board",
     source: "cognition.com/frontiercode",
