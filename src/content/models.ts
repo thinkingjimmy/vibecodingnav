@@ -95,7 +95,7 @@ export const models: Model[] = [
       "First on EQ-Bench Creative Writing v3 (Elo 2176.9). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. Sixth on sudo L7 at 31.1%.",
     ),
     why: [
-      tx("EQ-Bench Creative Writing Elo 仍居首。Slop 全表第 1 是 DeepSeek V4.1 Flash，来源 23.84，人群 Elo 仍是 1580。没有模型页的 Muse Ember 是第 2，来源 25.82，Elo 1616（21 局）。GPT-5.6 Sol 是第 4，来源 27.32。机械轴没变，移动来自归一化和少局数投票。", "Still first on Creative Writing Elo. On the full Slop table, DeepSeek V4.1 Flash is #1 at source 23.84, and its crowd Elo is still 1580. Muse Ember, which has no model page, is #2 at source 25.82, Elo 1616 (21 games). GPT-5.6 Sol is #4 at source 27.32. The mechanical axes did not change. The move is normalization plus a small number of votes."),
+      tx("EQ-Bench Creative Writing Elo 仍居首。Slop 全表第 1 仍是 DeepSeek V4.1 Flash，来源 24.05，页面仍是 24，人群 Elo 仍是 1580（52 局）。没有模型页的 Inkling 2 Mini 是第 2，来源 25.74，只有 8 局。GPT-5.6 Sol 是第 3，来源仍是 27.32。机械轴没变。", "Still first on Creative Writing Elo. On the full Slop table, DeepSeek V4.1 Flash is still #1 at source 24.05. The page is still 24, and its crowd Elo is still 1580 (52 games). Inkling 2 Mini, which has no model page, is #2 at source 25.74 on only 8 games. GPT-5.6 Sol is #3, source still 27.32. The mechanical axes did not change."),
       tx("WebDev 比第一名 Fable 5.2 低 63 分。", "63 points behind Fable 5.2, first on WebDev."),
     ],
     whyNot: [tx("输出 $50 / 百万 tokens，前端和终端都有价格减半甚至更低的邻近名次。", "Output is $50 per million tokens. Nearby ranks cost half of that, or less.")],
@@ -549,7 +549,7 @@ export const models: Model[] = [
     context: "1M",
     priceLabel: "$0.30 / $1.20",
     fetchedAt: "2026-10-20",
-    summary: tx("Slop 全表第 1：来源 slop 23.84，页面 24，本站 76，人群 Elo 1580（52 局）。机械分仍是 22.3，和昨天逐项相同。名次移动是 Elo 轴重新归一化，不是机械分变好。没有模型页的 Muse Ember 是第 2，来源 25.82，Elo 1616（21 局）。局数还少。页面默认会把这一行藏起来，本站保留。WebDev 20261017（max）第 19，1661；20260910（max）第 33，1621。图生网页仍是 11 月 13 日快照。Android 长程第 15 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "1st on the full Slop table: source slop 23.84, the page shows 24, this site stores 76, crowd Elo 1580 (52 games). The mechanical score is still 22.3 and matches yesterday item by item. The rank move is the Elo axis being normalized again, not a better mechanical score. Muse Ember, which has no model page, is #2 at source 25.82, Elo 1616 (21 games). The vote counts are still small. The page hides this row by default; this site keeps it. WebDev 20261017 (max) is #19 at 1661; 20260910 (max) is #33 at 1621. Image-to-WebDev is still the Nov 13 snapshot. Android long-horizon #15 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
+    summary: tx("Slop 全表第 1：来源 slop 24.05，页面仍是 24，本站仍是 76，人群 Elo 1580（52 局）。机械分仍是 22.3，和昨天逐项相同。来源从 23.84 挪到 24.05 是归一化，页面整数没变。没有模型页的 Inkling 2 Mini 是第 2，来源 25.74，只有 8 局。没有模型页的 Muse Ember 是第 7，来源 28.62，Elo 1596（22 局）。局数还少。页面默认会把这一行藏起来，本站保留。WebDev 和图生网页仍是 11 月 13 日快照。Android 长程第 15 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "1st on the full Slop table: source slop 24.05, the page is still 24, this site is still 76, crowd Elo 1580 (52 games). The mechanical score is still 22.3 and matches yesterday item by item. The source move from 23.84 to 24.05 is normalization. The page integer did not change. Inkling 2 Mini, which has no model page, is #2 at source 25.74 on only 8 games. Muse Ember, which has no model page, is #7 at source 28.62, Elo 1596 (22 games). The vote counts are still small. The page hides this row by default; this site keeps it. WebDev and image-to-webdev are still the Nov 13 snapshots. Android long-horizon #15 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
     why: [tx("MIT，20261017 档在 WebDev 第 19。两档日期在原榜上分开保留。", "MIT. The 20261017 tier is 19th on WebDev. The two dated tiers stay separate on the source board.")],
     whyNot: [tx("融合表仍按既有 modelSlug 取这两档里名次更好的一行，没有新合成第三档。Android 那一行的 closed 标记不要改写成 MIT。", "The fused table still keeps the better rank of these two tiers under the existing model slug; no third tier was merged in. Do not rewrite the Android row's closed-weight mark as MIT.")],
   }),
@@ -593,7 +593,7 @@ export const models: Model[] = [
     vendorName: "OpenAI",
     license: "proprietary",
     licenseLabel: prop,
-    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 4：来源 slop 27.32，页面 27，本站 73。机械轴没变，移动来自归一化和少局数投票。第 1 是 DeepSeek V4.1 Flash，第 2 是没有模型页的 Muse Ember。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #4: source slop 27.32, the page shows 27, this site stores 73. The mechanical axes did not change. The move is normalization plus a small number of votes. #1 is DeepSeek V4.1 Flash and #2 is Muse Ember, which has no model page."),
+    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 3：来源 slop 仍是 27.32，页面 27，本站 73。机械轴没变。第 1 仍是 DeepSeek V4.1 Flash。第 2 是没有模型页的 Inkling 2 Mini，只有 8 局。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #3: source slop is still 27.32, the page shows 27, this site stores 73. The mechanical axes did not change. #1 is still DeepSeek V4.1 Flash. #2 is Inkling 2 Mini, which has no model page, on only 8 games."),
     why: [tx("标准任务前三，和 Anthropic 前两名几乎打平。", "Top three on standard tasks, nearly tied with the two Anthropic leaders.")],
     whyNot: [tx("成本 $150，和榜首同一量级。", "At $150, the cost is in the same range as the leader.")],
   }),
@@ -628,8 +628,8 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["android-bench"],
     summary: tx(
-      "The Slop Index 反转后第 15（来源 slop 30.98，页面 31，本站 69）。机械轴没变，移动来自归一化。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
-      "15th on The Slop Index after inversion (source slop 30.98, page 31, this site 69). The mechanical axes did not change. The move is normalization. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
+      "The Slop Index 反转后第 15（来源 slop 31.11，页面 31，本站 69）。机械轴没变。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
+      "15th on The Slop Index after inversion (source slop 31.11, page 31, this site 69). The mechanical axes did not change. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
     ),
     why: [
       tx("Android 标准任务只比第一低约 4 个点，成本约为二十四分之一。", "On Android standard tasks, about four points behind first at roughly a twenty-fourth of the cost."),
@@ -701,8 +701,8 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["slop-index"],
     summary: tx(
-      "The Slop Index 反转后第 12（来源 slop 30.39，页面 30，本站 70）。机械轴没变。第 1 是 DeepSeek V4.1 Flash。Android Bench 2.0 长程第 14（max，20.7%，claude-code）。当前 Convex 124 题无指南与 Muse Wonder 精确值相同，0.7822580645161290（显示 78.23），并列第 12；有指南第 14，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
-      "12th on The Slop Index after inversion (source slop 30.39, page 30, this site 70). The mechanical axes did not change. DeepSeek V4.1 Flash is #1. 14th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). On the current Convex 124-task board it ties Muse Wonder without guidelines at exactly 0.7822580645161290 (display 78.23, shared #12). With guidelines it is #14, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
+      "The Slop Index 反转后第 12（来源 slop 30.82，页面 31，本站 69）。机械轴没变。第 1 仍是 DeepSeek V4.1 Flash。Android Bench 2.0 长程第 14（max，20.7%，claude-code）。当前 Convex 124 题无指南与 Muse Wonder 精确值相同，0.7822580645161290（显示 78.23），并列第 12；有指南第 14，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
+      "12th on The Slop Index after inversion (source slop 30.82, page 31, this site 69). The mechanical axes did not change. DeepSeek V4.1 Flash is still #1. 14th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). On the current Convex 124-task board it ties Muse Wonder without guidelines at exactly 0.7822580645161290 (display 78.23, shared #12). With guidelines it is #14, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
     ),
     why: [
       tx("写文档主榜反转后看现场综合分；token 价格 $0.3。Slop 全表第 1 是 DeepSeek V4.1 Flash。机械轴没变。", "The inverted docs board follows the live composite; token price $0.3. On the full Slop table, DeepSeek V4.1 Flash is #1. The mechanical axes did not change."),
@@ -720,8 +720,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 19（来源 slop 32.26，页面 32，本站 68）。机械轴没变。ReactBench v1.2 最高一行是 high 档 25.6%。",
-      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 19th on The Slop Index after inversion (source slop 32.26, page 32, this site 68). The mechanical axes did not change. Its best ReactBench v1.2 row is high at 25.6%.",
+      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 20（来源 slop 32.64，页面 33，本站 67）。机械轴没变。ReactBench v1.2 最高一行是 high 档 25.6%。",
+      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 20th on The Slop Index after inversion (source slop 32.64, page 33, this site 67). The mechanical axes did not change. Its best ReactBench v1.2 row is high at 25.6%.",
     ),
     why: [tx("Convex 基线仍在中段，成本 $3.99。", "Still mid-board on the Convex baseline, at $3.99.")],
     whyNot: [tx("没有网页臂的成绩。缺测不是 0 分，也不要和 Convex 分数加在一起。", "No web-arm score. A missing run is not a zero, and it is not added to the Convex score.")],

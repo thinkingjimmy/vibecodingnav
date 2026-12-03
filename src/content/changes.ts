@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-03",
+    kind: "board",
+    source: "theslopindex.com / convex.dev",
+    text: tx(
+      "**Slop 与 Convex**：WebDev 和图片转网页公开页仍是 Cloudflare 403，11 月 13 日的快照没改。Slop 87 行重算，2,985 票，捕获时间 Thu, 03 Dec 2026 01:03:08 GMT。机械文件 etag 与昨天相同，机械轴逐项相同。第 1 仍是 DeepSeek V4.1 Flash，来源 24.05，页面仍是 24，本站仍是 76，Elo 仍是 1580（52 局）。没有模型页的 Inkling 2 Mini 是第 2，来源 25.74，8 局。Muse Ember 是第 7，来源 28.62，Elo 1596（22 局）。移动来自归一化和少局数投票。Convex 仍是 124 题同一哈希，两列仍是 32 行。榜首没变，有指南和无指南的 Neon 也没有再跑。有指南的 GPT-6 Luna 新跑为 0.8629032258064516（显示 86.29）。有指南的 Muse Spark 1.3 分数未变，次数增到 2。无指南新跑是 Amazon Ergo 0.7903225806451614、DeepSeek V4.1 Flash 0.7258064516129032、GPT-6 Luna 0.6827956989247311、Muse Spark 1.3 0.6491935483870968。Terra 仍不在名单里。Web、Android、CLI 综合分没变。",
+      "**Slop and Convex**: the WebDev and image-to-webdev pages are still Cloudflare 403, so the Nov 13 snapshots were not changed. The Slop Index recomputed all 87 rows at 2,985 votes, captured Thu, 03 Dec 2026 01:03:08 GMT. The mechanical file has the same etag as yesterday, and the mechanical axes match item by item. #1 is still DeepSeek V4.1 Flash at source 24.05. The page is still 24, this site is still 76, and Elo is still 1580 (52 games). Inkling 2 Mini, which has no model page, is #2 at source 25.74 on 8 games. Muse Ember is #7 at source 28.62, Elo 1596 (22 games). The move is normalization plus a small number of votes. Convex is still the same 124-task hash, and both columns still have 32 rows. The leaders did not change, and Neon was not rerun on either column. With Guidelines, GPT-6 Luna is a new run at 0.8629032258064516 (display 86.29). With Guidelines, Muse Spark 1.3 kept its score and went to 2 runs. No Guidelines new runs are Amazon Ergo 0.7903225806451614, DeepSeek V4.1 Flash 0.7258064516129032, GPT-6 Luna 0.6827956989247311, and Muse Spark 1.3 0.6491935483870968. Terra is still absent. The Web, Android, and CLI composites did not change.",
+    ),
+  },
+  {
     date: "12-02",
     kind: "board",
     source: "convex.dev / theslopindex.com",
