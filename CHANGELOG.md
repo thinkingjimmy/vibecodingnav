@@ -9,6 +9,16 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-04
+
+### 变更
+
+- LMArena WebDev 和图片转网页没有改。公开页和 `https://arena.ai/leaderboard/code/webdev` 在普通请求和普通浏览器里都是 Cloudflare 403，没有读到完整表。WebDev 快照仍是 2026-11-13 的 159 行，图片转网页仍是 66 行。
+- sudo L7 公开主榜同步为 27 行。页面 Last Published 是 Thu Dec 03 2026 18:09:55 GMT。主表只有 foundational-score。Fable 5.2 仍是 52.2%，第 1。前十一名分数没变。Hy4（High reasoning）25.6% 是新的第 12，和 Hy4 Preview 15.6%（现在第 19）是两行。Ergo 1.0 是 9.7%，第 26。Mistral Large 4 仍是 13.9%，第 21。
+- The Slop Index 按 Fri, 04 Dec 2026 01:05:48 GMT 的现场投票重算 87 行（3,309 票）。机械文件仍是 full-merged-v8。和 12-03 逐项对照，87 个 id 的机械轴相同，只有 id 为 echo 的一行改名为 Prose。第 1 仍是 DeepSeek V4.1 Flash，来源 24.38，页面仍是 24，本站仍是 76，Elo 仍是 1580（52 局），机械分仍是 22.3。
+- EQ-Bench Creative Writing v3 从嵌入 CSV 导入 149 行、6 列。Elo 是主指标。和 2026-10-29 的站内快照比，旧模型都在，Elo 变动在 −5.6 到 +4.8。榜首仍是 gpt-6-astra，Elo 2174.8。星号新模型是 Amazon-FMR/Ergo（2066.5）、glm-5.4（1989.6）、gemini-4-carbon（1799.2）。rubric 不进综合分。
+- Convex 先核对版本：仍是 124 题，同一哈希。两列都是 33 行。榜首精确值没变。GPT-6.1 Terra 重新出现：有指南 0.9596774193548387（显示 95.97，1 次，2026-12-03 08:08:17 UTC），第 8；无指南 0.8790322580645161（显示 87.9，1 次，2026-12-03 08:23:58 UTC），第 9。不和 12-01 的低分首跑混算。
+
 ## 2026-12-03
 
 ### 变更

@@ -424,6 +424,59 @@
     "sourceIndex": 7
   },
   {
+    "averageRunCostUsd": 0.7812787499999997,
+    "averageRunCostUsdErrorBar": 0.0,
+    "averageRunDurationMs": 20136.504587155963,
+    "averageRunDurationMsErrorBar": 0.0,
+    "averageWebFetchesPerEval": null,
+    "averageWebSearchesEstimated": false,
+    "averageWebSearchesPerEval": null,
+    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "formattedName": "OpenAI: GPT-6.1 Terra",
+    "latestRunId": "jn7e78zg5b6exr3fns3m7c8d998kcmva",
+    "latestRunTime": 1796286238164.0498,
+    "matchesSelectedBenchmark": true,
+    "model": "openai/gpt-6.1-terra",
+    "modelId": "k57cz6xgrt2z0z2wh2d3y0wdc58k9tvf",
+    "openRouterFirstSeenAt": 1793038409000.0,
+    "runCostIsEstimated": false,
+    "runCount": 1.0,
+    "scoreBenchmarkEvalCount": 124.0,
+    "scoreBenchmarkMintedAt": 1794990493379.0,
+    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "scoreErrorBars": {
+      "000-fundamentals": 0.0,
+      "001-data_modeling": 0.0,
+      "002-queries": 0.0,
+      "003-mutations": 0.0,
+      "004-actions": 0.0,
+      "005-idioms": 0.0,
+      "006-clients": 0.0,
+      "007-components": 0.0,
+      "008-vector_search": 0.0,
+      "009-file_storage": 0.0,
+      "010-errors": 0.0
+    },
+    "scores": {
+      "000-fundamentals": 1.0,
+      "001-data_modeling": 1.0,
+      "002-queries": 0.9642857142857143,
+      "003-mutations": 0.9,
+      "004-actions": 1.0,
+      "005-idioms": 0.7,
+      "006-clients": 1.0,
+      "007-components": 0.6086956521739131,
+      "008-vector_search": 1.0,
+      "009-file_storage": 0.8,
+      "010-errors": 1.0
+    },
+    "totalScore": 0.8790322580645161,
+    "totalScoreErrorBar": 0.0,
+    "webSearchTelemetryEvalCount": 0.0,
+    "webUsageEvalCount": 0.0,
+    "sourceIndex": 8
+  },
+  {
     "averageRunCostUsd": 1.6574455555555554,
     "averageRunCostUsdErrorBar": 0.005303500348884448,
     "averageRunDurationMs": 5462.602565350448,
@@ -474,7 +527,7 @@
     "totalScoreErrorBar": 0.023124530287748975,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 8
+    "sourceIndex": 9
   },
   {
     "averageRunCostUsd": 3.4568099999999986,
@@ -527,60 +580,60 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 9
+    "sourceIndex": 10
   },
   {
-    "averageRunCostUsd": 1.8264795079678802,
-    "averageRunCostUsdErrorBar": 0.01613027854624285,
-    "averageRunDurationMs": 18682.067854381894,
-    "averageRunDurationMsErrorBar": 434.70752792212016,
+    "averageRunCostUsd": 1.7895206650437068,
+    "averageRunCostUsdErrorBar": 0.06552104719375074,
+    "averageRunDurationMs": 21284.142727521117,
+    "averageRunDurationMsErrorBar": 4522.621906857966,
     "averageWebFetchesPerEval": null,
     "averageWebSearchesEstimated": false,
     "averageWebSearchesPerEval": null,
     "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "formattedName": "Amazon Ergo",
-    "latestRunId": "jn7dhx15ntxv4mhmcr8zye76t98karb0",
-    "latestRunTime": 1796171280943.292,
+    "latestRunId": "jn78b1zqp6bwzyb0d1kprk4kn98kd8da",
+    "latestRunTime": 1796285292939.9468,
     "matchesSelectedBenchmark": true,
     "model": "amazon/ergo-1.0",
     "modelId": "k579txf35sjckgcpn8r8acdj158k8qqa",
     "openRouterFirstSeenAt": 1796147413000.0,
     "runCostIsEstimated": true,
-    "runCount": 3.0,
+    "runCount": 4.0,
     "scoreBenchmarkEvalCount": 124.0,
     "scoreBenchmarkMintedAt": 1794990493379.0,
     "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "scoreErrorBars": {
-      "000-fundamentals": 0.0428549564355483,
-      "001-data_modeling": 0.027729677693590107,
-      "002-queries": 0.016835875742536838,
-      "003-mutations": 0.09428090415820632,
-      "004-actions": 0.08164965809277264,
-      "005-idioms": 0.04714045207910316,
+      "000-fundamentals": 0.039364791081110816,
+      "001-data_modeling": 0.02941176470588236,
+      "002-queries": 0.01546473935329354,
+      "003-mutations": 0.08660254037844385,
+      "004-actions": 0.08291561975888502,
+      "005-idioms": 0.04999999999999999,
       "006-clients": 0.0,
-      "007-components": 0.07389883353033022,
+      "007-components": 0.06874516652539954,
       "008-vector_search": 0.0,
-      "009-file_storage": 0.09428090415820632,
+      "009-file_storage": 0.08660254037844385,
       "010-errors": 0.0
     },
     "scores": {
-      "000-fundamentals": 0.8484848484848485,
-      "001-data_modeling": 0.9215686274509803,
-      "002-queries": 0.9404761904761906,
-      "003-mutations": 0.9333333333333332,
-      "004-actions": 0.8000000000000002,
-      "005-idioms": 0.6333333333333333,
+      "000-fundamentals": 0.8409090909090909,
+      "001-data_modeling": 0.911764705882353,
+      "002-queries": 0.9375,
+      "003-mutations": 0.95,
+      "004-actions": 0.825,
+      "005-idioms": 0.65,
       "006-clients": 1.0,
-      "007-components": 0.4057971014492754,
+      "007-components": 0.3913043478260869,
       "008-vector_search": 0.6666666666666666,
-      "009-file_storage": 0.9333333333333332,
+      "009-file_storage": 0.95,
       "010-errors": 1.0
     },
-    "totalScore": 0.7903225806451614,
-    "totalScoreErrorBar": 0.030174656344951152,
+    "totalScore": 0.7903225806451613,
+    "totalScoreErrorBar": 0.026132018945192997,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 10
+    "sourceIndex": 11
   },
   {
     "averageRunCostUsd": 0.16660629999999993,
@@ -633,7 +686,7 @@
     "totalScoreErrorBar": 0.008064516129032251,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 11
+    "sourceIndex": 12
   },
   {
     "averageRunCostUsd": 7.2842031999999985,
@@ -686,7 +739,7 @@
     "totalScoreErrorBar": 0.008064516129032251,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 12
+    "sourceIndex": 13
   },
   {
     "averageRunCostUsd": 0.279973947057377,
@@ -739,7 +792,7 @@
     "totalScoreErrorBar": 0.024193548387096753,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 13
+    "sourceIndex": 14
   },
   {
     "averageRunCostUsd": 0.21643411573000004,
@@ -792,7 +845,7 @@
     "totalScoreErrorBar": 0.012096774193548376,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 14
+    "sourceIndex": 15
   },
   {
     "averageRunCostUsd": 0.258910397,
@@ -845,7 +898,7 @@
     "totalScoreErrorBar": 0.02633859938476538,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 15
+    "sourceIndex": 16
   },
   {
     "averageRunCostUsd": 1.6744546848666666,
@@ -898,7 +951,7 @@
     "totalScoreErrorBar": 0.01370704170320645,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 16
+    "sourceIndex": 17
   },
   {
     "averageRunCostUsd": 0.09110037500000001,
@@ -951,60 +1004,60 @@
     "totalScoreErrorBar": 0.021166687833365117,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 17
+    "sourceIndex": 18
   },
   {
-    "averageRunCostUsd": 0.10883624445472295,
-    "averageRunCostUsdErrorBar": 0.023935689803657404,
-    "averageRunDurationMs": 30157.130381097086,
-    "averageRunDurationMsErrorBar": 12683.059084827397,
+    "averageRunCostUsd": 0.11891099458449135,
+    "averageRunCostUsdErrorBar": 0.03138365800115988,
+    "averageRunDurationMs": 29280.355709737767,
+    "averageRunDurationMsErrorBar": 11742.813074928219,
     "averageWebFetchesPerEval": null,
     "averageWebSearchesEstimated": false,
     "averageWebSearchesPerEval": null,
     "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "formattedName": "Tencent: Hy4 flash",
-    "latestRunId": "jn78028120b8kae8gjd71naamx8k6sdb",
-    "latestRunTime": 1796011606455.8396,
+    "latestRunId": "jn74datexvkegp46485ypgy4918kdahv",
+    "latestRunTime": 1796328349305.5173,
     "matchesSelectedBenchmark": true,
     "model": "tencent/hy4-flash",
     "modelId": "k572z5eh5bq94qt5r0y53dq9yd8jc80s",
     "openRouterFirstSeenAt": 1794838706000.0,
     "runCostIsEstimated": true,
-    "runCount": 5.0,
+    "runCount": 6.0,
     "scoreBenchmarkEvalCount": 124.0,
     "scoreBenchmarkMintedAt": 1794990493379.0,
     "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "scoreErrorBars": {
-      "000-fundamentals": 0.06803013430498077,
-      "001-data_modeling": 0.0685994340570035,
-      "002-queries": 0.04164965639175217,
-      "003-mutations": 0.11661903789690602,
-      "004-actions": 0.1414213562373095,
-      "005-idioms": 0.039999999999999994,
-      "006-clients": 0.16329931618554522,
-      "007-components": 0.03253615118933862,
-      "008-vector_search": 0.26666666666666666,
-      "009-file_storage": 0.09797958971132717,
-      "010-errors": 0.1224744871391589
+      "000-fundamentals": 0.06247129735784336,
+      "001-data_modeling": 0.07401798465951713,
+      "002-queries": 0.04493949068613544,
+      "003-mutations": 0.10671873729054748,
+      "004-actions": 0.12909944487358055,
+      "005-idioms": 0.03726779962499649,
+      "006-clients": 0.15713484026367724,
+      "007-components": 0.029877576997229427,
+      "008-vector_search": 0.2545875386086578,
+      "009-file_storage": 0.14907119849998599,
+      "010-errors": 0.11785113019775792
     },
     "scores": {
-      "000-fundamentals": 0.7090909090909092,
-      "001-data_modeling": 0.8352941176470587,
-      "002-queries": 0.8642857142857142,
-      "003-mutations": 0.8799999999999999,
+      "000-fundamentals": 0.7121212121212123,
+      "001-data_modeling": 0.8529411764705882,
+      "002-queries": 0.8750000000000001,
+      "003-mutations": 0.8833333333333334,
       "004-actions": 0.6,
-      "005-idioms": 0.52,
-      "006-clients": 0.8666666666666666,
-      "007-components": 0.2956521739130435,
-      "008-vector_search": 0.2,
-      "009-file_storage": 0.7200000000000001,
-      "010-errors": 0.65
+      "005-idioms": 0.5166666666666667,
+      "006-clients": 0.8888888888888888,
+      "007-components": 0.29710144927536236,
+      "008-vector_search": 0.16666666666666666,
+      "009-file_storage": 0.6666666666666669,
+      "010-errors": 0.6666666666666666
     },
-    "totalScore": 0.664516129032258,
-    "totalScoreErrorBar": 0.032499099483241756,
+    "totalScore": 0.668010752688172,
+    "totalScoreErrorBar": 0.030679333899229375,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 18
+    "sourceIndex": 19
   },
   {
     "averageRunCostUsd": 2.3611117499999996,
@@ -1057,7 +1110,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 19
+    "sourceIndex": 20
   },
   {
     "averageRunCostUsd": 1.6534648499999998,
@@ -1110,7 +1163,7 @@
     "totalScoreErrorBar": 0.052419354838709686,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 20
+    "sourceIndex": 21
   },
   {
     "averageRunCostUsd": 0.18063209199999997,
@@ -1163,7 +1216,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 21
+    "sourceIndex": 22
   },
   {
     "averageRunCostUsd": 0.22876174999999999,
@@ -1216,7 +1269,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 22
+    "sourceIndex": 23
   },
   {
     "averageRunCostUsd": 0.13738180850000004,
@@ -1269,7 +1322,7 @@
     "totalScoreErrorBar": 0.016571005384325238,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 23
+    "sourceIndex": 24
   },
   {
     "averageRunCostUsd": 1.5497115256625724,
@@ -1322,60 +1375,60 @@
     "totalScoreErrorBar": 0.060483870967741965,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 24
+    "sourceIndex": 25
   },
   {
-    "averageRunCostUsd": 0.0397245618,
-    "averageRunCostUsdErrorBar": 0.0,
-    "averageRunDurationMs": 3672.6071428571427,
-    "averageRunDurationMsErrorBar": 0.0,
+    "averageRunCostUsd": 0.04342444575,
+    "averageRunCostUsdErrorBar": 0.003699883949999993,
+    "averageRunDurationMs": 3657.517857142857,
+    "averageRunDurationMsErrorBar": 15.089285714285552,
     "averageWebFetchesPerEval": null,
     "averageWebSearchesEstimated": false,
     "averageWebSearchesPerEval": null,
     "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "formattedName": "Z.ai: GLM 5.3 Flash",
-    "latestRunId": "jn78bgrr85e5t4p4hx5a82p7e58jjk5b",
-    "latestRunTime": 1795138619073.077,
+    "latestRunId": "jn7a8yxs473xzksz4wp0a9h2mh8kcpxj",
+    "latestRunTime": 1796314034430.2444,
     "matchesSelectedBenchmark": true,
     "model": "z-ai/glm-5.3-flash",
     "modelId": "k577ccwq3sp3wbfq33sxcw90318d9g8t",
     "openRouterFirstSeenAt": 1787752741000.0,
     "runCostIsEstimated": false,
-    "runCount": 1.0,
+    "runCount": 2.0,
     "scoreBenchmarkEvalCount": 124.0,
     "scoreBenchmarkMintedAt": 1794990493379.0,
     "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "scoreErrorBars": {
-      "000-fundamentals": 0.0,
+      "000-fundamentals": 0.13636363636363635,
       "001-data_modeling": 0.0,
       "002-queries": 0.0,
-      "003-mutations": 0.0,
-      "004-actions": 0.0,
-      "005-idioms": 0.0,
+      "003-mutations": 0.04999999999999999,
+      "004-actions": 0.04999999999999999,
+      "005-idioms": 0.1,
       "006-clients": 0.0,
-      "007-components": 0.0,
-      "008-vector_search": 0.0,
-      "009-file_storage": 0.0,
+      "007-components": 0.021739130434782608,
+      "008-vector_search": 0.16666666666666666,
+      "009-file_storage": 0.1,
       "010-errors": 0.0
     },
     "scores": {
-      "000-fundamentals": 0.5454545454545454,
+      "000-fundamentals": 0.40909090909090906,
       "001-data_modeling": 0.6470588235294118,
       "002-queries": 0.75,
-      "003-mutations": 0.6,
-      "004-actions": 0.4,
-      "005-idioms": 0.3,
+      "003-mutations": 0.6499999999999999,
+      "004-actions": 0.45,
+      "005-idioms": 0.4,
       "006-clients": 0.6666666666666666,
-      "007-components": 0.08695652173913043,
-      "008-vector_search": 0.0,
-      "009-file_storage": 0.2,
+      "007-components": 0.06521739130434782,
+      "008-vector_search": 0.16666666666666666,
+      "009-file_storage": 0.1,
       "010-errors": 0.0
     },
     "totalScore": 0.45161290322580644,
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 25
+    "sourceIndex": 26
   },
   {
     "averageRunCostUsd": 0.09505244611712035,
@@ -1428,7 +1481,7 @@
     "totalScoreErrorBar": 0.01612903225806453,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 26
+    "sourceIndex": 27
   },
   {
     "averageRunCostUsd": 0.7070949994931707,
@@ -1481,7 +1534,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 27
+    "sourceIndex": 28
   },
   {
     "averageRunCostUsd": 0.3511680697000001,
@@ -1534,7 +1587,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 28
+    "sourceIndex": 29
   },
   {
     "averageRunCostUsd": 0.11102577716551724,
@@ -1587,7 +1640,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 29
+    "sourceIndex": 30
   },
   {
     "averageRunCostUsd": 0.0923377026,
@@ -1640,7 +1693,7 @@
     "totalScoreErrorBar": 0.0,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 30
+    "sourceIndex": 31
   },
   {
     "averageRunCostUsd": 0.18940205604238303,
@@ -1693,6 +1746,6 @@
     "totalScoreErrorBar": 0.0040322580645161255,
     "webSearchTelemetryEvalCount": 0.0,
     "webUsageEvalCount": 0.0,
-    "sourceIndex": 31
+    "sourceIndex": 32
   }
 ]

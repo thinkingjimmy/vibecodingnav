@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-04",
+    kind: "board",
+    source: "surgehq.ai / theslopindex.com / eqbench.com / convex.dev",
+    text: tx(
+      "**sudo、Slop、创意写作与 Convex**：WebDev 和图片转网页公开页仍是 Cloudflare 403，11 月 13 日的快照没改。sudo 主榜 27 行。Fable 5.2 仍是 52.2%。Hy4（High reasoning）25.6% 是第 12，Hy4 Preview 仍是 15.6%，两行没有合并。Slop 87 行重算，3,309 票，捕获时间 Fri, 04 Dec 2026 01:05:48 GMT。机械轴逐项相同，id 仍是 echo 的一行改名为 Prose。第 1 仍是 DeepSeek V4.1 Flash，来源 24.38，页面仍是 24，本站仍是 76，Elo 仍是 1580（52 局）。创意写作导入 149 行。榜首仍是 gpt-6-astra，Elo 2174.8。Convex 仍是 124 题同一哈希，两列 33 行。GPT-6.1 Terra 重新出现：有指南 0.9596774193548387（显示 95.97），无指南 0.8790322580645161（显示 87.9）。写文档综合分随之重算。Web、Android、CLI 前五没变。",
+      "**sudo, Slop, creative writing, and Convex**: the WebDev and image-to-webdev pages are still Cloudflare 403, so the Nov 13 snapshots were not changed. The sudo main board has 27 rows. Fable 5.2 is still 52.2%. Hy4 (High reasoning) is #12 at 25.6%, and Hy4 Preview is still 15.6%. The two rows are not merged. The Slop Index recomputed all 87 rows at 3,309 votes, captured Fri, 04 Dec 2026 01:05:48 GMT. The mechanical axes match item by item. The row whose id is still echo is now named Prose. #1 is still DeepSeek V4.1 Flash at source 24.38. The page is still 24, this site is still 76, and Elo is still 1580 (52 games). Creative writing imported 149 rows. #1 is still gpt-6-astra at Elo 2174.8. Convex is still the same 124-task hash, with 33 rows in each column. GPT-6.1 Terra is back: With Guidelines 0.9596774193548387 (display 95.97), No Guidelines 0.8790322580645161 (display 87.9). The docs composite was recomputed. The Web, Android, and CLI top fives did not change.",
+    ),
+  },
+  {
     date: "12-03",
     kind: "board",
     source: "theslopindex.com / convex.dev",
