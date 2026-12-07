@@ -52,6 +52,38 @@
   },
   {
     "rank": 4,
+    "label": "Gemini 4 Neon",
+    "score": 33.3,
+    "scoreText": "33.3",
+    "ciText": "18.0–48.0",
+    "ciLow": 18.0,
+    "ciHigh": 48.0,
+    "latency": "25.6",
+    "runCost": "$1139.2",
+    "weights": "closed",
+    "agent": "antigravity-cli",
+    "effort": "xhigh",
+    "completion": "84.5",
+    "letter": "G"
+  },
+  {
+    "rank": 5,
+    "label": "GPT 6.2 Astra",
+    "score": 31.3,
+    "scoreText": "31.3",
+    "ciText": "17.3–45.3",
+    "ciLow": 17.3,
+    "ciHigh": 45.3,
+    "latency": "14.1",
+    "runCost": "$321.8",
+    "weights": "closed",
+    "agent": "codex",
+    "effort": "max",
+    "completion": "85.2",
+    "letter": "G"
+  },
+  {
+    "rank": 6,
     "label": "GPT 6.1 Sol",
     "score": 29.3,
     "scoreText": "29.3",
@@ -68,7 +100,23 @@
     "vendor": "openai"
   },
   {
-    "rank": 5,
+    "rank": 7,
+    "label": "Gemini 4 Hydrogen",
+    "score": 28.7,
+    "scoreText": "28.7",
+    "ciText": "14.7–43.3",
+    "ciLow": 14.7,
+    "ciHigh": 43.3,
+    "latency": "43.6",
+    "runCost": "$349.5",
+    "weights": "closed",
+    "agent": "antigravity-cli",
+    "effort": "xhigh",
+    "completion": "81.4",
+    "letter": "G"
+  },
+  {
+    "rank": 7,
     "label": "GPT 6.1 Terra",
     "score": 28.7,
     "scoreText": "28.7",
@@ -85,7 +133,7 @@
     "vendor": "openai"
   },
   {
-    "rank": 6,
+    "rank": 9,
     "label": "GPT 6 Astra",
     "score": 28.0,
     "scoreText": "28.0",
@@ -102,23 +150,23 @@
     "vendor": "openai"
   },
   {
-    "rank": 7,
-    "label": "Gemini 4 Neon",
-    "score": 26.0,
-    "scoreText": "26.0",
-    "ciText": "12.0–40.7",
-    "ciLow": 12.0,
-    "ciHigh": 40.7,
-    "latency": "25.3",
-    "runCost": "$624.0",
+    "rank": 9,
+    "label": "GPT 6.2 Sol",
+    "score": 28.0,
+    "scoreText": "28.0",
+    "ciText": "14.7–42.0",
+    "ciLow": 14.7,
+    "ciHigh": 42.0,
+    "latency": "11.8",
+    "runCost": "$91.5",
     "weights": "closed",
-    "agent": "antigravity-sdk",
-    "effort": "high",
-    "completion": "81.3",
-    "letter": "N"
+    "agent": "codex",
+    "effort": "max",
+    "completion": "79.7",
+    "letter": "G"
   },
   {
-    "rank": 8,
+    "rank": 11,
     "label": "Qwen4-Max",
     "score": 24.7,
     "scoreText": "24.7",
@@ -134,7 +182,7 @@
     "letter": "Q"
   },
   {
-    "rank": 9,
+    "rank": 12,
     "label": "Kimi K3.1 Pro",
     "score": 24.0,
     "scoreText": "24.0",
@@ -151,7 +199,7 @@
     "vendor": "kimi"
   },
   {
-    "rank": 10,
+    "rank": 13,
     "label": "Gemini 4 Carbon",
     "score": 23.3,
     "scoreText": "23.3",
@@ -168,7 +216,7 @@
     "vendor": "google"
   },
   {
-    "rank": 11,
+    "rank": 14,
     "label": "Claude Fable 5.1",
     "score": 22.7,
     "scoreText": "22.7",
@@ -185,7 +233,7 @@
     "vendor": "anthropic"
   },
   {
-    "rank": 12,
+    "rank": 15,
     "label": "Gemini 4 Argon",
     "score": 21.3,
     "scoreText": "21.3",
@@ -202,23 +250,7 @@
     "vendor": "google"
   },
   {
-    "rank": 12,
-    "label": "Gemini 4 Hydrogen",
-    "score": 21.3,
-    "scoreText": "21.3",
-    "ciText": "9.3–33.3",
-    "ciLow": 9.3,
-    "ciHigh": 33.3,
-    "latency": "21.7",
-    "runCost": "$157.2",
-    "weights": "closed",
-    "agent": "antigravity-sdk",
-    "effort": "high",
-    "completion": "77.8",
-    "letter": "H"
-  },
-  {
-    "rank": 14,
+    "rank": 16,
     "label": "Claude Haiku 5.5",
     "score": 20.7,
     "scoreText": "20.7",
@@ -235,7 +267,7 @@
     "vendor": "anthropic"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "DeepSeek V4.1 Flash 1017",
     "score": 17.3,
     "scoreText": "17.3",
@@ -252,7 +284,7 @@
     "vendor": "deepseek"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Inkling 2 Small",
     "score": 16.7,
     "scoreText": "16.7",
@@ -268,7 +300,7 @@
     "letter": "I"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "label": "Muse Wonder",
     "score": 13.3,
     "scoreText": "13.3",
@@ -285,7 +317,7 @@
     "vendor": "meta"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "Qwen3.8 Max",
     "score": 12.5,
     "scoreText": "12.5",
@@ -302,7 +334,7 @@
     "vendor": "qwen"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Kimi K3",
     "score": 12.0,
     "scoreText": "12.0",
@@ -319,7 +351,7 @@
     "vendor": "kimi"
   },
   {
-    "rank": 20,
+    "rank": 22,
     "label": "GPT 6 Luna",
     "score": 10.7,
     "scoreText": "10.7",
@@ -336,7 +368,7 @@
     "vendor": "openai"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "label": "Gemini 3.8 Flash",
     "score": 8.0,
     "scoreText": "8.0",
@@ -353,7 +385,7 @@
     "vendor": "google"
   },
   {
-    "rank": 22,
+    "rank": 24,
     "label": "Gemini 3.7 Flash",
     "score": 7.3,
     "scoreText": "7.3",
@@ -362,7 +394,7 @@
     "ciHigh": 14.7,
     "latency": "9.9",
     "runCost": "$26.0",
-    "weights": "open",
+    "weights": "closed",
     "agent": "antigravity-sdk",
     "effort": "default",
     "completion": "50.1",

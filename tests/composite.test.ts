@@ -78,8 +78,8 @@ describe("composite method C", () => {
       [1, "claude-fable-5-2", 98],
       [2, "claude-sonnet-5-5", 93],
       [3, "claude-opus-5-5", 91],
-      [4, "gpt-6-astra", 78],
-      [5, "label:Gemini 4 Neon", 76],
+      [4, "label:Gemini 4 Neon", 83],
+      [5, "gpt-6-astra", 78],
     ]);
     expect(rows[0]?.cells.map((cell) => cell ? [cell.rank, Math.round(cell.normalized)] : null)).toEqual([
       [1, 100],
@@ -108,11 +108,11 @@ describe("composite method C", () => {
     ]);
     const rows = computeComposite(boards);
     expect(rows.slice(0, 5).map((row) => [row.rank, row.key.replace(/^(model:|label:)/, ""), row.display])).toEqual([
-      [1, "kimi-k3-1-pro", 84],
-      [2, "gpt-6-sol", 82],
-      [2, "claude-opus-5", 82],
-      [4, "GPT-6.1 Terra Pro", 81],
-      [5, "claude-fable-5-1", 80],
+      [1, "Prose", 83],
+      [2, "kimi-k3-1-pro", 79],
+      [3, "glm-5-3", 76],
+      [4, "gpt-6-sol", 75],
+      [4, "claude-opus-5", 75],
     ]);
     const astra = rows.find((row) => row.key === "model:gpt-6-astra")!;
     expect(astra.homeEligible).toBe(true);
@@ -122,7 +122,7 @@ describe("composite method C", () => {
     expect(luna.cells[0]?.rank).toBe(15);
     expect(luna.display).toBeLessThan(astra.display);
     const haiku = rows.find((row) => row.key === "model:claude-haiku-5-5")!;
-    expect(haiku.cells[0]?.rank).toBe(19);
+    expect(haiku.cells[0]?.rank).toBe(62);
   });
 
   it("halves weight for preliminary rows and missing boards", () => {
@@ -224,14 +224,14 @@ describe("composite method C", () => {
     expect(home[1]?.rows[0]?.unit).toBeUndefined();
     expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#1 · 100"]);
     expect(home[2]?.rows.map((row) => row.score)).toEqual(["95", "92", "90", "85", "81"]);
-    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "84" });
+    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "79" });
     expect(home[3]?.rows.map((row) => [row.name, row.score]).slice(0, 4)).toEqual([
-      ["Kimi K3.1 Pro", "84"],
-      ["GPT 6 Sol", "82"],
-      ["Claude Opus 5", "82"],
-      ["Claude Fable 5.1", "80"],
+      ["Kimi K3.1 Pro", "79"],
+      ["GLM-5.3", "76"],
+      ["GPT 6 Sol", "75"],
+      ["Claude Opus 5", "75"],
     ]);
-    expect(home[3]?.rows.some((row) => row.name === "GPT-6.1 Terra Pro")).toBe(false);
+    expect(home[3]?.rows.some((row) => row.name === "Prose")).toBe(false);
     expect(home).toHaveLength(4);
   });
 });

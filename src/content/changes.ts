@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-07",
+    kind: "board",
+    source: "developer.android.com / theslopindex.com / convex.dev",
+    text: tx(
+      "**Android、Slop 与 Convex**：WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。Android 长程 24 行，页面日期 December 2nd。Fable 与 Sonnet 仍并列 40.0。Neon xhigh 33.3 是第 4，和已经不在表里的 Neon high 不是同一行。Slop 87 行重算，3,529 票，捕获时间 Mon, 07 Dec 2026 01:10:14 GMT。机械文件 etag 与 12-04 相同。第 1 是没有模型页的 Prose，来源 19.70，Elo 1665（72 局）。DeepSeek 是第 2，来源 30.00，Elo 仍是 1580（52 局），机械分仍是 22.3。Convex 仍是 124 题同一哈希。有指南 Neon 新跑为 0.9899193548387097（显示 98.99），单独第 2。Fable 仍是第 1。",
+      "**Android, Slop, and Convex**: the WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. Android long-horizon has 24 rows. The page date is December 2nd. Fable and Sonnet still tie at 40.0. Neon xhigh at 33.3 is #4, and it is not the Neon high row, which is no longer on the table. The Slop Index recomputed all 87 rows at 3,529 votes, captured Mon, 07 Dec 2026 01:10:14 GMT. The mechanical file has the same etag as Dec 4. #1 is Prose, which has no model page, at source 19.70, Elo 1665 (72 games). DeepSeek is #2 at source 30.00. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. Convex is still the same 124-task hash. With Guidelines, Neon is a new run at 0.9899193548387097 (display 98.99), alone at #2. Fable is still #1.",
+    ),
+  },
+  {
     date: "12-04",
     kind: "board",
     source: "surgehq.ai / theslopindex.com / eqbench.com / convex.dev",

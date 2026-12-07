@@ -9,6 +9,15 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-07
+
+### 变更
+
+- LMArena WebDev 没有改。公开页和 `https://arena.ai/leaderboard/code/webdev` 仍是 Cloudflare 403。快照仍是 2026-11-13 的 159 行。图片转网页仍是 66 行。
+- Android Bench 2.0 长程同步为 24 行。页面写 Latest results as of December 2nd。Fable 5.2 与 Sonnet 5.5 仍并列 40.0。新的是另一档：Neon xhigh 33.3 第 4，GPT 6.2 Astra max 31.3 第 5，Hydrogen xhigh 28.7 与 Terra 28.7 并列第 7，GPT 6.2 Sol max 28.0 与 Astra high 28.0 并列第 9。原先的 Neon high 和 Hydrogen high 不在表里，没有补回。1.0 的 32 行通过率没变。
+- The Slop Index 按 Mon, 07 Dec 2026 01:10:14 GMT 的现场投票重算 87 行（3,529 票）。机械文件 etag 与 12-04 相同，机械轴相同。第 1 是没有模型页的 Prose，来源 19.70，Elo 1665（72 局）。DeepSeek V4.1 Flash 是第 2，来源 30.00，页面 30，本站 70，Elo 仍是 1580（52 局），机械分仍是 22.3。
+- Convex 先核对版本：仍是 124 题，同一哈希。两列仍是 33 行。有指南 Fable 仍是 0.9946236559139785，单独第 1。Neon 新跑为 0.9899193548387097（显示 98.99，4 次，2026-12-05 20:04:31 UTC），单独第 2。Opus 与 Argon 仍并列第 3。无指南列也有新跑，榜首没变。
+
 ## 2026-12-04
 
 ### 变更

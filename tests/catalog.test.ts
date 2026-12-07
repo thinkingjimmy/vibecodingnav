@@ -211,7 +211,7 @@ describe("picks", () => {
 
     const android = getScenario("zh", "android-app");
     expect(android?.boards.map((board) => [board.id, board.rows.length])).toEqual([
-      ["current", 22],
+      ["current", 24],
       ["sudo", 27],
       ["deepswe", 28],
       ["frontiercode", 144],
@@ -220,25 +220,27 @@ describe("picks", () => {
       [1, "Claude Fable 5.2", "claude-code", "max", "40.0", "24.0–54.7", "87.7", "84.3", "$2989.6"],
       [1, "Claude Sonnet 5.5", "claude-code", "max", "40.0", "24.0–56.0", "80.9", "70.7", "$1574.9"],
       [3, "Claude Opus 5.5", "claude-code", "max", "37.3", "22.0–52.0", "85.6", "56.6", "$1150.3"],
-      [4, "GPT 6.1 Sol", "codex", "max", "29.3", "15.3–42.7", "82.8", "26.6", "$99.5"],
-      [5, "GPT 6.1 Terra", "codex", "max", "28.7", "14.0–42.7", "81.1", "18.7", "$178.3"],
-      [6, "GPT 6 Astra", "codex", "high", "28.0", "13.3–42.0", "82.2", "7.9", "$375.7"],
-      [7, "Gemini 4 Neon", "antigravity-sdk", "high", "26.0", "12.0–40.7", "81.3", "25.3", "$624.0"],
-      [8, "Qwen4-Max", "qwen-coder", "xhigh", "24.7", "13.3–36.7", "80.8", "34.2", "$147.7"],
-      [9, "Kimi K3.1 Pro", "kimi-code", "max", "24.0", "12.0–37.3", "82.3", "27.4", "$317.4"],
-      [10, "Gemini 4 Carbon", "antigravity-sdk", "high", "23.3", "11.3–36.7", "83.7", "31.0", "$183.6"],
-      [11, "Claude Fable 5.1", "claude-code", "high", "22.7", "10.7–36.0", "82.4", "22.2", "$492.6"],
-      [12, "Gemini 4 Argon", "antigravity-sdk", "high", "21.3", "10.0–33.3", "81.8", "52.8", "$267.6"],
-      [12, "Gemini 4 Hydrogen", "antigravity-sdk", "high", "21.3", "9.3–33.3", "77.8", "21.7", "$157.2"],
-      [14, "Claude Haiku 5.5", "claude-code", "max", "20.7", "8.0–33.3", "74.3", "22.9", "$191.4"],
-      [15, "DeepSeek V4.1 Flash 1017", "opencode", "high", "17.3", "6.7–28.7", "71.2", "12.0", "$9.9"],
-      [16, "Inkling 2 Small", "pi", "high", "16.7", "7.3–28.7", "71.7", "38.2", "$139.4"],
-      [17, "Muse Wonder", "muse-code", "max", "13.3", "4.7–22.7", "74.6", "14.4", "$271.9"],
-      [18, "Qwen3.8 Max", "qwen-coder", "default", "12.5", "4.2–21.7", "75.0", "45.4", "$258.4"],
-      [19, "Kimi K3", "kimi-code", "max", "12.0", "3.3–22.0", "72.8", "66.2", "$418.3"],
-      [20, "GPT 6 Luna", "codex", "default", "10.7", "4.0–17.3", "53.2", "6.2", "$5.3"],
-      [21, "Gemini 3.8 Flash", "antigravity-sdk", "default", "8.0", "3.3–13.3", "47.4", "12.1", "$34.5"],
-      [22, "Gemini 3.7 Flash", "antigravity-sdk", "default", "7.3", "1.3–14.7", "50.1", "9.9", "$26.0"],
+      [4, "Gemini 4 Neon", "antigravity-cli", "xhigh", "33.3", "18.0–48.0", "84.5", "25.6", "$1139.2"],
+      [5, "GPT 6.2 Astra", "codex", "max", "31.3", "17.3–45.3", "85.2", "14.1", "$321.8"],
+      [6, "GPT 6.1 Sol", "codex", "max", "29.3", "15.3–42.7", "82.8", "26.6", "$99.5"],
+      [7, "Gemini 4 Hydrogen", "antigravity-cli", "xhigh", "28.7", "14.7–43.3", "81.4", "43.6", "$349.5"],
+      [7, "GPT 6.1 Terra", "codex", "max", "28.7", "14.0–42.7", "81.1", "18.7", "$178.3"],
+      [9, "GPT 6 Astra", "codex", "high", "28.0", "13.3–42.0", "82.2", "7.9", "$375.7"],
+      [9, "GPT 6.2 Sol", "codex", "max", "28.0", "14.7–42.0", "79.7", "11.8", "$91.5"],
+      [11, "Qwen4-Max", "qwen-coder", "xhigh", "24.7", "13.3–36.7", "80.8", "34.2", "$147.7"],
+      [12, "Kimi K3.1 Pro", "kimi-code", "max", "24.0", "12.0–37.3", "82.3", "27.4", "$317.4"],
+      [13, "Gemini 4 Carbon", "antigravity-sdk", "high", "23.3", "11.3–36.7", "83.7", "31.0", "$183.6"],
+      [14, "Claude Fable 5.1", "claude-code", "high", "22.7", "10.7–36.0", "82.4", "22.2", "$492.6"],
+      [15, "Gemini 4 Argon", "antigravity-sdk", "high", "21.3", "10.0–33.3", "81.8", "52.8", "$267.6"],
+      [16, "Claude Haiku 5.5", "claude-code", "max", "20.7", "8.0–33.3", "74.3", "22.9", "$191.4"],
+      [17, "DeepSeek V4.1 Flash 1017", "opencode", "high", "17.3", "6.7–28.7", "71.2", "12.0", "$9.9"],
+      [18, "Inkling 2 Small", "pi", "high", "16.7", "7.3–28.7", "71.7", "38.2", "$139.4"],
+      [19, "Muse Wonder", "muse-code", "max", "13.3", "4.7–22.7", "74.6", "14.4", "$271.9"],
+      [20, "Qwen3.8 Max", "qwen-coder", "default", "12.5", "4.2–21.7", "75.0", "45.4", "$258.4"],
+      [21, "Kimi K3", "kimi-code", "max", "12.0", "3.3–22.0", "72.8", "66.2", "$418.3"],
+      [22, "GPT 6 Luna", "codex", "default", "10.7", "4.0–17.3", "53.2", "6.2", "$5.3"],
+      [23, "Gemini 3.8 Flash", "antigravity-sdk", "default", "8.0", "3.3–13.3", "47.4", "12.1", "$34.5"],
+      [24, "Gemini 3.7 Flash", "antigravity-sdk", "default", "7.3", "1.3–14.7", "50.1", "9.9", "$26.0"],
     ]);
     const archived = getBenchmark("zh", "android-bench")?.versions?.find((version) => version.id === "1.0");
     expect(archived?.archived).toBe(true);
@@ -256,19 +258,20 @@ describe("picks", () => {
       ["creative", 149],
     ]);
     const slop = writeDocs?.boards[0]?.rows ?? [];
-    expect(slop[0]).toMatchObject({ name: "DeepSeek V4.1 Flash", rank: 1, score: "76" });
-    expect(slop[1]).toMatchObject({ name: "GPT-6.1 Terra Pro", rank: 2, score: "74" });
-    expect(slop[1]?.href).toBeUndefined();
-    expect(slop[2]).toMatchObject({ name: "GPT-5.6 Sol", rank: 3, score: "73", price: "$17.5" });
-    expect(slop[3]).toMatchObject({ name: "Inkling 2 Mini", rank: 4, score: "72" });
-    expect(slop[7]).toMatchObject({ name: "Beam 1.0", rank: 8, score: "71" });
+    expect(slop[0]).toMatchObject({ name: "Prose", rank: 1, score: "80" });
+    expect(slop[0]?.href).toBeUndefined();
+    expect(slop[1]).toMatchObject({ name: "DeepSeek V4.1 Flash", rank: 2, score: "70" });
+    expect(slop[2]).toMatchObject({ name: "GPT-6.2 Astra Pro", rank: 3, score: "70" });
+    expect(slop[2]?.href).toBeUndefined();
+    expect(slop[3]).toMatchObject({ name: "GPT-5.6 Sol", rank: 4, score: "67", price: "$17.5" });
+    expect(slop[7]).toMatchObject({ name: "Mercury 2.5", rank: 8, score: "64" });
     expect(slop[7]?.href).toBeUndefined();
-    expect(slop[8]).toMatchObject({ name: "GPT-6 Sol Pro", rank: 9, score: "70" });
+    expect(slop[8]).toMatchObject({ name: "Motif 3", rank: 9, score: "64" });
     expect(slop[8]?.href).toBeUndefined();
-    expect(slop.find((row) => row.name === "Grok 4.6")).toMatchObject({ rank: 16, score: "69" });
-    expect(slop.find((row) => row.name === "Particle 1")).toMatchObject({ rank: 11, score: "69" });
+    expect(slop.find((row) => row.name === "Grok 4.6")).toMatchObject({ rank: 13, score: "63" });
+    expect(slop.find((row) => row.name === "Particle 1")).toMatchObject({ rank: 10, score: "64" });
     expect(slop.find((row) => row.name === "Particle 1")?.href).toBeUndefined();
-    expect(slop[86]).toMatchObject({ name: "DeepSeek V4.1 Flash (1017)", rank: 87, score: "41" });
+    expect(slop[86]).toMatchObject({ name: "MiMo V2.6 Flash", rank: 87, score: "31" });
     expect(getBenchmark("zh", "slop-index")?.leaderboard).toHaveLength(87);
     const creative = getBenchmark("zh", "eqbench-creative-writing");
     expect(creative?.leaderboard).toHaveLength(149);
@@ -280,7 +283,7 @@ describe("picks", () => {
     const androidBench = getBenchmark("zh", "android-bench");
     expect(androidBench?.versions?.map((version) => version.id)).toEqual(["2.0", "1.0"]);
     expect(androidBench?.versions?.[0]?.current).toBe(true);
-    expect(androidBench?.leaderboard).toHaveLength(22);
+    expect(androidBench?.leaderboard).toHaveLength(24);
     expect(androidBench?.leaderboard?.[0]).toMatchObject({ name: "Claude Fable 5.2", agent: "claude-code", score: "40.0", rank: 1 });
     expect(androidBench?.leaderboard?.[1]).toMatchObject({ name: "Claude Sonnet 5.5", agent: "claude-code", score: "40.0", rank: 1 });
     expect(getBenchmark("en", "android-bench")?.versions?.[1]?.label).toBe("1.0");
@@ -299,8 +302,8 @@ describe("picks", () => {
       ["slop-index", "像真人", "article", 1],
       ["eqbench-creative-writing", "创意写作", "pen-nib", 0.6],
     ]);
-    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/Kimi K3\.1 Pro/);
-    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/0 项第一/);
+    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/Prose/);
+    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/1 项/);
     expect(getScenario("en", "web-frontend")?.takeaway?.sentence).toMatch(/first on/i);
     expect(web?.fusion.columns.map((column) => [column.id, column.weight])).toEqual([
       ["lmarena-webdev", 1],
@@ -404,8 +407,8 @@ describe("picks", () => {
       ["claude-fable-5-2", "98"],
       ["claude-sonnet-5-5", "93"],
       ["claude-opus-5-5", "91"],
+      [undefined, "83"],
       ["gpt-6-astra", "78"],
-      [undefined, "76"],
     ]);
 
     const cli = getScenario("zh", "cli-devops");
@@ -509,12 +512,12 @@ describe("picks", () => {
     expect(home[2]?.sources?.map((source) => source.name)).toEqual(["Terminal-Bench 4.0", "DeepSWE v1.1", "FrontierCode"]);
     expect(home[3]?.title).toBe("写文档和文案");
     expect(home[3]?.sources?.map((source) => source.name)).toEqual(["The Slop Index", "EQ-Bench Creative Writing v3"]);
-    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", rankLabel: "1" });
+    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", rankLabel: "2" });
     expect(home[3]?.rows.map((row) => row.name).slice(0, 4)).toEqual([
       "Kimi K3.1 Pro",
+      "GLM-5.3",
       "GPT 6 Sol",
       "Claude Opus 5",
-      "Claude Fable 5.1",
     ]);
     expect(home).toHaveLength(4);
   });
@@ -535,15 +538,15 @@ describe("picks", () => {
       "GPT-6.2 Astra",
       "Gemini 4 Neon",
       "GPT-6.1 Sol",
-      "Claude Opus 5.5",
       "Gemini 4 Argon",
+      "Claude Opus 5.5",
       "Gemini 4 Carbon",
       "GPT-6.2 Sol",
     ]);
     expect(convex?.rows[0]).toMatchObject({ baseline: "95.7", assisted: "99.46", rank: 1, delta: "+3.76" });
     expect(convex?.rows[1]?.href).toBeUndefined();
     expect(convex?.rows[2]?.href).toBeUndefined();
-    expect(convex?.rows[4]).toMatchObject({ baseline: "90.32", assisted: "98.79" });
+    expect(convex?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.32", assisted: "98.79" });
     expect(convex?.rows[0]?.web).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Amazon Ergo")?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "GPT-6.1 Terra")).toMatchObject({ baseline: "87.9", assisted: "95.97" });
@@ -567,15 +570,15 @@ describe("picks", () => {
     expect(argon?.runCount).toBe(10);
     const assisted = content.results.filter((row) => row.benchmark === "convex-evals" && row.arm === "assisted" && row.version === "112");
     const currentAssisted = content.results.filter((row) => row.benchmark === "convex-evals" && row.arm === "assisted" && row.version === "124");
-    expect(currentAssisted.find((row) => row.modelSlug === "claude-fable-5-2")).toMatchObject({ score: 99.46, rank: 1, asOf: "2026-12-04" });
-    expect(currentAssisted.find((row) => row.modelSlug === "gemini-4-argon")).toMatchObject({ score: 98.79, rank: 2, asOf: "2026-12-04" });
-    expect(currentAssisted.find((row) => row.modelSlug === "claude-opus-5-5")).toMatchObject({ score: 98.79, rank: 2, asOf: "2026-12-04" });
-    expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")).toMatchObject({ score: 98.66, rank: 4 });
+    expect(currentAssisted.find((row) => row.modelSlug === "claude-fable-5-2")).toMatchObject({ score: 99.46, rank: 1, asOf: "2026-12-07" });
+    expect(currentAssisted.find((row) => row.modelSlug === "gemini-4-argon")).toMatchObject({ score: 98.79, rank: 3, asOf: "2026-12-07" });
+    expect(currentAssisted.find((row) => row.modelSlug === "claude-opus-5-5")).toMatchObject({ score: 98.79, rank: 3, asOf: "2026-12-07" });
+    expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")).toMatchObject({ score: 98.99, rank: 2 });
     expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")?.modelSlug).toBeUndefined();
-    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-sol")).toMatchObject({ score: 98.39, rank: 5, asOf: "2026-12-04" });
-    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Astra")).toMatchObject({ score: 96.94, rank: 7 });
-    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Sol")).toMatchObject({ score: 93.28, rank: 12 });
-    expect(currentAssisted.find((row) => row.modelSlug === "muse-wonder")).toMatchObject({ score: 92.74, rank: 13 });
+    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-sol")).toMatchObject({ score: 98.39, rank: 5, asOf: "2026-12-07" });
+    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Astra")).toMatchObject({ score: 97.04, rank: 7 });
+    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Sol")).toMatchObject({ score: 93.2, rank: 12 });
+    expect(currentAssisted.find((row) => row.modelSlug === "muse-wonder")).toMatchObject({ score: 93.01, rank: 13 });
     expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-luna")).toMatchObject({ score: 86.29, rank: 21 });
     expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-terra")).toMatchObject({ score: 95.97, rank: 8 });
     expect(currentAssisted.find((row) => row.label === "Step 5 Preview")?.modelSlug).toBeUndefined();
@@ -600,8 +603,8 @@ describe("picks", () => {
     expect(archivedConvex?.evalBoard?.showWeb).toBe(true);
     expect(archivedConvex?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.54", assisted: "98.81" });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.7", assisted: "99.46", rank: 1 });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ assisted: "98.79", rank: 6 });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "91.4", assisted: "98.66", rank: 3 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ assisted: "98.79", rank: 5 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "91.13", assisted: "98.99", rank: 3 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.some((row) => row.name === "Gemini 3.1 Pro Preview")).toBe(false);
     const summary = getModel("zh", "claude-fable-5-2")?.summary ?? "";
     expect(summary).toContain("0.9880952380952381");
@@ -612,24 +615,26 @@ describe("picks", () => {
     for (let index = 1; index < slopRows.length; index += 1) {
       expect(slopRows[index]?.sourceSlopRaw).toBeGreaterThanOrEqual(slopRows[index - 1]?.sourceSlopRaw ?? 0);
     }
-    expect(slopRows[0]).toMatchObject({ label: "DeepSeek V4.1 Flash", sourceSlopRaw: 24.38, sourceSlop: 24, score: 76, modelSlug: "deepseek-v4-1-flash" });
-    expect(slopRows[1]).toMatchObject({ label: "GPT-6.1 Terra Pro", sourceSlopRaw: 26.29, sourceSlop: 26, score: 74 });
-    expect(slopRows[1]?.modelSlug).toBeUndefined();
-    expect(slopRows[2]).toMatchObject({ label: "GPT-5.6 Sol", sourceSlopRaw: 27.32, sourceSlop: 27, score: 73 });
+    expect(slopRows[0]).toMatchObject({ label: "Prose", sourceSlopRaw: 19.7, sourceSlop: 20, score: 80 });
+    expect(slopRows[0]?.modelSlug).toBeUndefined();
+    expect(slopRows[1]).toMatchObject({ label: "DeepSeek V4.1 Flash", sourceSlopRaw: 30, sourceSlop: 30, score: 70, modelSlug: "deepseek-v4-1-flash" });
+    expect(slopRows[2]).toMatchObject({ label: "GPT-6.2 Astra Pro", sourceSlopRaw: 30.22, sourceSlop: 30, score: 70 });
+    expect(slopRows[2]?.modelSlug).toBeUndefined();
+    expect(slopRows[3]).toMatchObject({ label: "GPT-5.6 Sol", sourceSlopRaw: 33.35, sourceSlop: 33, score: 67 });
     expect(slopRows.find((row) => row.label === "Mercury 2.5")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Hunyuan 4")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Inkling Small")).toBeDefined();
-    expect(slopRows.find((row) => row.label === "GPT-6 Sol Pro")).toMatchObject({ rank: 9, sourceSlopRaw: 29.58, sourceSlop: 30, score: 70 });
-    expect(slopRows.find((row) => row.label === "Grok 4.6")).toMatchObject({ rank: 16, sourceSlopRaw: 31.34, sourceSlop: 31, score: 69, modelSlug: "grok-4-6" });
-    expect(slopRows.find((row) => row.label === "GLM-5.3 Prime")?.rank).toBe(34);
+    expect(slopRows.find((row) => row.label === "GPT-6 Sol Pro")).toMatchObject({ rank: 7, sourceSlopRaw: 35.1, sourceSlop: 35, score: 65 });
+    expect(slopRows.find((row) => row.label === "Grok 4.6")).toMatchObject({ rank: 13, sourceSlopRaw: 36.86, sourceSlop: 37, score: 63, modelSlug: "grok-4-6" });
+    expect(slopRows.find((row) => row.label === "GLM-5.3 Prime")?.rank).toBe(36);
     const particle = slopRows.find((row) => row.label === "Particle 1");
-    expect(particle).toMatchObject({ rank: 11, sourceSlopRaw: 30.74, sourceSlop: 31, score: 69 });
+    expect(particle).toMatchObject({ rank: 10, sourceSlopRaw: 36.37, sourceSlop: 36, score: 64 });
     expect(particle?.modelSlug).toBeUndefined();
-    expect(particle?.score).toBe(69);
-    expect(particle?.sourceSlop).toBe(31);
-    expect(slopRows.find((row) => row.label === "Nex N2.6")?.rank).toBe(40);
-    expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.rank).toBe(64);
+    expect(particle?.score).toBe(64);
+    expect(particle?.sourceSlop).toBe(36);
+    expect(slopRows.find((row) => row.label === "Nex N2.6")?.rank).toBe(26);
+    expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.rank).toBe(57);
     expect(slopRows.find((row) => row.label === "Muse Ember")?.modelSlug).toBeUndefined();
 
     const next = getItem("en", "prompt", "nextjs-agents-md")?.evalView?.rows ?? [];
@@ -682,15 +687,15 @@ describe("backlinks", () => {
 
 describe("stale picks", () => {
   it("withholds the android model once the board is past 90 days", () => {
-    expect(resolvePicks("android-app", "2027-02-23").top?.modelSlug).toBe("claude-fable-5-2");
+    expect(resolvePicks("android-app", "2027-03-02").top?.modelSlug).toBe("claude-fable-5-2");
     const live = getBuild("zh", "android-app");
     expect(live?.roles[0]?.primary.name).toBe("Claude Fable 5.2");
     expect(live?.roles[0]?.alternative).toContain("Claude Opus 5.5");
     expect(live?.roles[0]?.alternative).toContain("不到一半");
-    expect(resolvePicks("android-app", "2027-02-24").top).toBeUndefined();
-    expect(resolvePicks("android-app", "2027-02-24").stale).toBe(true);
+    expect(resolvePicks("android-app", "2027-03-03").top).toBeUndefined();
+    expect(resolvePicks("android-app", "2027-03-03").stale).toBe(true);
 
-    const build = getBuild("zh", "android-app", "2027-02-24");
+    const build = getBuild("zh", "android-app", "2027-03-03");
     expect(build?.stale).toBe(true);
     expect(build?.roles[0]?.primary.stale).toBe(true);
     expect(build?.roles[0]?.primary.name).toBe("模型推荐已撤下");
