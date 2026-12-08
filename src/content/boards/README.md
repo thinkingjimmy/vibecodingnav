@@ -17,7 +17,7 @@ deepswe.json: DeepSWE v1.1 的 28 行 Best 配置，2026-10-11 从 https://deeps
 frontiercode.json: FrontierCode 2.0 当前 Main，2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取。subsets.main 是 132。36 个模型、144 行。Claude Fable 5.2 xhigh 精确值 0.5018，页面 50.2%。不和 10-28 快照相减
 frontiercode-2026-10-28.json: FrontierCode 2.0 的 2026-10-28 快照，102 行、26 个模型。Obsidian 3 high 46.8%。可选历史版本，不补进当前榜
 frontiercode-1.json: FrontierCode 1.1 Main 的 130 行归档，2026-10-13 从旧 data.json 的 v1_1 抓取
-slop-index.json: The Slop Index 87 行，2026-12-07 重算。机械文件 etag 与 12-04 相同，仍是 full-merged-v8。人群 Elo 响应 Date 为 Mon, 07 Dec 2026 01:10:14 GMT，3,529 票。第 1 是 Prose，来源 19.70，页面 20，本站 80，Elo 1665（72 局），没有 modelSlug。DeepSeek V4.1 Flash 是第 2，来源 30.00，页面 30，本站 70，Elo 1580
+slop-index.json: The Slop Index 87 行，2026-12-08 重算。机械文件与 12-07 逐字节相同，etag 9b8e2bad9d9e692fcda3b746fbe56af7，仍是 full-merged-v8。人群 Elo 响应 Date 为 Tue, 08 Dec 2026 01:19:11 GMT，3,578 票。第 1 仍是 Prose，来源 19.70，页面 20，本站 80，Elo 1691（76 局），没有 modelSlug。DeepSeek V4.1 Flash 是第 3，来源 32.49，页面 32，本站 68，Elo 1580
 eqbench-creative-writing.json: EQ-Bench Creative Writing v3 149 行，2026-12-04 从 creative_writing.js 嵌入 CSV 抓取全部 6 列。主指标仍是 Elo。gpt-6-astra 2174.8 第 1。星号新模型 Amazon-FMR/Ergo、glm-5.4、gemini-4-carbon 留在表里。rubric 不进综合分
 
 这些文件是来源页的逐行副本。`results.ts` 只做模型页映射，不删行、不重排。框架评测的行写在 `results.ts`，不进这些 JSON。Slop Index 是唯一在入库前反转名次与分数方向的榜，说明写在基准与场景文案里。

@@ -95,7 +95,7 @@ export const models: Model[] = [
       "First on EQ-Bench Creative Writing v3 (Elo 2174.8). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. 10th on sudo L7 at 31.1%.",
     ),
     why: [
-      tx("EQ-Bench Creative Writing Elo 仍居首，2174.8。Slop 全表第 1 是没有模型页的 Prose，来源 19.70，Elo 1665（72 局）。DeepSeek V4.1 Flash 是第 2，来源 30.00，页面 30，本站 70，Elo 仍是 1580（52 局），机械分仍是 22.3。机械轴没变，移动来自归一化。", "Still first on Creative Writing Elo, at 2174.8. On the full Slop table, Prose, which has no model page, is #1 at source 19.70, Elo 1665 (72 games). DeepSeek V4.1 Flash is #2 at source 30.00, page 30, this site 70. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. The mechanical axes did not change. The move is normalization."),
+      tx("EQ-Bench Creative Writing Elo 仍居首，2174.8。Slop 全表第 1 仍是没有模型页的 Prose，来源仍是 19.70，Elo 1691（76 局）。DeepSeek V4.1 Flash 是第 3，来源 32.49，页面 32，本站 68，Elo 仍是 1580（52 局），机械分仍是 22.3。机械轴没变。DeepSeek 的来源上移是归一化。", "Still first on Creative Writing Elo, at 2174.8. On the full Slop table, Prose, which has no model page, is still #1 at source 19.70, Elo 1691 (76 games). DeepSeek V4.1 Flash is #3 at source 32.49, page 32, this site 68. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. The mechanical axes did not change. DeepSeek's source move is normalization."),
       tx("WebDev 比第一名 Fable 5.2 低 63 分。", "63 points behind Fable 5.2, first on WebDev."),
     ],
     whyNot: [tx("输出 $50 / 百万 tokens，前端和终端都有价格减半甚至更低的邻近名次。", "Output is $50 per million tokens. Nearby ranks cost half of that, or less.")],
@@ -549,7 +549,7 @@ export const models: Model[] = [
     context: "1M",
     priceLabel: "$0.30 / $1.20",
     fetchedAt: "2026-10-20",
-    summary: tx("Slop 全表第 2：来源 slop 30.00，页面 30，本站 70，人群 Elo 仍是 1580（52 局）。机械分仍是 22.3。来源从 24.38 到 30.00 是归一化：没有模型页的 Prose 现在是第 1，来源 19.70，Elo 1665（72 局），机械分仍是 16.4。页面默认会把 DeepSeek 这一行藏起来，本站保留。WebDev 和图生网页仍是 11 月 13 日快照。Android 长程第 17 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "2nd on the full Slop table: source slop 30.00, page 30, this site 70, crowd Elo still 1580 (52 games). The mechanical score is still 22.3. The source move from 24.38 to 30.00 is normalization: Prose, which has no model page, is now #1 at source 19.70, Elo 1665 (72 games), mechanical score still 16.4. The page hides this DeepSeek row by default; this site keeps it. WebDev and image-to-webdev are still the Nov 13 snapshots. Android long-horizon #17 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
+    summary: tx("Slop 全表第 3：来源 slop 32.49，页面 32，本站 68，人群 Elo 仍是 1580（52 局）。机械分仍是 22.3。来源从 30.00 到 32.49 是归一化：没有模型页的 Prose 仍是第 1，来源仍是 19.70，Elo 1691（76 局），机械分仍是 16.4。页面默认会把 DeepSeek 这一行藏起来，本站保留。WebDev 和图生网页仍是 11 月 13 日快照。Android 长程第 17 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。", "3rd on the full Slop table: source slop 32.49, page 32, this site 68, crowd Elo still 1580 (52 games). The mechanical score is still 22.3. The source move from 30.00 to 32.49 is normalization: Prose, which has no model page, is still #1 at source 19.70, Elo 1691 (76 games), mechanical score still 16.4. The page hides this DeepSeek row by default; this site keeps it. WebDev and image-to-webdev are still the Nov 13 snapshots. Android long-horizon #17 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT."),
     why: [tx("MIT，20261017 档在 WebDev 第 19。两档日期在原榜上分开保留。", "MIT. The 20261017 tier is 19th on WebDev. The two dated tiers stay separate on the source board.")],
     whyNot: [tx("融合表仍按既有 modelSlug 取这两档里名次更好的一行，没有新合成第三档。Android 那一行的 closed 标记不要改写成 MIT。", "The fused table still keeps the better rank of these two tiers under the existing model slug; no third tier was merged in. Do not rewrite the Android row's closed-weight mark as MIT.")],
   }),
@@ -593,7 +593,7 @@ export const models: Model[] = [
     vendorName: "OpenAI",
     license: "proprietary",
     licenseLabel: prop,
-    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 4：来源 slop 33.35，页面 33，本站 67。机械轴没变。第 1 是没有模型页的 Prose。DeepSeek V4.1 Flash 是第 2，来源 30.00，Elo 仍是 1580（52 局）。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #4: source slop 33.35, the page shows 33, this site stores 67. The mechanical axes did not change. #1 is Prose, which has no model page. DeepSeek V4.1 Flash is #2 at source 30.00, Elo still 1580 (52 games)."),
+    summary: tx("Android Bench 1.0 第三，90.8%，跑分成本 $150.0。DeepSWE v1.1 Best（max）第 4，72.7%。Slop Index 反转后第 4：来源 slop 36.24，页面 36，本站 64。机械轴没变。Elo 仍是 1621（202 局）。来源从 33.35 到 36.24 是归一化。第 1 仍是没有模型页的 Prose。DeepSeek V4.1 Flash 是第 3，来源 32.49，Elo 仍是 1580（52 局）。", "Third on Android Bench 1.0 at 90.8%, run cost $150.0. Fourth on DeepSWE v1.1 Best (max) at 72.7%. After Slop inversion it is #4: source slop 36.24, the page shows 36, this site stores 64. The mechanical axes did not change. Elo is still 1621 (202 games). The source move from 33.35 to 36.24 is normalization. #1 is still Prose, which has no model page. DeepSeek V4.1 Flash is #3 at source 32.49, Elo still 1580 (52 games)."),
     why: [tx("标准任务前三，和 Anthropic 前两名几乎打平。", "Top three on standard tasks, nearly tied with the two Anthropic leaders.")],
     whyNot: [tx("成本 $150，和榜首同一量级。", "At $150, the cost is in the same range as the leader.")],
   }),
@@ -628,14 +628,14 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["android-bench"],
     summary: tx(
-      "The Slop Index 反转后第 15（来源 slop 31.32，页面 31，本站 69）。机械轴没变。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
-      "15th on The Slop Index after inversion (source slop 31.32, page 31, this site 69). The mechanical axes did not change. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
+      "The Slop Index 反转后第 15（来源 slop 39.73，页面 40，本站 60）。机械轴没变。Elo 仍是 1595（174 局）。来源上移是归一化。Android Bench 1.0 第五，87.6%，跑分成本 $7.2。",
+      "15th on The Slop Index after inversion (source slop 39.73, page 40, this site 60). The mechanical axes did not change. Elo is still 1595 (174 games). The source move is normalization. Fifth on Android Bench 1.0 at 87.6%, run cost $7.2.",
     ),
     why: [
       tx("Android 标准任务只比第一低约 4 个点，成本约为二十四分之一。", "On Android standard tasks, about four points behind first at roughly a twenty-fourth of the cost."),
     ],
     whyNot: [
-      tx("Slop 全表第 1 是没有模型页的 Prose。DeepSeek V4.1 Flash 是第 2。这一行是第 15。机械轴没变。", "On the full Slop table, Prose, which has no model page, is #1. DeepSeek V4.1 Flash is #2. This row is #15. The mechanical axes did not change."),
+      tx("Slop 全表第 1 仍是没有模型页的 Prose。DeepSeek V4.1 Flash 是第 3。这一行是第 15，来源 39.73。Elo 仍是 1595（174 局）。机械轴没变，来源上移是归一化。", "On the full Slop table, Prose, which has no model page, is still #1. DeepSeek V4.1 Flash is #3. This row is #15 at source 39.73. Elo is still 1595 (174 games). The mechanical axes did not change. The source move is normalization."),
       tx("同系列在长程榜只有 10.7% 的是 GPT 6 Luna。复杂多模块工作不要用便宜档单挑。", "The cheap long-horizon row in this family is GPT 6 Luna at 10.7%. Do not give multi-module work to the cheap tier alone."),
     ],
   }),
@@ -701,8 +701,8 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["slop-index"],
     summary: tx(
-      "The Slop Index 反转后第 62（来源 slop 49.56，页面 50，本站 50）。机械轴没变。第 1 是没有模型页的 Prose。Android Bench 2.0 长程第 16（max，20.7%，claude-code），分数没变。当前 Convex 124 题无指南精确值仍是 0.7822580645161290（显示 78.23），第 14。Muse Wonder 新跑为 0.7876344086021505（显示 78.76），第 12，不再并列。有指南第 15，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
-      "62nd on The Slop Index after inversion (source slop 49.56, page 50, this site 50). The mechanical axes did not change. #1 is Prose, which has no model page. 16th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). The score did not change. On the current Convex 124-task board, No Guidelines is still exactly 0.7822580645161290 (display 78.23) at #14. Muse Wonder is a new run at 0.7876344086021505 (display 78.76) and is #12, so they no longer tie. With guidelines it is #15, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
+      "The Slop Index 反转后第 35（来源 slop 46.41，页面 46，本站 54）。机械轴没变。Elo 1443 到 1477（58 到 61 局）。第 1 仍是没有模型页的 Prose。Android Bench 2.0 长程第 16（max，20.7%，claude-code），分数没变。当前 Convex 124 题无指南精确值仍是 0.7822580645161290（显示 78.23），第 14。Muse Wonder 新跑为 0.7876344086021505（显示 78.76），第 12，不再并列。有指南第 15，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
+      "35th on The Slop Index after inversion (source slop 46.41, page 46, this site 54). The mechanical axes did not change. Elo moved from 1443 to 1477 (58 to 61 games). #1 is still Prose, which has no model page. 16th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). The score did not change. On the current Convex 124-task board, No Guidelines is still exactly 0.7822580645161290 (display 78.23) at #14. Muse Wonder is a new run at 0.7876344086021505 (display 78.76) and is #12, so they no longer tie. With guidelines it is #15, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
     ),
     why: [
       tx("写文档主榜反转后看现场综合分；token 价格 $0.3。Slop 全表第 1 是没有模型页的 Prose。机械轴没变。", "The inverted docs board follows the live composite; token price $0.3. On the full Slop table, Prose, which has no model page, is #1. The mechanical axes did not change."),
@@ -720,8 +720,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 21（来源 slop 38.53，页面 39，本站 61）。机械轴没变。人群 Elo 仍是 1546（208 局）。来源从 33.26 到 38.53 是归一化。ReactBench v1.2 最高一行是 high 档 25.6%。",
-      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 21st on The Slop Index after inversion (source slop 38.53, page 39, this site 61). The mechanical axes did not change. Crowd Elo is still 1546 (208 games). The source move from 33.26 to 38.53 is normalization. Its best ReactBench v1.2 row is high at 25.6%.",
+      "112 题 Convex 快照里无指南第 20（72.32%），有指南 84.82%。当前 124 题还没有这一行，是待重跑，不是 0 分。Slop Index 反转后第 19（来源 slop 40.70，页面 41，本站 59）。机械轴没变。人群 Elo 仍是 1546（208 局）。来源从 38.53 到 40.70 是归一化，加上前面有人退出前二十。ReactBench v1.2 最高一行是 high 档 25.6%。",
+      "On the archived 112-task Convex snapshot it is 20th without guidelines at 72.32%, and 84.82% with guidelines. The current 124-task board does not have this row yet. That is pending, not a zero. 19th on The Slop Index after inversion (source slop 40.70, page 41, this site 59). The mechanical axes did not change. Crowd Elo is still 1546 (208 games). The source move from 38.53 to 40.70 is normalization, plus rows ahead of it leaving the top 20. Its best ReactBench v1.2 row is high at 25.6%.",
     ),
     why: [tx("Convex 基线仍在中段，成本 $3.99。", "Still mid-board on the Convex baseline, at $3.99.")],
     whyNot: [tx("没有网页臂的成绩。缺测不是 0 分，也不要和 Convex 分数加在一起。", "No web-arm score. A missing run is not a zero, and it is not added to the Convex score.")],

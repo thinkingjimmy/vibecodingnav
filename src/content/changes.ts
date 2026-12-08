@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-08",
+    kind: "board",
+    source: "theslopindex.com",
+    text: tx(
+      "**Slop**：87 行重算，3,578 票，捕获时间 Tue, 08 Dec 2026 01:19:11 GMT。机械文件与 12-07 逐字节相同，etag 仍是 9b8e2bad9d9e692fcda3b746fbe56af7。第 1 仍是没有模型页的 Prose，来源仍是 19.70，Elo 1691（76 局）。76 局仍不算多。DeepSeek 是第 3，来源 32.49，Elo 仍是 1580（52 局），机械分仍是 22.3。来源从 30.00 到 32.49 是归一化。没有模型页的 GPT-6.2 Astra Pro 是第 2，来源 27.78，Elo 1608（34 局）。写文档综合分随之重算。Web、Android、CLI 没改榜，前五没变。",
+      "**Slop**: all 87 rows recomputed at 3,578 votes, captured Tue, 08 Dec 2026 01:19:11 GMT. The mechanical file is byte-for-byte the same as Dec 7. The etag is still 9b8e2bad9d9e692fcda3b746fbe56af7. #1 is still Prose, which has no model page, at source 19.70, Elo 1691 (76 games). 76 games is still a modest sample. DeepSeek is #3 at source 32.49. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. The source move from 30.00 to 32.49 is normalization. GPT-6.2 Astra Pro, which has no model page, is #2 at source 27.78, Elo 1608 (34 games). The docs composite was recomputed. Web, Android, and CLI boards were not changed, so those top fives did not change.",
+    ),
+  },
+  {
     date: "12-07",
     kind: "board",
     source: "developer.android.com / theslopindex.com / convex.dev",

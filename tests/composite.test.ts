@@ -109,10 +109,10 @@ describe("composite method C", () => {
     const rows = computeComposite(boards);
     expect(rows.slice(0, 5).map((row) => [row.rank, row.key.replace(/^(model:|label:)/, ""), row.display])).toEqual([
       [1, "Prose", 83],
-      [2, "kimi-k3-1-pro", 79],
-      [3, "glm-5-3", 76],
-      [4, "gpt-6-sol", 75],
-      [4, "claude-opus-5", 75],
+      [2, "kimi-k3-1-pro", 78],
+      [3, "GPT-6.2 Astra Pro", 75],
+      [4, "glm-5-3", 74],
+      [4, "gpt-6-sol", 74],
     ]);
     const astra = rows.find((row) => row.key === "model:gpt-6-astra")!;
     expect(astra.homeEligible).toBe(true);
@@ -122,7 +122,7 @@ describe("composite method C", () => {
     expect(luna.cells[0]?.rank).toBe(15);
     expect(luna.display).toBeLessThan(astra.display);
     const haiku = rows.find((row) => row.key === "model:claude-haiku-5-5")!;
-    expect(haiku.cells[0]?.rank).toBe(62);
+    expect(haiku.cells[0]?.rank).toBe(35);
   });
 
   it("halves weight for preliminary rows and missing boards", () => {
@@ -224,12 +224,12 @@ describe("composite method C", () => {
     expect(home[1]?.rows[0]?.unit).toBeUndefined();
     expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#1 · 100"]);
     expect(home[2]?.rows.map((row) => row.score)).toEqual(["95", "92", "90", "85", "81"]);
-    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "79" });
+    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "78" });
     expect(home[3]?.rows.map((row) => [row.name, row.score]).slice(0, 4)).toEqual([
-      ["Kimi K3.1 Pro", "79"],
-      ["GLM-5.3", "76"],
-      ["GPT 6 Sol", "75"],
-      ["Claude Opus 5", "75"],
+      ["Kimi K3.1 Pro", "78"],
+      ["GLM-5.3", "74"],
+      ["GPT 6 Sol", "74"],
+      ["Claude Opus 5", "74"],
     ]);
     expect(home[3]?.rows.some((row) => row.name === "Prose")).toBe(false);
     expect(home).toHaveLength(4);
