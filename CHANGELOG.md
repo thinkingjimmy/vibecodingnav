@@ -9,6 +9,14 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-09
+
+### 变更
+
+- LMArena WebDev 没有改。公开页和 `https://arena.ai/leaderboard/code/webdev` 仍是 Cloudflare 403。普通无头浏览器也被拦。快照仍是 2026-11-13 的 159 行。
+- Next.js Agent Evals 同步为 Last run date December 8, 2026。当前榜 17 行。基线 100% 的六行并列第 1，来源把 GPT 6.1 Terra（high）写在最前。Previously measured 的 25 行留在历史版本，包括从当前榜移走的 GPT 6 Sol（high）、Claude Fable 5.1（high）、GPT 6 Astra（high）。
+- The Slop Index 按 Wed, 09 Dec 2026 01:00:13 GMT 的现场投票重算 87 行（3,647 票）。机械文件与 12-08 逐字节相同。来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局）。
+
 ## 2026-12-08
 
 ### 变更

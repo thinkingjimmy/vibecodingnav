@@ -51,10 +51,10 @@ describe("composite method C", () => {
     console.log("Web top-5 composite:", rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display]));
     expect(rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display])).toEqual([
       [1, "claude-opus-5-5", 95],
-      [2, "claude-fable-5-2", 92],
-      [3, "claude-sonnet-5-5", 89],
-      [4, "gpt-6-astra", 84],
-      [5, "claude-fable-5-1", 79],
+      [2, "claude-fable-5-2", 93],
+      [3, "claude-sonnet-5-5", 88],
+      [4, "gpt-6-astra", 83],
+      [5, "claude-fable-5-1", 77],
     ]);
     expect(all.find((row) => row.key === "model:claude-fable-5-2")?.homeEligible).toBe(true);
     expect(all.some((row) => row.key.toLowerCase().includes("ernie"))).toBe(false);
@@ -67,7 +67,7 @@ describe("composite method C", () => {
       null,
       [2, 94],
     ]);
-    expect(rows[3]?.coverage).toBeCloseTo(3.8 / 4.2, 5);
+    expect(rows[3]?.coverage).toBeCloseTo(3.4 / 4.2, 5);
     expect(all.find((row) => row.key === "model:gemini-4-argon")?.homeEligible).toBe(true);
   });
 
@@ -108,18 +108,18 @@ describe("composite method C", () => {
     ]);
     const rows = computeComposite(boards);
     expect(rows.slice(0, 5).map((row) => [row.rank, row.key.replace(/^(model:|label:)/, ""), row.display])).toEqual([
-      [1, "Prose", 83],
-      [2, "kimi-k3-1-pro", 78],
-      [3, "GPT-6.2 Astra Pro", 75],
-      [4, "glm-5-3", 74],
-      [4, "gpt-6-sol", 74],
+      [1, "GPT-6.2 Astra Pro", 83],
+      [2, "Prose", 81],
+      [2, "kimi-k3-1-pro", 81],
+      [4, "Motif 3", 75],
+      [4, "glm-5-3", 75],
     ]);
     const astra = rows.find((row) => row.key === "model:gpt-6-astra")!;
     expect(astra.homeEligible).toBe(true);
     expect(astra.cells[0]?.rank).toBeGreaterThan(20);
     expect(astra.cells[1]?.rank).toBe(1);
     const luna = rows.find((row) => row.key === "model:gpt-5-6-luna")!;
-    expect(luna.cells[0]?.rank).toBe(15);
+    expect(luna.cells[0]?.rank).toBe(10);
     expect(luna.display).toBeLessThan(astra.display);
     const haiku = rows.find((row) => row.key === "model:claude-haiku-5-5")!;
     expect(haiku.cells[0]?.rank).toBe(35);
@@ -177,8 +177,8 @@ describe("composite method C", () => {
       }
     }
     const web = getScenario("zh", "web-frontend")!.scoring.worked!;
-    expect(web).toMatchObject({ key: "model:claude-fable-5-2", composite: 92 });
-    expect(Math.round(web.numerator / web.denominator)).toBe(92);
+    expect(web).toMatchObject({ key: "model:claude-fable-5-2", composite: 93 });
+    expect(Math.round(web.numerator / web.denominator)).toBe(93);
   });
 
   it("wires composite into fused tables and home cards", () => {
@@ -198,10 +198,10 @@ describe("composite method C", () => {
     const home = getHome("zh").cards;
     expect(home[0]?.rows.map((row) => [row.name, row.score])).toEqual([
       ["Claude Opus 5.5", "95"],
-      ["Claude Fable 5.2", "92"],
-      ["Claude Sonnet 5.5", "89"],
-      ["GPT-6 Astra", "84"],
-      ["Claude Fable 5.1", "79"],
+      ["Claude Fable 5.2", "93"],
+      ["Claude Sonnet 5.5", "88"],
+      ["GPT-6 Astra", "83"],
+      ["Claude Fable 5.1", "77"],
     ]);
     expect(home[0]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual([
       "#2 · 97",
@@ -224,12 +224,12 @@ describe("composite method C", () => {
     expect(home[1]?.rows[0]?.unit).toBeUndefined();
     expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#1 · 100"]);
     expect(home[2]?.rows.map((row) => row.score)).toEqual(["95", "92", "90", "85", "81"]);
-    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "78" });
+    expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "81" });
     expect(home[3]?.rows.map((row) => [row.name, row.score]).slice(0, 4)).toEqual([
-      ["Kimi K3.1 Pro", "78"],
-      ["GLM-5.3", "74"],
+      ["Kimi K3.1 Pro", "81"],
+      ["GLM-5.3", "75"],
+      ["Claude Opus 5", "75"],
       ["GPT 6 Sol", "74"],
-      ["Claude Opus 5", "74"],
     ]);
     expect(home[3]?.rows.some((row) => row.name === "Prose")).toBe(false);
     expect(home).toHaveLength(4);

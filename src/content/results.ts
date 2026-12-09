@@ -205,6 +205,96 @@ function convexArm(rows: ConvexSource[], arm: "baseline" | "assisted", asOf: str
   return out;
 }
 
+
+type NextRow = {
+  label: string;
+  slug?: string;
+  effort?: string;
+  harness: string;
+  base: number;
+  assisted: number;
+  cost: string;
+  duration: string;
+  date?: string;
+};
+
+function nextjsBoard(): Result[] {
+  const current: NextRow[] = [
+    { label: "GPT 6.1 Terra (high)", slug: "gpt-6-1-terra", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.080", duration: "169.36s" },
+    { label: "Claude Opus 5.5 (high)", slug: "claude-opus-5-5", effort: "high", harness: "Claude Code", base: 100, assisted: 100, cost: "$0.215", duration: "275.52s" },
+    { label: "Gemini 4 Argon", slug: "gemini-4-argon", harness: "OpenCode", base: 100, assisted: 100, cost: "$0.445", duration: "269.59s" },
+    { label: "GPT-6.2 Astra (high)", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.566", duration: "260.55s" },
+    { label: "Gemini 4 Neon", harness: "OpenCode", base: 100, assisted: 100, cost: "$0.599", duration: "325.64s" },
+    { label: "Claude Fable 5.2 (high)", slug: "claude-fable-5-2", effort: "high", harness: "Claude Code", base: 100, assisted: 100, cost: "$0.605", duration: "174.99s" },
+    { label: "Grok 4.7", slug: "grok-4-7", harness: "OpenCode", base: 96, assisted: 96, cost: "$0.174", duration: "340.47s" },
+    { label: "GPT-6.2 Sol (high)", effort: "high", harness: "Codex", base: 93, assisted: 100, cost: "$0.191", duration: "254.97s" },
+    { label: "Gemini 3.8 Flash", slug: "gemini-3-8-flash", harness: "OpenCode", base: 93, assisted: 100, cost: "$0.615", duration: "441.39s" },
+    { label: "Pixel Canary", harness: "OpenCode", base: 93, assisted: 100, cost: "N/A", duration: "1005.28s" },
+    { label: "GPT 6 Luna (high)", slug: "gpt-6-luna", effort: "high", harness: "Codex", base: 86, assisted: 96, cost: "$0.011", duration: "277.23s" },
+    { label: "Kimi K3", slug: "kimi-k3", harness: "OpenCode", base: 86, assisted: 100, cost: "$0.270", duration: "350.63s" },
+    { label: "MiniMax M3", slug: "minimax-m3", harness: "OpenCode", base: 82, assisted: 93, cost: "$0.050", duration: "234.46s" },
+    { label: "Cursor Composer 2.5", slug: "cursor-composer-2-5", harness: "Cursor", base: 82, assisted: 96, cost: "$0.060", duration: "266.93s" },
+    { label: "GLM 5.2", slug: "glm-5-2", harness: "OpenCode", base: 82, assisted: 100, cost: "$0.147", duration: "378.28s" },
+    { label: "Claude Sonnet 5", slug: "claude-sonnet-5", harness: "Claude Code", base: 82, assisted: 100, cost: "$0.349", duration: "258.32s" },
+    { label: "Kimi K2.7 Code", slug: "kimi-k2-7-code", harness: "OpenCode", base: 75, assisted: 93, cost: "$0.134", duration: "318.37s" },
+  ];
+  const previous: NextRow[] = [
+    { label: "GPT 6 Sol (high)", slug: "gpt-6-sol", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.247", duration: "284.24s", date: "Sep 22, 2026" },
+    { label: "Claude Fable 5.1 (high)", slug: "claude-fable-5-1", effort: "high", harness: "Claude Code", base: 100, assisted: 100, cost: "$0.676", duration: "244.19s", date: "Sep 9, 2026" },
+    { label: "Claude Opus 5", slug: "claude-opus-5", harness: "Claude Code", base: 96, assisted: 100, cost: "$1.90", duration: "360.60s", date: "Sep 9, 2026" },
+    { label: "Muse Spark Open", harness: "OpenCode", base: 93, assisted: 100, cost: "$0.220", duration: "321.96s", date: "Oct 16, 2026" },
+    { label: "GPT 6 Astra (high)", slug: "gpt-6-astra", effort: "high", harness: "Codex", base: 93, assisted: 100, cost: "$0.842", duration: "230.49s", date: "Sep 9, 2026" },
+    { label: "GPT 5.6 Sol (ultra)", slug: "gpt-5-6-sol", effort: "ultra", harness: "Codex", base: 79, assisted: 79, cost: "$0.660", duration: "316.09s", date: "Sep 8, 2026" },
+    { label: "Claude Fable 5 (high)", slug: "claude-fable-5", effort: "high", harness: "Claude Code", base: 79, assisted: 79, cost: "$1.70", duration: "256.22s", date: "Sep 8, 2026" },
+    { label: "Grok 4.6", slug: "grok-4-6", harness: "OpenCode", base: 71, assisted: 71, cost: "$0.142", duration: "228.25s", date: "Aug 13, 2026" },
+    { label: "GPT 5.4 (xhigh)", slug: "gpt-5-4", effort: "xhigh", harness: "Codex", base: 68, assisted: 71, cost: "$0.233", duration: "212.43s", date: "Jul 17, 2026" },
+    { label: "GPT 5.3 Codex (xhigh)", effort: "xhigh", harness: "Codex", base: 68, assisted: 75, cost: "$0.243", duration: "275.96s", date: "Aug 27, 2026" },
+    { label: "Claude Opus 4.8", slug: "claude-opus-4-8", harness: "Claude Code", base: 68, assisted: 75, cost: "$0.293", duration: "158.88s" },
+    { label: "Grok 4.5", slug: "grok-4-5", harness: "OpenCode", base: 64, assisted: 75, cost: "$0.069", duration: "138.20s", date: "Jul 8, 2026" },
+    { label: "GPT 5.5 Pro", slug: "gpt-5-5", harness: "Codex", base: 64, assisted: 68, cost: "$17.67", duration: "753.33s", date: "Apr 26, 2026" },
+    { label: "Cursor Composer 2.0", harness: "Cursor", base: 57, assisted: 71, cost: "$0.028", duration: "111.22s", date: "Apr 6, 2026" },
+    { label: "GLM 5.1", harness: "OpenCode", base: 57, assisted: 75, cost: "$0.071", duration: "244.18s", date: "Apr 16, 2026" },
+    { label: "Gemini 3.1 Pro Preview", slug: "gemini-3-1-pro", harness: "Gemini CLI", base: 57, assisted: 71, cost: "$0.106", duration: "239.15s", date: "Apr 6, 2026" },
+    { label: "Claude Opus 4.6", harness: "Claude Code", base: 57, assisted: 75, cost: "$0.191", duration: "181.16s", date: "Apr 6, 2026" },
+    { label: "Claude Opus 4.7 (max)", effort: "max", harness: "Claude Code", base: 57, assisted: 75, cost: "$0.389", duration: "136.45s", date: "Apr 16, 2026" },
+    { label: "Kimi K2.6", harness: "OpenCode", base: 50, assisted: 75, cost: "$0.051", duration: "189.25s", date: "Jun 17, 2026" },
+    { label: "Gemini 3.0 Pro Preview", harness: "Gemini CLI", base: 50, assisted: 64, cost: "$0.162", duration: "256.44s", date: "Apr 6, 2026" },
+    { label: "GPT 5.2 Codex (xhigh)", effort: "xhigh", harness: "Codex", base: 46, assisted: 64, cost: "$0.124", duration: "137.86s", date: "Apr 6, 2026" },
+    { label: "Claude Sonnet 4.6", slug: "claude-sonnet-4-6", harness: "Claude Code", base: 43, assisted: 75, cost: "$0.123", duration: "147.04s", date: "Apr 6, 2026" },
+    { label: "MiniMax M2.7", harness: "OpenCode", base: 36, assisted: 46, cost: "$0.025", duration: "288.67s", date: "Apr 6, 2026" },
+    { label: "Claude Sonnet 4.5", harness: "Claude Code", base: 36, assisted: 64, cost: "$0.115", duration: "140.90s", date: "Apr 6, 2026" },
+    { label: "Kimi K2.5", harness: "OpenCode", base: 18, assisted: 46, cost: "$0.018", duration: "133.78s", date: "Apr 6, 2026" },
+  ];
+  const emit = (rows: NextRow[], version: string) => {
+    let rank = 0;
+    let prev: number | undefined;
+    return rows.flatMap((row, index) => {
+      if (prev === undefined || row.base !== prev) rank = index + 1;
+      prev = row.base;
+      const setting = [row.effort, row.harness, row.date].filter(Boolean).join(" · ");
+      const base: Result = {
+        benchmark: "nextjs-evals",
+        asOf: "2026-12-08",
+        version,
+        score: row.base,
+        rank,
+        arm: "baseline",
+        setting,
+        runCost: row.cost,
+        latency: row.duration,
+        label: row.label,
+      };
+      if (row.slug) base.modelSlug = row.slug;
+      else base.letter = row.label[0];
+      if (row.effort) base.effort = row.effort;
+      if (row.date) base.releaseDate = row.date;
+      const assisted: Result = { ...base, arm: "assisted", score: row.assisted, rank: undefined };
+      return [base, assisted];
+    });
+  };
+  return [...emit(current, "current"), ...emit(previous, "previously")];
+}
+
 function fw(
   benchmark: string,
   asOf: string,
@@ -275,7 +365,7 @@ export const results: Result[] = [
   ...board("lmarena-webdev", "2026-11-13", webdevRows as BoardJson[]),
   ...board("lmarena-image-to-webdev", "2026-11-13", imageToWebdevRows as BoardJson[]),
   ...board("terminal-bench-4", "2026-10-06", terminalRows as BoardJson[]),
-  ...board("slop-index", "2026-12-08", slopIndexRows as BoardJson[]),
+  ...board("slop-index", "2026-12-09", slopIndexRows as BoardJson[]),
   ...board("eqbench-creative-writing", "2026-12-04", eqbenchCreativeWritingRows as BoardJson[]),
   ...board("sudo-l7", "2026-12-04", sudoRows as BoardJson[]),
   ...board("deepswe-v1-1", "2026-09-22", deepsweRows as BoardJson[]),
@@ -296,36 +386,7 @@ export const results: Result[] = [
   fw("supabase-evals", "2026-10-30", "gpt-6-1-sol", 81, { arm: "assisted", effort: "medium", setting: "medium · Codex" }),
   fw("supabase-evals", "2026-10-30", "claude-sonnet-5-5", 86, { arm: "assisted", effort: "medium", setting: "medium · Claude Code" }),
   fw("supabase-evals", "2026-10-30", "gpt-6-luna", 77, { arm: "assisted", effort: "medium", setting: "medium · Codex" }),
-  fw("nextjs-evals", "2026-10-30", "claude-opus-5-5", 97, { rank: 1, effort: "high", setting: "high · Claude Code", runCost: "$0.234" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-sol", 97, { rank: 2, effort: "high", setting: "high · Codex", runCost: "$0.257" }),
-  fw("nextjs-evals", "2026-10-30", "gemini-4-argon", 97, { rank: 3, setting: "OpenCode", runCost: "$0.435" }),
-  fw("nextjs-evals", "2026-10-30", "claude-fable-5-1", 97, { rank: 4, effort: "high", setting: "high · Claude Code", runCost: "$0.722" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-1-terra", 97, { rank: 5, effort: "high", setting: "high · Codex", runCost: "$0.083" }),
-  fw("nextjs-evals", "2026-10-30", "grok-4-7", 94, { rank: 6, setting: "OpenCode", runCost: "$0.182" }),
-  fw("nextjs-evals", "2026-10-30", "gemini-3-8-flash", 90, { rank: 7, setting: "OpenCode", runCost: "$0.605" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-astra", 90, { rank: 8, effort: "high", setting: "high · Codex", runCost: "$0.969" }),
-  fw("nextjs-evals", "2026-10-30", "kimi-k3", 84, { rank: 10, setting: "OpenCode", runCost: "$0.281" }),
-  fw("nextjs-evals", "2026-10-30", "glm-5-2", 81, { rank: 11, setting: "OpenCode", runCost: "$0.152" }),
-  fw("nextjs-evals", "2026-10-30", "claude-sonnet-5", 81, { rank: 12, setting: "Claude Code", runCost: "$0.386" }),
-  fw("nextjs-evals", "2026-10-30", "cursor-composer-2-5", 81, { rank: 13, setting: "Cursor", runCost: "$0.062" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-luna", 81, { rank: 14, effort: "high", setting: "high · Codex", runCost: "$0.012" }),
-  fw("nextjs-evals", "2026-10-30", "minimax-m3", 81, { rank: 15, setting: "OpenCode", runCost: "$0.053" }),
-  fw("nextjs-evals", "2026-10-30", "kimi-k2-7-code", 74, { rank: 16, setting: "OpenCode", runCost: "$0.139" }),
-  fw("nextjs-evals", "2026-10-30", "claude-opus-5-5", 97, { arm: "assisted", effort: "high", setting: "high · Claude Code" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-sol", 97, { arm: "assisted", effort: "high", setting: "high · Codex" }),
-  fw("nextjs-evals", "2026-10-30", "gemini-4-argon", 97, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "claude-fable-5-1", 97, { arm: "assisted", effort: "high", setting: "high · Claude Code" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-1-terra", 94, { arm: "assisted", effort: "high", setting: "high · Codex" }),
-  fw("nextjs-evals", "2026-10-30", "grok-4-7", 94, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "gemini-3-8-flash", 97, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-astra", 97, { arm: "assisted", effort: "high", setting: "high · Codex" }),
-  fw("nextjs-evals", "2026-10-30", "kimi-k3", 97, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "glm-5-2", 97, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "claude-sonnet-5", 97, { arm: "assisted", setting: "Claude Code" }),
-  fw("nextjs-evals", "2026-10-30", "cursor-composer-2-5", 94, { arm: "assisted", setting: "Cursor" }),
-  fw("nextjs-evals", "2026-10-30", "gpt-6-luna", 90, { arm: "assisted", effort: "high", setting: "high · Codex" }),
-  fw("nextjs-evals", "2026-10-30", "minimax-m3", 90, { arm: "assisted", setting: "OpenCode" }),
-  fw("nextjs-evals", "2026-10-30", "kimi-k2-7-code", 90, { arm: "assisted", setting: "OpenCode" }),
+  ...nextjsBoard(),
   ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-07", "124"),
   ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-12-07", "124"),
   ...convexArm(convexNoRows as ConvexSource[], "baseline", "2026-11-12", "112"),

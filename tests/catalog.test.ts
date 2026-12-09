@@ -258,18 +258,17 @@ describe("picks", () => {
       ["creative", 149],
     ]);
     const slop = writeDocs?.boards[0]?.rows ?? [];
-    expect(slop[0]).toMatchObject({ name: "Prose", rank: 1, score: "80" });
+    expect(slop[0]).toMatchObject({ name: "GPT-6.2 Astra Pro", rank: 1, score: "82" });
     expect(slop[0]?.href).toBeUndefined();
-    expect(slop[1]).toMatchObject({ name: "GPT-6.2 Astra Pro", rank: 2, score: "72" });
+    expect(slop[1]).toMatchObject({ name: "Prose", rank: 2, score: "80" });
     expect(slop[1]?.href).toBeUndefined();
-    expect(slop[2]).toMatchObject({ name: "DeepSeek V4.1 Flash", rank: 3, score: "68" });
-    expect(slop[3]).toMatchObject({ name: "GPT-5.6 Sol", rank: 4, score: "64", price: "$17.5" });
-    expect(slop[7]).toMatchObject({ name: "Mercury 2.5", rank: 8, score: "62" });
-    expect(slop[7]?.href).toBeUndefined();
-    expect(slop[6]).toMatchObject({ name: "Motif 3", rank: 7, score: "62" });
+    expect(slop[2]).toMatchObject({ name: "Motif 3", rank: 3, score: "73" });
+    expect(slop[2]?.href).toBeUndefined();
+    expect(slop[3]).toMatchObject({ name: "DeepSeek V4.1 Flash", rank: 4, score: "72" });
+    expect(slop[6]).toMatchObject({ name: "Mercury 2.5", rank: 7, score: "67" });
     expect(slop[6]?.href).toBeUndefined();
-    expect(slop.find((row) => row.name === "Grok 4.6")).toMatchObject({ rank: 13, score: "61" });
-    expect(slop.find((row) => row.name === "Particle 1")).toMatchObject({ rank: 23, score: "59" });
+    expect(slop.find((row) => row.name === "Grok 4.6")).toMatchObject({ rank: 11, score: "65" });
+    expect(slop.find((row) => row.name === "Particle 1")).toMatchObject({ rank: 17, score: "63" });
     expect(slop.find((row) => row.name === "Particle 1")?.href).toBeUndefined();
     expect(slop[86]).toMatchObject({ name: "MiMo V2.6 Flash", rank: 87, score: "31" });
     expect(getBenchmark("zh", "slop-index")?.leaderboard).toHaveLength(87);
@@ -302,7 +301,7 @@ describe("picks", () => {
       ["slop-index", "像真人", "article", 1],
       ["eqbench-creative-writing", "创意写作", "pen-nib", 0.6],
     ]);
-    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/Prose/);
+    expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/GPT-6\.2 Astra Pro/);
     expect(getScenario("zh", "write-docs")?.takeaway?.sentence).toMatch(/1 项/);
     expect(getScenario("en", "web-frontend")?.takeaway?.sentence).toMatch(/first on/i);
     expect(web?.fusion.columns.map((column) => [column.id, column.weight])).toEqual([
@@ -355,7 +354,7 @@ describe("picks", () => {
     expect(web?.scoring.worked).toMatchObject({
       key: "model:claude-fable-5-2",
       name: "Claude Fable 5.2",
-      composite: 92,
+      composite: 93,
     });
     expect(web?.scoring.worked?.rows.map((row) => row.board)).toEqual([
       "盲测投票",
@@ -374,8 +373,8 @@ describe("picks", () => {
     expect(opus?.cells[0]?.tip).toContain("claude-opus-5.5-max");
     expect(opus?.cells[0]?.tip).toContain("max");
     const fable = web?.fusion.rows.find((row) => row.slug === "claude-fable-5-1");
-    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 8, null, 13, 4, 3]);
-    expect(fable).toMatchObject({ compositeLabel: "79", count: 6 });
+    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 8, null, 13, null, 3]);
+    expect(fable).toMatchObject({ compositeLabel: "77", count: 5 });
     expect(web?.fusion.rows[0]?.slug).toBe("claude-opus-5-5");
     expect(web?.fusion.rows[1]?.slug).toBe("claude-fable-5-2");
     expect(web?.fusion.rows[2]?.slug).toBe("claude-sonnet-5-5");
@@ -516,8 +515,8 @@ describe("picks", () => {
     expect(home[3]?.rows.map((row) => row.name).slice(0, 4)).toEqual([
       "Kimi K3.1 Pro",
       "GLM-5.3",
-      "GPT 6 Sol",
       "Claude Opus 5",
+      "GPT 6 Sol",
     ]);
     expect(home).toHaveLength(4);
   });
@@ -615,31 +614,32 @@ describe("picks", () => {
     for (let index = 1; index < slopRows.length; index += 1) {
       expect(slopRows[index]?.sourceSlopRaw).toBeGreaterThanOrEqual(slopRows[index - 1]?.sourceSlopRaw ?? 0);
     }
-    expect(slopRows[0]).toMatchObject({ label: "Prose", sourceSlopRaw: 19.7, sourceSlop: 20, score: 80 });
+    expect(slopRows[0]).toMatchObject({ label: "GPT-6.2 Astra Pro", sourceSlopRaw: 18.11, sourceSlop: 18, score: 82 });
     expect(slopRows[0]?.modelSlug).toBeUndefined();
-    expect(slopRows[1]).toMatchObject({ label: "GPT-6.2 Astra Pro", sourceSlopRaw: 27.78, sourceSlop: 28, score: 72 });
+    expect(slopRows[1]).toMatchObject({ label: "Prose", sourceSlopRaw: 19.7, sourceSlop: 20, score: 80 });
     expect(slopRows[1]?.modelSlug).toBeUndefined();
-    expect(slopRows[2]).toMatchObject({ label: "DeepSeek V4.1 Flash", sourceSlopRaw: 32.49, sourceSlop: 32, score: 68, modelSlug: "deepseek-v4-1-flash" });
-    expect(slopRows[3]).toMatchObject({ label: "GPT-5.6 Sol", sourceSlopRaw: 36.24, sourceSlop: 36, score: 64 });
+    expect(slopRows[2]).toMatchObject({ label: "Motif 3", sourceSlopRaw: 26.99, sourceSlop: 27, score: 73 });
+    expect(slopRows[2]?.modelSlug).toBeUndefined();
+    expect(slopRows[3]).toMatchObject({ label: "DeepSeek V4.1 Flash", sourceSlopRaw: 28.35, sourceSlop: 28, score: 72, modelSlug: "deepseek-v4-1-flash" });
     expect(slopRows.find((row) => row.label === "Mercury 2.5")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Hunyuan 4")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.modelSlug).toBeUndefined();
     expect(slopRows.find((row) => row.label === "Inkling Small")).toBeDefined();
-    expect(slopRows.find((row) => row.label === "GPT-6 Sol Pro")).toMatchObject({ rank: 6, sourceSlopRaw: 37.51, sourceSlop: 38, score: 62 });
-    expect(slopRows.find((row) => row.label === "Grok 4.6")).toMatchObject({ rank: 13, sourceSlopRaw: 39.27, sourceSlop: 39, score: 61, modelSlug: "grok-4-6" });
-    expect(slopRows.find((row) => row.label === "GLM-5.3 Prime")?.rank).toBe(47);
+    expect(slopRows.find((row) => row.label === "GPT-6 Sol Pro")).toMatchObject({ rank: 8, sourceSlopRaw: 33.59, sourceSlop: 34, score: 66 });
+    expect(slopRows.find((row) => row.label === "Grok 4.6")).toMatchObject({ rank: 11, sourceSlopRaw: 35.35, sourceSlop: 35, score: 65, modelSlug: "grok-4-6" });
+    expect(slopRows.find((row) => row.label === "GLM-5.3 Prime")?.rank).toBe(48);
     const particle = slopRows.find((row) => row.label === "Particle 1");
-    expect(particle).toMatchObject({ rank: 23, sourceSlopRaw: 41.25, sourceSlop: 41, score: 59 });
+    expect(particle).toMatchObject({ rank: 17, sourceSlopRaw: 37.37, sourceSlop: 37, score: 63 });
     expect(particle?.modelSlug).toBeUndefined();
-    expect(particle?.score).toBe(59);
-    expect(particle?.sourceSlop).toBe(41);
-    expect(slopRows.find((row) => row.label === "Nex N2.6")?.rank).toBe(26);
-    expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.rank).toBe(55);
+    expect(particle?.score).toBe(63);
+    expect(particle?.sourceSlop).toBe(37);
+    expect(slopRows.find((row) => row.label === "Nex N2.6")?.rank).toBe(25);
+    expect(slopRows.find((row) => row.label === "Inkling 2 Small")?.rank).toBe(63);
     expect(slopRows.find((row) => row.label === "Muse Ember")?.modelSlug).toBeUndefined();
 
     const next = getItem("en", "prompt", "nextjs-agents-md")?.evalView?.rows ?? [];
     expect(next.find((row) => row.name === "Claude Opus 5.5")?.delta).toBe("0");
-    expect(next.find((row) => row.name === "Kimi K3")?.delta).toBe("+13.0");
+    expect(next.find((row) => row.name === "Kimi K3")?.delta).toBe("+14.0");
 
     const react = getItem("zh", "library", "react")?.evalView;
     expect(react?.kindLabel).toBe("生态评测");

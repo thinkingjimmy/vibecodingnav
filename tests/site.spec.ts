@@ -337,7 +337,7 @@ test("web scenario scoring modal and fused table sticky head", async ({ page }) 
   await expect(scoringDialog.getByText("综合分怎么算")).toBeVisible();
   await expect(scoringDialog.getByRole("heading", { name: "公式" })).toBeVisible();
   await expect(scoringDialog.getByRole("heading", { name: "一个例子" })).toBeVisible();
-  await expect(scoringDialog.getByText(/Claude Fable 5\.2 的综合分是 92/)).toBeVisible();
+  await expect(scoringDialog.getByText(/Claude Fable 5\.2 的综合分是 93/)).toBeVisible();
   await expect(scoringDialog.getByText(/拿下 LMArena WebDev 第 1/)).toBeVisible();
   await expect(scoringDialog.getByText("Esc 关闭")).toHaveCount(0);
   const scoringClose = scoringDialog.getByRole("button", { name: "关闭" });
@@ -589,7 +589,7 @@ test("framework evals stay on separate boards", async ({ page }) => {
   await expect(page.getByText("+7.66").first()).toBeVisible();
 
   await page.goto("/zh/prompts/nextjs-agents-md/");
-  await expect(page.getByText("+13.0").first()).toBeVisible();
+  await expect(page.getByText("+14.0").first()).toBeVisible();
 
   await page.goto("/zh/libraries/react/");
   await expect(page.getByRole("heading", { name: "生态评测" })).toBeVisible();

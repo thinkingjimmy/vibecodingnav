@@ -3,7 +3,7 @@
 > L2 | 父级: ../README.md
 
 成员清单
-webdev.json: LMArena WebDev 159 行，2026-11-17 从 lmarena.ai/leaderboard/webdev 的公开榜解析（页面日期 2026-11-13，1,007,405 票）。158 行有正式名次。Claude Fable 5.2 xHigh 是正式第 1（1826，1,445 票）。新增正式行 qwen4-max-xhigh 第 6（1750，初步，1,814 票），无 modelSlug。gemini-4-hydrogen-high 现为第 11（1704，初步）。1 行 provisional=autoeval 仍是 Ernie 5.5 Flash Preview（1668，votes N/A，无 rank）。上一份的 glm-5v-turbo 这次没有出现。主榜 Cost/Task (P50) 列在可读抓取中为空，未入库。2026-11-25 和 2026-11-26 公开页都返回 Cloudflare 403，没有改分数、日期或 gemini-4-hydrogen-high；快照里没有 Neon，也没有写入新的 AutoEval 行。2026-12-04 和 2026-12-07 公开页和 arena.ai/leaderboard/code/webdev 仍是 Cloudflare 403，普通浏览器也被拦，没有改这份快照
+webdev.json: LMArena WebDev 159 行，2026-11-17 从 lmarena.ai/leaderboard/webdev 的公开榜解析（页面日期 2026-11-13，1,007,405 票）。158 行有正式名次。Claude Fable 5.2 xHigh 是正式第 1（1826，1,445 票）。新增正式行 qwen4-max-xhigh 第 6（1750，初步，1,814 票），无 modelSlug。gemini-4-hydrogen-high 现为第 11（1704，初步）。1 行 provisional=autoeval 仍是 Ernie 5.5 Flash Preview（1668，votes N/A，无 rank）。上一份的 glm-5v-turbo 这次没有出现。主榜 Cost/Task (P50) 列在可读抓取中为空，未入库。2026-11-25 和 2026-11-26 公开页都返回 Cloudflare 403，没有改分数、日期或 gemini-4-hydrogen-high；快照里没有 Neon，也没有写入新的 AutoEval 行。2026-12-04、2026-12-07 和 2026-12-09 公开页和 arena.ai/leaderboard/code/webdev 仍是 Cloudflare 403，普通浏览器也被拦，没有改这份快照
 convex-no.json: Convex 112 题 No Guidelines 的历史快照，44 行，2026-11-12，本轮未改。哈希 92a60e0bb2f156b5ac44e6ea3f5d03a91deb434b9d002d14819d1fc2b6e35cdb
 convex-with.json: Convex 112 题 With Guidelines 的历史快照，2026-11-18，本轮未改。不和 124 题混表
 convex-124-no.json: 当前 124 题 No Guidelines，2026-12-07 抓取，哈希未变，33 行。Fable 5.2 精确值仍是 0.9569892473118280，第 1。Neon 新跑为 0.9112903225806451（显示 91.13，4 次），仍是第 3。没有 modelSlug 的仍是 Neon、Astra、GPT-6.2 Sol、Hy4 flash、Step 5 Preview、Muse Ember、Amazon Ergo、Inkling 2 Small、Inkling 2 Mini、MiniMax M3.1 Flash
@@ -17,7 +17,7 @@ deepswe.json: DeepSWE v1.1 的 28 行 Best 配置，2026-10-11 从 https://deeps
 frontiercode.json: FrontierCode 2.0 当前 Main，2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取。subsets.main 是 132。36 个模型、144 行。Claude Fable 5.2 xhigh 精确值 0.5018，页面 50.2%。不和 10-28 快照相减
 frontiercode-2026-10-28.json: FrontierCode 2.0 的 2026-10-28 快照，102 行、26 个模型。Obsidian 3 high 46.8%。可选历史版本，不补进当前榜
 frontiercode-1.json: FrontierCode 1.1 Main 的 130 行归档，2026-10-13 从旧 data.json 的 v1_1 抓取
-slop-index.json: The Slop Index 87 行，2026-12-08 重算。机械文件与 12-07 逐字节相同，etag 9b8e2bad9d9e692fcda3b746fbe56af7，仍是 full-merged-v8。人群 Elo 响应 Date 为 Tue, 08 Dec 2026 01:19:11 GMT，3,578 票。第 1 仍是 Prose，来源 19.70，页面 20，本站 80，Elo 1691（76 局），没有 modelSlug。DeepSeek V4.1 Flash 是第 3，来源 32.49，页面 32，本站 68，Elo 1580
+slop-index.json: The Slop Index 87 行，2026-12-09 重算。机械文件与 12-08 逐字节相同，etag 9b8e2bad9d9e692fcda3b746fbe56af7，仍是 full-merged-v8。人群 Elo 响应 Date 为 Wed, 09 Dec 2026 01:00:13 GMT，3,647 票。第 1 是 GPT-6.2 Astra Pro，来源 18.11，页面 18，本站 82，Elo 1640（37 局），没有 modelSlug。Prose 是第 2，来源仍是 19.70，页面 20，本站 80，Elo 1646（82 局）
 eqbench-creative-writing.json: EQ-Bench Creative Writing v3 149 行，2026-12-04 从 creative_writing.js 嵌入 CSV 抓取全部 6 列。主指标仍是 Elo。gpt-6-astra 2174.8 第 1。星号新模型 Amazon-FMR/Ergo、glm-5.4、gemini-4-carbon 留在表里。rubric 不进综合分
 
 这些文件是来源页的逐行副本。`results.ts` 只做模型页映射，不删行、不重排。框架评测的行写在 `results.ts`，不进这些 JSON。Slop Index 是唯一在入库前反转名次与分数方向的榜，说明写在基准与场景文案里。

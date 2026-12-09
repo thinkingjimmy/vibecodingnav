@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-09",
+    kind: "board",
+    source: "nextjs.org / theslopindex.com",
+    text: tx(
+      "**Next.js 与 Slop**：WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。Next.js 当前榜 17 行，Last run date December 8, 2026。六行基线都是 100%，并列第 1，来源 Terra 在前。Previously measured 25 行留在历史版本。Slop 87 行重算，3,647 票，捕获时间 Wed, 09 Dec 2026 01:00:13 GMT。机械文件与 12-08 逐字节相同。来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局）。",
+      "**Next.js and Slop**: the WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. The Next.js current board has 17 rows. Last run date is December 8, 2026. Six rows score 100% and share #1, with Terra first. The 25 Previously measured rows stay on the archived version. The Slop Index recomputed all 87 rows at 3,647 votes, captured Wed, 09 Dec 2026 01:00:13 GMT. The mechanical file is byte-for-byte the same as Dec 8. First in source order is GPT-6.2 Astra Pro, which has no model page, at source 18.11, Elo 1640 (37 games). Prose is #2 at source 19.70, Elo 1646 (82 games).",
+    ),
+  },
+  {
     date: "12-08",
     kind: "board",
     source: "theslopindex.com",
