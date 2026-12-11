@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-11",
+    kind: "board",
+    source: "nextjs.org",
+    text: tx(
+      "**Next.js 全应用**：WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。分支上没有 12-10 的提交，基线是 12-09 的 ca05077。新的 pass@1 全应用榜 7 行，页面日期 December 9, 2026，Next.js 16.5.1。Fable 5.2 是 41%，第 1。Opus 5.5 与没有模型页的 GPT 6.2 Astra 都是 15%，并列第 3。Haiku 5.5 与 GPT 6 Luna 都是 0%，并列第 6。Luna 写入的是 0%、CI 0%–16%、成本 $0.07；图表没有 harness，tokens 和耗时也没有。这张榜不进综合分。旧 pass@4 榜再核对仍是 December 8 的 17 + 25 行，综合分继续用它。",
+      "**Next.js full-app**: the WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. This branch has no Dec 10 commit. The baseline is ca05077 from Dec 9. The new pass@1 full-app board has 7 rows. The page date is December 9, 2026, on Next.js 16.5.1. Fable 5.2 is 41% at #1. Opus 5.5 and GPT 6.2 Astra, which has no model page, both score 15% and share #3. Haiku 5.5 and GPT 6 Luna both score 0% and share #6. Luna is stored as 0%, CI 0%–16%, and cost $0.07. The chart does not name a harness, and tokens and time are absent. This board does not enter the composite. The old pass@4 board was checked again and is still the December 8 set of 17 + 25 rows. The composite still uses that board.",
+    ),
+  },
+  {
     date: "12-09",
     kind: "board",
     source: "nextjs.org / theslopindex.com",

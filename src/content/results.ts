@@ -295,6 +295,44 @@ function nextjsBoard(): Result[] {
   return [...emit(current, "current"), ...emit(previous, "previously")];
 }
 
+function nextjsAppBoard(): Result[] {
+  const rows: Array<{ label: string; slug?: string; agent?: string; score: number; ci: string; tokens?: string; cost: string; time?: string }> = [
+    { label: "Claude Fable 5.2", slug: "claude-fable-5-2", agent: "Claude Code", score: 41, ci: "25%–59%", tokens: "7.6M", cost: "$5.94", time: "22.1 min" },
+    { label: "Gemini 4 Neon", agent: "Claude Code", score: 20, ci: "8%–42%", tokens: "6.6M", cost: "$3.53", time: "18.0 min" },
+    { label: "Claude Opus 5.5", slug: "claude-opus-5-5", agent: "Claude Code", score: 15, ci: "5%–36%", tokens: "4.2M", cost: "$2.23", time: "12.7 min" },
+    { label: "GPT 6.2 Astra", agent: "Codex", score: 15, ci: "5%–36%", tokens: "4.8M", cost: "$4.14", time: "13.7 min" },
+    { label: "GPT 6.2 Sol", agent: "Codex", score: 10, ci: "3%–30%", tokens: "3.6M", cost: "$0.88", time: "8.3 min" },
+    { label: "Claude Haiku 5.5", slug: "claude-haiku-5-5", agent: "Claude Code", score: 0, ci: "0%–16%", tokens: "4.2M", cost: "$0.28", time: "8.1 min" },
+    { label: "GPT 6 Luna", slug: "gpt-6-luna", score: 0, ci: "0%–16%", cost: "$0.07" },
+  ];
+  let rank = 0;
+  let prev: number | undefined;
+  return rows.map((row, index) => {
+    if (prev === undefined || row.score !== prev) rank = index + 1;
+    prev = row.score;
+    const [low, high] = row.ci.replace(/%/g, "").split("–").map(Number);
+    const result: Result = {
+      benchmark: "nextjs-app-evals",
+      asOf: "2026-12-09",
+      label: row.label,
+      score: row.score,
+      scoreText: String(row.score),
+      rank,
+      arm: "baseline",
+      agent: row.agent,
+      setting: [row.agent, row.tokens, row.time, row.ci].filter(Boolean).join(" · "),
+      runCost: row.cost,
+      tokens: row.tokens,
+      latency: row.time,
+      ciText: row.ci,
+      ci: { kind: "range", low, high },
+    };
+    if (row.slug) result.modelSlug = row.slug;
+    else result.letter = row.label[0];
+    return result;
+  });
+}
+
 function fw(
   benchmark: string,
   asOf: string,
@@ -387,6 +425,7 @@ export const results: Result[] = [
   fw("supabase-evals", "2026-10-30", "claude-sonnet-5-5", 86, { arm: "assisted", effort: "medium", setting: "medium · Claude Code" }),
   fw("supabase-evals", "2026-10-30", "gpt-6-luna", 77, { arm: "assisted", effort: "medium", setting: "medium · Codex" }),
   ...nextjsBoard(),
+  ...nextjsAppBoard(),
   ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-07", "124"),
   ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-12-07", "124"),
   ...convexArm(convexNoRows as ConvexSource[], "baseline", "2026-11-12", "112"),

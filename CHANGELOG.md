@@ -9,6 +9,13 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-11
+
+### 变更
+
+- LMArena WebDev 没有改。公开页仍是 301 到 arena.ai 后 Cloudflare 403。快照仍是 2026-11-13 的 159 行。监测的 Dec 11 数字没有写入。
+- Next.js 全应用 pass@1 另建一张榜，7 行，页面日期 December 9, 2026，Next.js 16.5.1。不进场景综合分。旧的 pass@4 AGENTS.md 榜仍是综合分来源。2026-12-11 核对 https://nextjs.org/evals/agents-md，导出时间未变，当前榜 17 行、Previously measured 25 行没有重写。
+
 ## 2026-12-09
 
 ### 变更

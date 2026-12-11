@@ -464,10 +464,13 @@ export const benchmarks: Benchmark[] = [
       "Vercel writes the tasks and grades them. This measures a model together with Next.js, not one framework against another. Six current rows score 100% and share #1. The source lists GPT 6.1 Terra (high) first. GPT-6.2 Astra, Gemini 4 Neon, GPT-6.2 Sol, and Pixel Canary have no model page. The 25 Previously measured rows stay on the archived version.",
     ),
     updateCadence: tx(
-      "来源页写 Last run date December 8, 2026。导出时间 2026-12-08T21:38:34.635Z（2026-12-09 05:38:34 SGT）。本页于 2026-12-09 同步当前榜 17 行和 Previously measured 25 行。列是 harness、平均耗时、平均成本、基线 pass@4、有 AGENTS.md 的 pass@4。",
-      "The source page says Last run date December 8, 2026. The export time is 2026-12-08T21:38:34.635Z (2026-12-09 05:38:34 SGT). This page synced all 17 current rows and all 25 Previously measured rows on 2026-12-09. Columns are harness, average duration, average cost, baseline pass@4, and pass@4 with AGENTS.md.",
+      "来源页写 Last run date December 8, 2026。导出时间 2026-12-08T21:38:34.635Z（2026-12-09 05:38:34 SGT）。本页于 2026-12-09 同步当前榜 17 行和 Previously measured 25 行。列是 harness、平均耗时、平均成本、基线 pass@4、有 AGENTS.md 的 pass@4。2026-12-11 再打开 https://nextjs.org/evals/agents-md，导出时间、17 行当前榜和 25 行 Previously measured 的分数都没变，所以这张 pass@4 榜没有重写。新的 pass@1 全应用评测在另一张榜，不和这里的分数相减。",
+      "The source page says Last run date December 8, 2026. The export time is 2026-12-08T21:38:34.635Z (2026-12-09 05:38:34 SGT). This page synced all 17 current rows and all 25 Previously measured rows on 2026-12-09. Columns are harness, average duration, average cost, baseline pass@4, and pass@4 with AGENTS.md. On 2026-12-11, https://nextjs.org/evals/agents-md still has the same export time, the same 17 current rows, and the same 25 Previously measured scores, so this pass@4 board was not rewritten. The new pass@1 full-app eval is a separate board and is not subtracted from these scores.",
     ),
-    links: [{ label: "nextjs.org/evals", href: "https://nextjs.org/evals" }],
+    links: [
+      { label: "nextjs.org/evals/agents-md", href: "https://nextjs.org/evals/agents-md" },
+      { label: "pass@1 full-app", href: "https://nextjs.org/evals" },
+    ],
     versions: [
       {
         id: "current",
@@ -493,6 +496,42 @@ export const benchmarks: Benchmark[] = [
         caveats: tx("GPT 6 Sol（high）、Claude Fable 5.1（high）、GPT 6 Astra（high）从当前榜移到这里，行还在。", "GPT 6 Sol (high), Claude Fable 5.1 (high), and GPT 6 Astra (high) moved here from the current board. The rows are still listed."),
         updateCadence: tx("2026-12-09 收录全部 25 行。", "All 25 rows were recorded on 2026-12-09."),
       },
+    ],
+  },
+  {
+    slug: "nextjs-app-evals",
+    name: "Next.js Full-app Evals",
+    shortName: "Next.js app",
+    scoreUnit: "%",
+    compositeKind: "rate",
+    asOf: "2026-12-09",
+    trackedCount: 7,
+    kind: "framework",
+    version: "pass@1 · Next.js 16.5.1",
+    domain: tx("框架官方评测", "Framework eval"),
+    measures: tx(
+      "模型从零做一个完整的 Next.js 应用。只给一次尝试，按 pass@1 计。和 pass@4 的 AGENTS.md 榜不是同一套题，分数不能相减。",
+      "Models build a full Next.js app from scratch. They get one attempt, scored as pass@1. This is not the pass@4 AGENTS.md board, and the scores are not subtracted.",
+    ),
+    method: tx(
+      "nextjs.org/evals 的全应用评测。页面写 Updated December 9, 2026，基于 Next.js 16.5.1。各 harness 用默认 effort。列是 pass@1、95% CI、平均 token、平均成本和平均时间。页脚的 All 7 models 是汇总，不是模型行。",
+      "The full-app eval on nextjs.org/evals. The page says Updated December 9, 2026, on Next.js 16.5.1. Each harness uses its default effort. Columns are pass@1, 95% CI, mean tokens, mean cost, and mean time. The All 7 models footer is a summary, not a model row.",
+    ),
+    scoreMeaning: tx(
+      "百分比是首次尝试通过率。分数相同就是并列，并列里的先后沿用来源页。0% 是测到的 0，不是缺测。这张榜不进场景综合分。综合分仍用 pass@4 的 AGENTS.md 榜。",
+      "The percent is the first-attempt pass rate. Equal scores share a rank, and the order inside a tie follows the source page. 0% is a measured zero, not a missing run. This board does not enter scenario composites. The composite still uses the pass@4 AGENTS.md board.",
+    ),
+    caveats: tx(
+      "Vercel 自己出题、自己评分。7 行。Claude Opus 5.5 与 GPT 6.2 Astra 都是 15%，并列第 3，来源 Opus 在前。Claude Haiku 5.5 与 GPT 6 Luna 都是 0%，并列第 6，来源 Haiku 在前。Gemini 4 Neon、GPT 6.2 Astra、GPT 6.2 Sol 没有模型页。",
+      "Vercel writes the tasks and grades them. There are 7 rows. Claude Opus 5.5 and GPT 6.2 Astra both score 15% and share #3, with Opus first. Claude Haiku 5.5 and GPT 6 Luna both score 0% and share #6, with Haiku first. Gemini 4 Neon, GPT 6.2 Astra, and GPT 6.2 Sol have no model page.",
+    ),
+    updateCadence: tx(
+      "2026-12-11 打开 nextjs.org/evals。页面日期 December 9, 2026。7 个模型行全部收录。旧的 pass@4 榜仍在 /evals/agents-md，没有改。",
+      "Opened nextjs.org/evals on 2026-12-11. The page date is December 9, 2026. All 7 model rows are included. The older pass@4 board is still at /evals/agents-md and was not changed.",
+    ),
+    links: [
+      { label: "nextjs.org/evals", href: "https://nextjs.org/evals" },
+      { label: "pass@4 AGENTS.md", href: "https://nextjs.org/evals/agents-md" },
     ],
   },
   {

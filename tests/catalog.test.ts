@@ -640,6 +640,20 @@ describe("picks", () => {
     const next = getItem("en", "prompt", "nextjs-agents-md")?.evalView?.rows ?? [];
     expect(next.find((row) => row.name === "Claude Opus 5.5")?.delta).toBe("0");
     expect(next.find((row) => row.name === "Kimi K3")?.delta).toBe("+14.0");
+    const app = getBenchmark("zh", "nextjs-app-evals");
+    expect(app?.scenarios).toEqual([]);
+    expect(app?.board?.rows).toHaveLength(7);
+    expect(app?.board?.rows.map((row) => [row.rank, row.name, row.baseline, row.cost])).toEqual([
+      [1, "Claude Fable 5.2", "41.0", "$5.94"],
+      [2, "Gemini 4 Neon", "20.0", "$3.53"],
+      [3, "Claude Opus 5.5", "15.0", "$2.23"],
+      [3, "GPT 6.2 Astra", "15.0", "$4.14"],
+      [5, "GPT 6.2 Sol", "10.0", "$0.88"],
+      [6, "Claude Haiku 5.5", "0.0", "$0.28"],
+      [6, "GPT 6 Luna", "0.0", "$0.07"],
+    ]);
+    expect(app?.board?.rows[6]?.setting).toBe("0%–16%");
+    expect(getScenario("zh", "web-frontend")?.fusion.columns.some((column) => column.id === "nextjs-app-evals")).toBe(false);
 
     const react = getItem("zh", "library", "react")?.evalView;
     expect(react?.kindLabel).toBe("生态评测");
