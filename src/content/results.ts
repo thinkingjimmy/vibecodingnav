@@ -223,6 +223,7 @@ function nextjsBoard(): Result[] {
     { label: "GPT 6.1 Terra (high)", slug: "gpt-6-1-terra", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.080", duration: "169.36s" },
     { label: "Claude Opus 5.5 (high)", slug: "claude-opus-5-5", effort: "high", harness: "Claude Code", base: 100, assisted: 100, cost: "$0.215", duration: "275.52s" },
     { label: "Gemini 4 Argon", slug: "gemini-4-argon", harness: "OpenCode", base: 100, assisted: 100, cost: "$0.445", duration: "269.59s" },
+    { label: "GPT-6.3 Astra (high)", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.518", duration: "211.76s" },
     { label: "GPT-6.2 Astra (high)", effort: "high", harness: "Codex", base: 100, assisted: 100, cost: "$0.566", duration: "260.55s" },
     { label: "Gemini 4 Neon", harness: "OpenCode", base: 100, assisted: 100, cost: "$0.599", duration: "325.64s" },
     { label: "Claude Fable 5.2 (high)", slug: "claude-fable-5-2", effort: "high", harness: "Claude Code", base: 100, assisted: 100, cost: "$0.605", duration: "174.99s" },
@@ -265,7 +266,7 @@ function nextjsBoard(): Result[] {
     { label: "Claude Sonnet 4.5", harness: "Claude Code", base: 36, assisted: 64, cost: "$0.115", duration: "140.90s", date: "Apr 6, 2026" },
     { label: "Kimi K2.5", harness: "OpenCode", base: 18, assisted: 46, cost: "$0.018", duration: "133.78s", date: "Apr 6, 2026" },
   ];
-  const emit = (rows: NextRow[], version: string) => {
+  const emit = (rows: NextRow[], version: string, asOf: string) => {
     let rank = 0;
     let prev: number | undefined;
     return rows.flatMap((row, index) => {
@@ -274,7 +275,7 @@ function nextjsBoard(): Result[] {
       const setting = [row.effort, row.harness, row.date].filter(Boolean).join(" · ");
       const base: Result = {
         benchmark: "nextjs-evals",
-        asOf: "2026-12-08",
+        asOf,
         version,
         score: row.base,
         rank,
@@ -292,18 +293,24 @@ function nextjsBoard(): Result[] {
       return [base, assisted];
     });
   };
-  return [...emit(current, "current"), ...emit(previous, "previously")];
+  return [...emit(current, "current", "2026-12-12"), ...emit(previous, "previously", "2026-12-08")];
 }
 
 function nextjsAppBoard(): Result[] {
   const rows: Array<{ label: string; slug?: string; agent?: string; score: number; ci: string; tokens?: string; cost: string; time?: string }> = [
-    { label: "Claude Fable 5.2", slug: "claude-fable-5-2", agent: "Claude Code", score: 41, ci: "25%–59%", tokens: "7.6M", cost: "$5.94", time: "22.1 min" },
-    { label: "Gemini 4 Neon", agent: "Claude Code", score: 20, ci: "8%–42%", tokens: "6.6M", cost: "$3.53", time: "18.0 min" },
-    { label: "Claude Opus 5.5", slug: "claude-opus-5-5", agent: "Claude Code", score: 15, ci: "5%–36%", tokens: "4.2M", cost: "$2.23", time: "12.7 min" },
-    { label: "GPT 6.2 Astra", agent: "Codex", score: 15, ci: "5%–36%", tokens: "4.8M", cost: "$4.14", time: "13.7 min" },
-    { label: "GPT 6.2 Sol", agent: "Codex", score: 10, ci: "3%–30%", tokens: "3.6M", cost: "$0.88", time: "8.3 min" },
-    { label: "Claude Haiku 5.5", slug: "claude-haiku-5-5", agent: "Claude Code", score: 0, ci: "0%–16%", tokens: "4.2M", cost: "$0.28", time: "8.1 min" },
-    { label: "GPT 6 Luna", slug: "gpt-6-luna", score: 0, ci: "0%–16%", cost: "$0.07" },
+    { label: "Claude Fable 5.2", slug: "claude-fable-5-2", agent: "Claude Code", score: 42, ci: "24%–61%", tokens: "9.5M", cost: "$7.46", time: "25.9 min" },
+    { label: "GPT 6.3 Astra", agent: "Codex", score: 25, ci: "12%–45%", tokens: "4.4M", cost: "$3.81", time: "10.6 min" },
+    { label: "Gemini 4 Neon", agent: "Pi", score: 21, ci: "9%–40%", tokens: "5.2M", cost: "$2.58", time: "23.4 min" },
+    { label: "GPT 6.2 Astra", agent: "Codex", score: 21, ci: "9%–40%", tokens: "5.0M", cost: "$4.35", time: "14.0 min" },
+    { label: "Claude Opus 5.5", slug: "claude-opus-5-5", agent: "Claude Code", score: 17, ci: "7%–36%", tokens: "5.3M", cost: "$2.77", time: "15.4 min" },
+    { label: "GPT 6.2 Sol", agent: "Codex", score: 8, ci: "2%–26%", tokens: "4.0M", cost: "$0.98", time: "9.1 min" },
+    { label: "Grok 4.7", slug: "grok-4-7", agent: "Pi", score: 4, ci: "1%–21%", tokens: "8.6M", cost: "$5.82", time: "18.8 min" },
+    { label: "Kimi K3", slug: "kimi-k3", agent: "Pi", score: 4, ci: "1%–20%", tokens: "5.0M", cost: "$2.50", time: "10.3 min" },
+    { label: "DeepSeek V4.1 Flash", slug: "deepseek-v4-1-flash", agent: "Pi", score: 4, ci: "1%–20%", tokens: "12.5M", cost: "$0.22", time: "13.5 min" },
+    { label: "GPT 6 Luna", slug: "gpt-6-luna", score: 4, ci: "1%–20%", cost: "$0.09" },
+    { label: "Claude Sonnet 5.5", slug: "claude-sonnet-5-5", score: 3, ci: "0%–13%", cost: "$0.65" },
+    { label: "Claude Haiku 5.5", slug: "claude-haiku-5-5", score: 0, ci: "0%–14%", cost: "$0.34" },
+    { label: "GLM 5.3 Flash", slug: "glm-5-3-flash", score: 0, ci: "0%–14%", cost: "$0.58" },
   ];
   let rank = 0;
   let prev: number | undefined;
@@ -313,7 +320,7 @@ function nextjsAppBoard(): Result[] {
     const [low, high] = row.ci.replace(/%/g, "").split("–").map(Number);
     const result: Result = {
       benchmark: "nextjs-app-evals",
-      asOf: "2026-12-09",
+      asOf: "2026-12-12",
       label: row.label,
       score: row.score,
       scoreText: String(row.score),
@@ -405,9 +412,9 @@ export const results: Result[] = [
   ...board("terminal-bench-4", "2026-10-06", terminalRows as BoardJson[]),
   ...board("slop-index", "2026-12-09", slopIndexRows as BoardJson[]),
   ...board("eqbench-creative-writing", "2026-12-04", eqbenchCreativeWritingRows as BoardJson[]),
-  ...board("sudo-l7", "2026-12-04", sudoRows as BoardJson[]),
+  ...board("sudo-l7", "2026-12-14", sudoRows as BoardJson[]),
   ...board("deepswe-v1-1", "2026-09-22", deepsweRows as BoardJson[]),
-  ...board("frontiercode", "2026-12-01", frontiercodeRows as BoardJson[], "2.0"),
+  ...board("frontiercode", "2026-12-12", frontiercodeRows as BoardJson[], "2.0"),
   ...board("frontiercode", "2026-10-28", frontiercodeOctRows as BoardJson[], "2026-10-28"),
   ...board("frontiercode", "2026-10-13", frontiercode1Rows as BoardJson[], "1.1"),
   ...board("android-bench", "2026-12-07", androidLong as BoardJson[], "2.0"),

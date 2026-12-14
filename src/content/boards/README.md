@@ -3,7 +3,7 @@
 > L2 | 父级: ../README.md
 
 成员清单
-webdev.json: LMArena WebDev 159 行，2026-11-17 从 lmarena.ai/leaderboard/webdev 的公开榜解析（页面日期 2026-11-13，1,007,405 票）。158 行有正式名次。Claude Fable 5.2 xHigh 是正式第 1（1826，1,445 票）。新增正式行 qwen4-max-xhigh 第 6（1750，初步，1,814 票），无 modelSlug。gemini-4-hydrogen-high 现为第 11（1704，初步）。1 行 provisional=autoeval 仍是 Ernie 5.5 Flash Preview（1668，votes N/A，无 rank）。上一份的 glm-5v-turbo 这次没有出现。主榜 Cost/Task (P50) 列在可读抓取中为空，未入库。2026-11-25 和 2026-11-26 公开页都返回 Cloudflare 403，没有改分数、日期或 gemini-4-hydrogen-high；快照里没有 Neon，也没有写入新的 AutoEval 行。2026-12-04、2026-12-07、2026-12-09 和 2026-12-11 公开页和 arena.ai/leaderboard/code/webdev 仍是 Cloudflare 403，没有改这份快照
+webdev.json: LMArena WebDev 159 行，2026-11-17 从 lmarena.ai/leaderboard/webdev 的公开榜解析（页面日期 2026-11-13，1,007,405 票）。158 行有正式名次。Claude Fable 5.2 xHigh 是正式第 1（1826，1,445 票）。新增正式行 qwen4-max-xhigh 第 6（1750，初步，1,814 票），无 modelSlug。gemini-4-hydrogen-high 现为第 11（1704，初步）。1 行 provisional=autoeval 仍是 Ernie 5.5 Flash Preview（1668，votes N/A，无 rank）。上一份的 glm-5v-turbo 这次没有出现。主榜 Cost/Task (P50) 列在可读抓取中为空，未入库。2026-11-25 和 2026-11-26 公开页都返回 Cloudflare 403，没有改分数、日期或 gemini-4-hydrogen-high；快照里没有 Neon，也没有写入新的 AutoEval 行。2026-12-04、2026-12-07、2026-12-09、2026-12-11 和 2026-12-14 公开页和 arena.ai/leaderboard/code/webdev 仍是 Cloudflare 403，普通无头浏览器也是 Attention Required，没有改这份快照
 convex-no.json: Convex 112 题 No Guidelines 的历史快照，44 行，2026-11-12，本轮未改。哈希 92a60e0bb2f156b5ac44e6ea3f5d03a91deb434b9d002d14819d1fc2b6e35cdb
 convex-with.json: Convex 112 题 With Guidelines 的历史快照，2026-11-18，本轮未改。不和 124 题混表
 convex-124-no.json: 当前 124 题 No Guidelines，2026-12-07 抓取，哈希未变，33 行。Fable 5.2 精确值仍是 0.9569892473118280，第 1。Neon 新跑为 0.9112903225806451（显示 91.13，4 次），仍是第 3。没有 modelSlug 的仍是 Neon、Astra、GPT-6.2 Sol、Hy4 flash、Step 5 Preview、Muse Ember、Amazon Ergo、Inkling 2 Small、Inkling 2 Mini、MiniMax M3.1 Flash
@@ -12,9 +12,9 @@ image-to-webdev.json: LMArena Image-to-WebDev 66 行，2026-11-17 从 lmarena.ai
 android-1.json: Android Bench 历史版本 1.0 的 32 行，基准 slug 是 android-bench。2026-11-09 与页面 August 11th 表逐格核对，32 行一致，未改
 android-long.json: Android Bench 当前版本 2.0 长程的 24 行。2026-12-07 从 developer.android.com/bench 解析，页面写 Latest results as of December 2nd。Claude Fable 5.2（max）与 Claude Sonnet 5.5（max）都是 40.0，并列第 1。新的是 Neon xhigh、GPT 6.2 Astra、Hydrogen xhigh、GPT 6.2 Sol，都没有 modelSlug。原先的 Neon high 和 Hydrogen high 不在表里。1.0 的 32 行通过率没变
 terminal.json: Terminal-Bench 4.0 的 35 行 display
-sudo.json: sudo L7 公开主榜 27 行，2026-12-04 解析（页面 Last Published Thu Dec 03 2026 18:09:55 GMT，响应 Last-Modified Thu, 03 Dec 2026 22:40:12 GMT，不含 DAYJOB / GDP.xlsx）。CMS rank 全是 1。Fable 5.2 仍是 52.2%，第 1。Hy4（High reasoning）25.6% 是新的第 12，和 Hy4 Preview 15.6% 第 19 是两行。Ergo 1.0 9.7% 第 26。这两行没有 modelSlug
+sudo.json: sudo L7 公开主榜 28 行，2026-12-14 解析（响应 Last-Modified Sun, 13 Dec 2026 19:11:24 GMT，不含 DAYJOB / GDP.xlsx）。CMS rank 全是 1。Fable 5.2 仍是 52.2%，第 1。新增 GPT 6.3 Astra（Max reasoning）39.4%，第 4，没有 modelSlug。其余分数没变。GPT 6.2 Astra 与 Neon 仍是 38.3%，并列第 5
 deepswe.json: DeepSWE v1.1 的 28 行 Best 配置，2026-10-11 从 https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json 抓取（generated_at 2026-09-22）；每模型只保留 Pass@1 最高的一档推理配置
-frontiercode.json: FrontierCode 2.0 当前 Main，2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取。subsets.main 是 132。36 个模型、144 行。Claude Fable 5.2 xhigh 精确值 0.5018，页面 50.2%。不和 10-28 快照相减
+frontiercode.json: FrontierCode 2.0 当前 Main，2026-12-14 从 https://cognition.com/data/frontier-code-2.0/data.json 抓取。Last-Modified Fri, 11 Dec 2026 22:24:35 GMT。subsets.main 仍是 132。37 个模型、149 行。Claude Fable 5.2 xhigh 精确值仍是 0.5018，页面 50.2%。新增 GPT-6.3 Astra 五个推理档，max 精确值 0.4412，页面 44.1%，第 5，没有 modelSlug。其余格子没变。不和 10-28 快照相减
 frontiercode-2026-10-28.json: FrontierCode 2.0 的 2026-10-28 快照，102 行、26 个模型。Obsidian 3 high 46.8%。可选历史版本，不补进当前榜
 frontiercode-1.json: FrontierCode 1.1 Main 的 130 行归档，2026-10-13 从旧 data.json 的 v1_1 抓取
 slop-index.json: The Slop Index 87 行，2026-12-09 重算。机械文件与 12-08 逐字节相同，etag 9b8e2bad9d9e692fcda3b746fbe56af7，仍是 full-merged-v8。人群 Elo 响应 Date 为 Wed, 09 Dec 2026 01:00:13 GMT，3,647 票。第 1 是 GPT-6.2 Astra Pro，来源 18.11，页面 18，本站 82，Elo 1640（37 局），没有 modelSlug。Prose 是第 2，来源仍是 19.70，页面 20，本站 80，Elo 1646（82 局）

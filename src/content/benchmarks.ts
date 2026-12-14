@@ -72,30 +72,30 @@ const androidArchived: BenchmarkVersion = {
 const frontiercodeCurrent: BenchmarkVersion = {
   id: "2.0",
   label: tx("2.0", "2.0"),
-  asOf: "2026-12-01",
+  asOf: "2026-12-12",
   current: true,
   aliases: ["2", "frontiercode-2-0"],
   table: "frontiercode",
-  trackedCount: 144,
+  trackedCount: 149,
   measures: tx(
     "通用可合并性：维护者会不会合并这份 PR。2.0 为 132 题套件。任务由维护者编写，用单元测试、评分细则与验证器打分。不公平的联网使用会被清零。在本站作为 general 榜，同时出现在 Web 前端、Android 与 CLI / DevOps 场景。",
     "General mergeability: would the maintainer actually merge this PR? 2.0 is a 132-task suite. Maintainer-crafted tasks, graded by unit tests, rubrics, and verifiers. Runs flagged for unfair internet use are zeroed. On this site it is a general board and appears in the Web frontend, Android, and CLI / DevOps scenarios.",
   ),
   method: tx(
-    "Cognition 的 FrontierCode 2.0，当前 Main 集。公开 data.json 的 subsets.main 是 132。本站按全部推理档收录 144 行，不截断。名次 # 按该模型在 Main 上最高分推理档排序。页面分数是一位小数。Score、Pass rate、Flag rate、Cost / rollout、Output tokens 与来源列一致。",
-    "Cognition's FrontierCode 2.0, current Main set. The public data.json sets subsets.main to 132. This site imports all 144 reasoning-effort rows, untruncated. The # column ranks models by their best Main effort. The page shows one decimal. Score, Pass rate, Flag rate, Cost / rollout, and Output tokens match the source columns.",
+    "Cognition 的 FrontierCode 2.0，当前 Main 集。公开 data.json 的 subsets.main 是 132。本站按全部推理档收录 149 行，不截断。名次 # 按该模型在 Main 上最高分推理档排序。页面分数是一位小数。Score、Pass rate、Flag rate、Cost / rollout、Output tokens 与来源列一致。",
+    "Cognition's FrontierCode 2.0, current Main set. The public data.json sets subsets.main to 132. This site imports all 149 reasoning-effort rows, untruncated. The # column ranks models by their best Main effort. The page shows one decimal. Score, Pass rate, Flag rate, Cost / rollout, and Output tokens match the source columns.",
   ),
   scoreMeaning: tx(
     "百分比是可合并性 Score（越高越好）。不公平联网被标记的 run 记 0。综合分按通过率口径：相对榜首比值归一化。",
     "The percent is the mergeability Score (higher is better). Runs flagged for unfair internet use score 0. Composite treats it as a rate board: ratio to the leader.",
   ),
   caveats: tx(
-    "本站只收录默认 Main。2026-12-01 的 data.json 以 Claude Fable 5.2 xhigh 50.2% 居首（精确值 0.5018），Claude Opus 5.5 max 47.3%（精确值 0.4734）。页面 changelog 写 2026-10-27 起这是 132 题套件，2026-11-11 全部结果因扫描器更新而重算。2026-10-28 的 102 行快照单独可选，不和今天的分数相减。今天没有的模型，包括那份快照里的 Obsidian 3，不是 0 分。SWE-*、Beam、Inkling、Mistral、Neon、Hydrogen、GPT-6.2 Astra、GPT-6.2 Sol 没有模型页。1.1 仍完整保留。",
-    "This page keeps the default Main board only. The 2026-12-01 data.json leads with Claude Fable 5.2 xhigh at 50.2% (exact 0.5018), then Claude Opus 5.5 max at 47.3% (exact 0.4734). The page changelog says the 132-task suite has been current since 2026-10-27, and that all results were rescored on 2026-11-11 after the scanner change. The 2026-10-28 snapshot of 102 rows stays selectable and is not subtracted from today's scores. A model absent today, including Obsidian 3 from that snapshot, is not a zero. SWE-*, Beam, Inkling, Mistral, Neon, Hydrogen, GPT-6.2 Astra, and GPT-6.2 Sol have no model page. Version 1.1 stays complete.",
+    "本站只收录默认 Main。2026-12-12 的 data.json 以 Claude Fable 5.2 xhigh 50.2% 居首（精确值 0.5018），Claude Opus 5.5 max 47.3%（精确值 0.4734）。GPT-6.3 Astra max 是第 5，页面 44.1%（精确值 0.4412），没有模型页。页面 changelog 写 2026-10-27 起这是 132 题套件，2026-11-11 全部结果因扫描器更新而重算，2026-12-11 新增 GPT-6.3 Astra。2026-10-28 的 102 行快照单独可选，不和今天的分数相减。今天没有的模型，包括那份快照里的 Obsidian 3，不是 0 分。SWE-*、Beam、Inkling、Mistral、Neon、Hydrogen、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.3 Astra 没有模型页。1.1 仍完整保留。",
+    "This page keeps the default Main board only. The 2026-12-12 data.json leads with Claude Fable 5.2 xhigh at 50.2% (exact 0.5018), then Claude Opus 5.5 max at 47.3% (exact 0.4734). GPT-6.3 Astra max is #5 at 44.1% on the page (exact 0.4412) and has no model page. The page changelog says the 132-task suite has been current since 2026-10-27, that all results were rescored on 2026-11-11 after the scanner change, and that GPT-6.3 Astra was added on 2026-12-11. The 2026-10-28 snapshot of 102 rows stays selectable and is not subtracted from today's scores. A model absent today, including Obsidian 3 from that snapshot, is not a zero. SWE-*, Beam, Inkling, Mistral, Neon, Hydrogen, GPT-6.2 Astra, GPT-6.2 Sol, and GPT-6.3 Astra have no model page. Version 1.1 stays complete.",
   ),
   updateCadence: tx(
-    "2026-12-01 从 https://cognition.com/data/frontier-code-2.0/data.json 同步。响应 Last-Modified 是 Tue, 01 Dec 2026 00:49:20 GMT。subsets.main 是 132。36 个模型、144 行。页面日期仍标 Nov 24, 2026。旧 frontiercode-leaderboard/data.json 今天是 404。",
-    "Synced on 2026-12-01 from https://cognition.com/data/frontier-code-2.0/data.json. The response Last-Modified is Tue, 01 Dec 2026 00:49:20 GMT. subsets.main is 132. 36 models, 144 rows. The page date still reads Nov 24, 2026. The older frontiercode-leaderboard/data.json returns 404 today.",
+    "2026-12-14 从 https://cognition.com/data/frontier-code-2.0/data.json 同步。响应 Last-Modified 是 Fri, 11 Dec 2026 22:24:35 GMT（2026-12-12 06:24:35 SGT）。subsets.main 仍是 132。37 个模型、149 行。页面 changelog 写 Dec 11, 2026：Added GPT-6.3 Astra。其余模型的格子与 12-01 这份逐格相同，只是名次顺延。旧 frontiercode-leaderboard/data.json 仍是 404。",
+    "Synced on 2026-12-14 from https://cognition.com/data/frontier-code-2.0/data.json. The response Last-Modified is Fri, 11 Dec 2026 22:24:35 GMT (2026-12-12 06:24:35 SGT). subsets.main is still 132. 37 models, 149 rows. The page changelog says Dec 11, 2026: Added GPT-6.3 Astra. Every other model's cells match the Dec 1 file. Only the ranks moved down. The older frontiercode-leaderboard/data.json is still 404.",
   ),
   links: [
     { label: "cognition.com/frontiercode", href: "https://cognition.com/frontiercode" },
@@ -202,8 +202,8 @@ export const benchmarks: Benchmark[] = [
       "It measures human preference (does it look right, does it run), not test pass rate. Briefs are mostly single-page demos, so it says little about large codebases or long refactors. Effort tiers of the same model are ranked separately. Preliminary rows have few votes and can move. An AutoEval row has no official rank and no votes. It is a provisional automated result and stays out of the official ranks and the composite. When the source later assigns a rank and votes, that row becomes official. A past AutoEval label does not keep it out, and the old duplicate row is not kept.",
     ),
     updateCadence: tx(
-      "持续更新。本页榜单日期 2026-11-13，票数 1,007,405。来源写 159 个模型：158 行有正式名次，另 1 行是 AutoEval。2026-11-17 同步。正式第 1 是 Claude Fable 5.2（xHigh）1826（+19/−19，1,445 票）。正式第 2 是 Claude Opus 5.5（max）1816。新增正式行 Qwen4-Max（xHigh）第 6（1750，初步，1,814 票，价格 $1.50 / $4.50，context N/A），没有单独模型页；它有名次，不是 AutoEval。Gemini 4 Hydrogen（High）现为第 11（1704，初步，2,046 票）。Claude Opus 5（High）落到第 21（1657）。当前 AutoEval 仍是 Ernie 5.5 Flash Preview（1668，名次与票数都是 N/A）。主榜 Cost/Task (P50) 列在可读抓取里没有数值，未写入。上一份里的 glm-5v-turbo 这次没有出现。2026-11-25 再打开公开页时，lmarena.ai 会转到 arena.ai，响应是 Cloudflare 403，没有读到完整榜，也没有读到 Neon 或 Hydrogen 的档位原文。不能证明 High 改成 xHigh 是同一条改名还是另一档。本页分数、日期和 gemini-4-hydrogen-high 都没改。快照里没有 Neon 这一行。2026-11-26 和 2026-11-27 再打开，公开页仍转到 arena.ai 并返回 Cloudflare 403。没有完整榜，所以没有写入监测里的 MAI-Code AutoEval，也没有按监测删掉 Ernie。分数、日期和档位标签都没改。",
-      "Updated continuously. This page's board date is 2026-11-13, with 1,007,405 votes. The source says 159 models: 158 have official ranks, and one AutoEval row does not. Synced 2026-11-17. Official #1 is Claude Fable 5.2 (xHigh) at 1826 (+19/−19, 1,445 votes). Official #2 is Claude Opus 5.5 (max) at 1816. New official row: Qwen4-Max (xHigh) at #6 (1750, preliminary, 1,814 votes, $1.50 / $4.50, context N/A), with no separate model page. It has a rank, so it is not AutoEval. Gemini 4 Hydrogen (High) is now #11 (1704, preliminary, 2,046 votes). Claude Opus 5 (High) fell to #21 (1657). The current AutoEval row is still Ernie 5.5 Flash Preview (1668, rank and votes both N/A). The Cost/Task (P50) column had no values in the readable fetch, so it is not stored. glm-5v-turbo from the previous copy is absent. On 2026-11-25 the public page redirected from lmarena.ai to arena.ai and returned Cloudflare 403. The full board was not readable, and neither were the Neon or Hydrogen tier strings. A High-to-xHigh change cannot be shown to be a rename of the same entry rather than another tier. Scores, the date, and gemini-4-hydrogen-high were left as they are. This snapshot has no Neon row. On 2026-11-26 and 2026-11-27 the public page again redirected to arena.ai and returned Cloudflare 403. There was no complete board, so the monitor's MAI-Code AutoEval row was not added and Ernie was not removed from the snapshot. Scores, the date, and tier labels were left unchanged.",
+      "持续更新。本页榜单日期 2026-11-13，票数 1,007,405。来源写 159 个模型：158 行有正式名次，另 1 行是 AutoEval。2026-11-17 同步。正式第 1 是 Claude Fable 5.2（xHigh）1826（+19/−19，1,445 票）。正式第 2 是 Claude Opus 5.5（max）1816。新增正式行 Qwen4-Max（xHigh）第 6（1750，初步，1,814 票，价格 $1.50 / $4.50，context N/A），没有单独模型页；它有名次，不是 AutoEval。Gemini 4 Hydrogen（High）现为第 11（1704，初步，2,046 票）。Claude Opus 5（High）落到第 21（1657）。当前 AutoEval 仍是 Ernie 5.5 Flash Preview（1668，名次与票数都是 N/A）。主榜 Cost/Task (P50) 列在可读抓取里没有数值，未写入。上一份里的 glm-5v-turbo 这次没有出现。2026-11-25 再打开公开页时，lmarena.ai 会转到 arena.ai，响应是 Cloudflare 403，没有读到完整榜，也没有读到 Neon 或 Hydrogen 的档位原文。不能证明 High 改成 xHigh 是同一条改名还是另一档。本页分数、日期和 gemini-4-hydrogen-high 都没改。快照里没有 Neon 这一行。2026-11-26 和 2026-11-27 再打开，公开页仍转到 arena.ai 并返回 Cloudflare 403。没有完整榜，所以没有写入监测里的 MAI-Code AutoEval，也没有按监测删掉 Ernie。分数、日期和档位标签都没改。2026-12-14 再打开，公开页仍是 301 到 arena.ai 后 Cloudflare 403。普通无头浏览器也是 Attention Required。没有读到完整榜，监测的 Dec 14 数字没有写入，包括 GPT-6.3 Astra 登顶、170 个模型和 MAI-Code-2.1 转正式排名。快照仍是 2026-11-13 的 159 行。",
+      "Updated continuously. This page's board date is 2026-11-13, with 1,007,405 votes. The source says 159 models: 158 have official ranks, and one AutoEval row does not. Synced 2026-11-17. Official #1 is Claude Fable 5.2 (xHigh) at 1826 (+19/−19, 1,445 votes). Official #2 is Claude Opus 5.5 (max) at 1816. New official row: Qwen4-Max (xHigh) at #6 (1750, preliminary, 1,814 votes, $1.50 / $4.50, context N/A), with no separate model page. It has a rank, so it is not AutoEval. Gemini 4 Hydrogen (High) is now #11 (1704, preliminary, 2,046 votes). Claude Opus 5 (High) fell to #21 (1657). The current AutoEval row is still Ernie 5.5 Flash Preview (1668, rank and votes both N/A). The Cost/Task (P50) column had no values in the readable fetch, so it is not stored. glm-5v-turbo from the previous copy is absent. On 2026-11-25 the public page redirected from lmarena.ai to arena.ai and returned Cloudflare 403. The full board was not readable, and neither were the Neon or Hydrogen tier strings. A High-to-xHigh change cannot be shown to be a rename of the same entry rather than another tier. Scores, the date, and gemini-4-hydrogen-high were left as they are. This snapshot has no Neon row. On 2026-11-26 and 2026-11-27 the public page again redirected to arena.ai and returned Cloudflare 403. There was no complete board, so the monitor's MAI-Code AutoEval row was not added and Ernie was not removed from the snapshot. Scores, the date, and tier labels were left unchanged. On 2026-12-14 the public page again redirected to arena.ai and returned Cloudflare 403. A normal headless browser also got Attention Required. There was no complete board, so the monitor's Dec 14 numbers were not written, including a GPT-6.3 Astra lead, 170 models, and MAI-Code-2.1 becoming an official rank. The snapshot is still the 159 rows from 2026-11-13.",
     ),
     links: [
       { label: "lmarena.ai/leaderboard/webdev", href: "https://lmarena.ai/leaderboard/webdev" },
@@ -369,8 +369,8 @@ export const benchmarks: Benchmark[] = [
     scoreUnit: "%",
     compositeKind: "rate",
     scope: "general",
-    asOf: "2026-12-04",
-    trackedCount: 27,
+    asOf: "2026-12-14",
+    trackedCount: 28,
     table: "score",
     domain: tx("通用编码能力", "General coding ability"),
     measures: tx(
@@ -390,8 +390,8 @@ export const benchmarks: Benchmark[] = [
       "The board is new, the set is 60 tasks, and the tasks stay private. Models grade against expert rubrics. Surge is an AI data vendor. Per-task costs in the blog are approximate; the leaderboard page has no cost column.",
     ),
     updateCadence: tx(
-      "博客发布于 2026-10-08。页面 Last Published 是 Thu Dec 03 2026 18:09:55 GMT，响应 Last-Modified 是 Thu, 03 Dec 2026 22:40:12 GMT。本页于 2026-12-04 同步公开主榜 27 行。主表只有 foundational-score 一列。不含 DAYJOB / GDP.xlsx。CMS 的 rank 字段仍全是 1，名次按分数：同分并列，下一名跳号，来源顺序在前的先写。Fable 5.2 仍是 52.2%，第 1。前十一名的分数没有变。新的一行是 Hy4（High reasoning）25.6%，第 12。Hy4 Preview（High reasoning）仍是 15.6%，现在第 19。这是两行，没有合并。Qwen 4 Max 仍是 22.8%，第 13，没有模型页。Mistral Large 4 仍是 13.9%，第 21。新的 Ergo 1.0 是 9.7%，第 26，没有模型页。",
-      "The blog was published on 2026-10-08. The page Last Published time is Thu Dec 03 2026 18:09:55 GMT, and the response Last-Modified is Thu, 03 Dec 2026 22:40:12 GMT. This page synced all 27 public main-board rows on 2026-12-04. The main table has one score column, foundational-score. DAYJOB / GDP.xlsx are not included. The CMS rank field is still 1 on every row. Ranks follow the score: ties share a rank, the next rank skips, and the earlier source row is listed first. Fable 5.2 is still #1 at 52.2%. The top eleven scores did not change. The new row is Hy4 (High reasoning) at 25.6%, #12. Hy4 Preview (High reasoning) is still 15.6% and is now #19. Those are two rows, and they are not merged. Qwen 4 Max is still 22.8% at #13 and has no model page. Mistral Large 4 is still 13.9% at #21. New Ergo 1.0 is 9.7% at #26 and has no model page.",
+    "博客发布于 2026-10-08。2026-12-14 的响应 Last-Modified 是 Sun, 13 Dec 2026 19:11:24 GMT（2026-12-14 03:11:24 SGT）。公开主榜 28 行。主表只有 foundational-score 一列。不含 DAYJOB / GDP.xlsx。CMS 的 rank 字段仍全是 1，名次按分数：同分并列，下一名跳号，来源顺序在前的先写。Fable 5.2 仍是 52.2%，第 1。新的一行是 GPT 6.3 Astra（Max reasoning）39.4%，第 4，没有模型页。其余 27 行的分数没变。GPT 6.2 Astra 与 Gemini 4 Neon 仍都是 38.3%，现在并列第 5，来源 Astra 在前。",
+    "The blog was published on 2026-10-08. The 2026-12-14 response Last-Modified is Sun, 13 Dec 2026 19:11:24 GMT (2026-12-14 03:11:24 SGT). The public main board has 28 rows. The main table has one score column, foundational-score. DAYJOB / GDP.xlsx are not included. The CMS rank field is still 1 on every row. Ranks follow the score: ties share a rank, the next rank skips, and the earlier source row is listed first. Fable 5.2 is still #1 at 52.2%. The new row is GPT 6.3 Astra (Max reasoning) at 39.4%, #4, with no model page. The other 27 scores did not change. GPT 6.2 Astra and Gemini 4 Neon are still both 38.3% and now share #5, with Astra first.",
     ),
     links: [
       { label: "surgehq.ai/benchmarks/sudo-l7", href: "https://surgehq.ai/benchmarks/sudo-l7" },
@@ -441,10 +441,10 @@ export const benchmarks: Benchmark[] = [
     shortName: "Next.js",
     scoreUnit: "%",
     compositeKind: "rate",
-    asOf: "2026-12-08",
-    trackedCount: 17,
+    asOf: "2026-12-12",
+    trackedCount: 18,
     kind: "framework",
-    version: "pass@4 · 2026-12-08",
+    version: "pass@4 · 2026-12-12",
     domain: tx("框架官方评测", "Framework eval"),
     assistedLabel: tx("有 AGENTS.md", "With AGENTS.md"),
     measures: tx(
@@ -460,12 +460,12 @@ export const benchmarks: Benchmark[] = [
       "The percent is pass@4 on one task set. Rank follows the no-AGENTS.md baseline. Equal scores share a rank, and the order inside a tie follows the source page. The change is with AGENTS.md minus baseline.",
     ),
     caveats: tx(
-      "Vercel 自己出题、自己评分。测的是模型加上 Next.js，不是框架之间的高低。当前榜有 6 行基线都是 100%，并列第 1，来源把 GPT 6.1 Terra（high）写在最前。GPT-6.2 Astra、Gemini 4 Neon、GPT-6.2 Sol、Pixel Canary 没有模型页。Previously measured 的 25 行仍在历史版本里。",
-      "Vercel writes the tasks and grades them. This measures a model together with Next.js, not one framework against another. Six current rows score 100% and share #1. The source lists GPT 6.1 Terra (high) first. GPT-6.2 Astra, Gemini 4 Neon, GPT-6.2 Sol, and Pixel Canary have no model page. The 25 Previously measured rows stay on the archived version.",
+    "Vercel 自己出题、自己评分。测的是模型加上 Next.js，不是框架之间的高低。当前榜有 7 行基线都是 100%，并列第 1，来源把 GPT 6.1 Terra（high）写在最前。GPT-6.3 Astra、GPT-6.2 Astra、Gemini 4 Neon、GPT-6.2 Sol、Pixel Canary 没有模型页。Previously measured 的 25 行仍在历史版本里。这张 pass@4 榜和 pass@1 全应用榜不能相减。",
+    "Vercel writes the tasks and grades them. This measures a model together with Next.js, not one framework against another. Seven current rows score 100% and share #1. The source lists GPT 6.1 Terra (high) first. GPT-6.3 Astra, GPT-6.2 Astra, Gemini 4 Neon, GPT-6.2 Sol, and Pixel Canary have no model page. The 25 Previously measured rows stay on the archived version. This pass@4 board is not subtracted from the pass@1 full-app board.",
     ),
     updateCadence: tx(
-      "来源页写 Last run date December 8, 2026。导出时间 2026-12-08T21:38:34.635Z（2026-12-09 05:38:34 SGT）。本页于 2026-12-09 同步当前榜 17 行和 Previously measured 25 行。列是 harness、平均耗时、平均成本、基线 pass@4、有 AGENTS.md 的 pass@4。2026-12-11 再打开 https://nextjs.org/evals/agents-md，导出时间、17 行当前榜和 25 行 Previously measured 的分数都没变，所以这张 pass@4 榜没有重写。新的 pass@1 全应用评测在另一张榜，不和这里的分数相减。",
-      "The source page says Last run date December 8, 2026. The export time is 2026-12-08T21:38:34.635Z (2026-12-09 05:38:34 SGT). This page synced all 17 current rows and all 25 Previously measured rows on 2026-12-09. Columns are harness, average duration, average cost, baseline pass@4, and pass@4 with AGENTS.md. On 2026-12-11, https://nextjs.org/evals/agents-md still has the same export time, the same 17 current rows, and the same 25 Previously measured scores, so this pass@4 board was not rewritten. The new pass@1 full-app eval is a separate board and is not subtracted from these scores.",
+    "来源页写 Last run date December 12, 2026。导出时间 2026-12-12T19:21:34.118Z（2026-12-13 03:21:34 SGT）。当前榜 18 行。新增 GPT-6.3 Astra（high）Codex，211.76s，$0.518，基线 100%，有 AGENTS.md 100%，与另外 6 行并列第 1，来源顺序第 4。其余 17 行和 Previously measured 的 25 行分数没变。列是 harness、平均耗时、平均成本、基线 pass@4、有 AGENTS.md 的 pass@4。综合分仍用这张 pass@4 榜。pass@1 全应用榜是另一张榜，不和这里的分数相减。",
+    "The source page says Last run date December 12, 2026. The export time is 2026-12-12T19:21:34.118Z (2026-12-13 03:21:34 SGT). The current board has 18 rows. New row: GPT-6.3 Astra (high) on Codex, 211.76s, $0.518, baseline 100%, 100% with AGENTS.md. It shares #1 with six other rows, and the source lists it fourth. The other 17 current rows and all 25 Previously measured scores did not change. Columns are harness, average duration, average cost, baseline pass@4, and pass@4 with AGENTS.md. The composite still uses this pass@4 board. The pass@1 full-app board is separate and is not subtracted from these scores.",
     ),
     links: [
       { label: "nextjs.org/evals/agents-md", href: "https://nextjs.org/evals/agents-md" },
@@ -475,14 +475,14 @@ export const benchmarks: Benchmark[] = [
       {
         id: "current",
         label: tx("当前榜", "Current"),
-        asOf: "2026-12-08",
+        asOf: "2026-12-12",
         current: true,
-        trackedCount: 17,
-        measures: tx("仍在重跑的 17 行。", "The 17 rows that are still rerun."),
+        trackedCount: 18,
+        measures: tx("仍在重跑的 18 行。", "The 18 rows that are still rerun."),
         method: tx("pass@4。基线没有 AGENTS.md，另一列有 AGENTS.md。", "pass@4. The baseline has no AGENTS.md. The other column has AGENTS.md."),
-        scoreMeaning: tx("基线相同就是并列。100% 的六行并列第 1，来源 Terra 在前。", "Equal baselines share a rank. The six 100% rows share #1, with Terra first."),
-        caveats: tx("GPT-6.2 Astra、Gemini 4 Neon、GPT-6.2 Sol、Pixel Canary 没有模型页。", "GPT-6.2 Astra, Gemini 4 Neon, GPT-6.2 Sol, and Pixel Canary have no model page."),
-        updateCadence: tx("2026-12-09 与 nextjs.org/evals 核对。Last run date December 8, 2026。", "Checked against nextjs.org/evals on 2026-12-09. Last run date December 8, 2026."),
+        scoreMeaning: tx("基线相同就是并列。100% 的七行并列第 1，来源 Terra 在前。", "Equal baselines share a rank. The seven 100% rows share #1, with Terra first."),
+        caveats: tx("GPT-6.3 Astra、GPT-6.2 Astra、Gemini 4 Neon、GPT-6.2 Sol、Pixel Canary 没有模型页。", "GPT-6.3 Astra, GPT-6.2 Astra, Gemini 4 Neon, GPT-6.2 Sol, and Pixel Canary have no model page."),
+        updateCadence: tx("2026-12-14 与 nextjs.org/evals/agents-md 核对。Last run date December 12, 2026。", "Checked against nextjs.org/evals/agents-md on 2026-12-14. Last run date December 12, 2026."),
       },
       {
         id: "previously",
@@ -504,8 +504,8 @@ export const benchmarks: Benchmark[] = [
     shortName: "Next.js app",
     scoreUnit: "%",
     compositeKind: "rate",
-    asOf: "2026-12-09",
-    trackedCount: 7,
+    asOf: "2026-12-12",
+    trackedCount: 13,
     kind: "framework",
     version: "pass@1 · Next.js 16.5.1",
     domain: tx("框架官方评测", "Framework eval"),
@@ -514,20 +514,20 @@ export const benchmarks: Benchmark[] = [
       "Models build a full Next.js app from scratch. They get one attempt, scored as pass@1. This is not the pass@4 AGENTS.md board, and the scores are not subtracted.",
     ),
     method: tx(
-      "nextjs.org/evals 的全应用评测。页面写 Updated December 9, 2026，基于 Next.js 16.5.1。各 harness 用默认 effort。列是 pass@1、95% CI、平均 token、平均成本和平均时间。页脚的 All 7 models 是汇总，不是模型行。",
-      "The full-app eval on nextjs.org/evals. The page says Updated December 9, 2026, on Next.js 16.5.1. Each harness uses its default effort. Columns are pass@1, 95% CI, mean tokens, mean cost, and mean time. The All 7 models footer is a summary, not a model row.",
+    "nextjs.org/evals 的全应用评测。页面写 Updated December 12, 2026，基于 Next.js 16.5.1。各 harness 用默认 effort。表格有 9 个完整模型行，列是 harness、pass@1、95% CI、平均 token、平均成本和平均时间。图表还有 4 行：GPT 6 Luna、Claude Sonnet 5.5、Claude Haiku 5.5、GLM 5.3 Flash。这 4 行图表只写了 pass@1、95% CI 和平均成本，没有 harness、token 和耗时。页脚的 All 13 models 是汇总，不是模型行。",
+    "The full-app eval on nextjs.org/evals. The page says Updated December 12, 2026, on Next.js 16.5.1. Each harness uses its default effort. The table has 9 complete model rows. Columns are harness, pass@1, 95% CI, mean tokens, mean cost, and mean time. The chart adds 4 rows: GPT 6 Luna, Claude Sonnet 5.5, Claude Haiku 5.5, and GLM 5.3 Flash. Those four chart rows only give pass@1, the 95% CI, and mean cost. They do not name a harness, tokens, or time. The All 13 models footer is a summary, not a model row.",
     ),
     scoreMeaning: tx(
       "百分比是首次尝试通过率。分数相同就是并列，并列里的先后沿用来源页。0% 是测到的 0，不是缺测。这张榜不进场景综合分。综合分仍用 pass@4 的 AGENTS.md 榜。",
       "The percent is the first-attempt pass rate. Equal scores share a rank, and the order inside a tie follows the source page. 0% is a measured zero, not a missing run. This board does not enter scenario composites. The composite still uses the pass@4 AGENTS.md board.",
     ),
     caveats: tx(
-      "Vercel 自己出题、自己评分。7 行。Claude Opus 5.5 与 GPT 6.2 Astra 都是 15%，并列第 3，来源 Opus 在前。Claude Haiku 5.5 与 GPT 6 Luna 都是 0%，并列第 6，来源 Haiku 在前。Gemini 4 Neon、GPT 6.2 Astra、GPT 6.2 Sol 没有模型页。",
-      "Vercel writes the tasks and grades them. There are 7 rows. Claude Opus 5.5 and GPT 6.2 Astra both score 15% and share #3, with Opus first. Claude Haiku 5.5 and GPT 6 Luna both score 0% and share #6, with Haiku first. Gemini 4 Neon, GPT 6.2 Astra, and GPT 6.2 Sol have no model page.",
+    "Vercel 自己出题、自己评分。13 行。Gemini 4 Neon 与 GPT 6.2 Astra 都是 21%，并列第 3，来源 Neon 在前。Neon 这一行官方写的 harness 是 Pi，和 12-11 表格里的 Claude Code 不是同一条件。Grok 4.7、Kimi K3、DeepSeek V4.1 Flash 都是 Pi、4%，表格顺序在前；GPT 6 Luna 也是 4%，只出现在图表上，图表没写 harness，所以排在这三行后面，四行并列第 7。Claude Haiku 5.5 与 GLM 5.3 Flash 都是 0%，并列第 12，图表 Haiku 在前，两行都没写 harness。0% 是测到的 0。GPT 6.3 Astra、Gemini 4 Neon、GPT 6.2 Astra、GPT 6.2 Sol 没有模型页。",
+    "Vercel writes the tasks and grades them. There are 13 rows. Gemini 4 Neon and GPT 6.2 Astra both score 21% and share #3, with Neon first. The official harness on the Neon row is Pi. That is not the same condition as the Claude Code row on the Dec 11 table. Grok 4.7, Kimi K3, and DeepSeek V4.1 Flash are Pi at 4%, in that table order. GPT 6 Luna is also 4% and appears only on the chart. The chart does not name a harness, so Luna is listed after those three, and the four rows share #7. Claude Haiku 5.5 and GLM 5.3 Flash both score 0% and share #12, with Haiku first on the chart. Neither chart row names a harness. 0% is a measured zero. GPT 6.3 Astra, Gemini 4 Neon, GPT 6.2 Astra, and GPT 6.2 Sol have no model page.",
     ),
     updateCadence: tx(
-      "2026-12-11 打开 nextjs.org/evals。页面日期 December 9, 2026。7 个模型行全部收录。旧的 pass@4 榜仍在 /evals/agents-md，没有改。",
-      "Opened nextjs.org/evals on 2026-12-11. The page date is December 9, 2026. All 7 model rows are included. The older pass@4 board is still at /evals/agents-md and was not changed.",
+    "2026-12-14 打开 nextjs.org/evals。页面日期 December 12, 2026，Next.js 仍是 16.5.1。表格 9 行加图表 4 行，共 13 个模型。旧的 pass@4 榜在 /evals/agents-md，没有被这张榜覆盖。",
+    "Opened nextjs.org/evals on 2026-12-14. The page date is December 12, 2026, still on Next.js 16.5.1. The table has 9 rows and the chart adds 4, 13 models in all. The older pass@4 board stays at /evals/agents-md and was not overwritten by this board.",
     ),
     links: [
       { label: "nextjs.org/evals", href: "https://nextjs.org/evals" },

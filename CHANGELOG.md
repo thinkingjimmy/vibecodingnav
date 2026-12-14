@@ -9,6 +9,17 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-14
+
+### 变更
+
+- LMArena WebDev 没有改。公开页仍是 301 到 arena.ai 后 Cloudflare 403，普通无头浏览器也是 Attention Required。快照仍是 2026-11-13 的 159 行。监测的 Dec 14 数字没有写入。
+- Next.js 全应用 pass@1 同步为 Updated December 12, 2026，Next.js 16.5.1，13 行。表格 9 行，图表另有 4 行。不进场景综合分。Gemini 4 Neon 的官方 harness 是 Pi。
+- Next.js AGENTS.md pass@4 同步为 Last run date December 12, 2026。当前榜 18 行，新增 GPT-6.3 Astra（high）100% / 100%。Previously measured 仍是 25 行。综合分继续用这张榜。
+- sudo L7 公开主榜 28 行。新增 GPT 6.3 Astra（Max reasoning）39.4%，第 4。其余分数没变。
+- FrontierCode 当前 Main 仍是 132 题。data.json 恢复，37 个模型、149 行。新增 GPT-6.3 Astra，max 精确值 0.4412（页面 44.1%），第 5。10-28 快照没动。
+- 框架评测表的并列不再按名字重排，沿用来源顺序。
+
 ## 2026-12-11
 
 ### 变更

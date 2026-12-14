@@ -1077,7 +1077,7 @@ function resultKey(result: Result) {
 function frameworkEval(locale: Locale, benchmarkSlug: string, mode: "board" | "uplift" | "unverified", note = "", versionId?: string) {
   const benchmark = benchmarkBy.get(benchmarkSlug)!;
   const dict = getDictionary(locale);
-  const baseline = armRows(benchmarkSlug, "baseline", versionId).sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999) || (a.label ?? "").localeCompare(b.label ?? ""));
+  const baseline = armRows(benchmarkSlug, "baseline", versionId).sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
   const assisted = new Map(armRows(benchmarkSlug, "assisted", versionId).map((result) => [resultKey(result), result]));
   const web = new Map(armRows(benchmarkSlug, "web", versionId).map((result) => [resultKey(result), result]));
   const rows = baseline.flatMap((result) => {

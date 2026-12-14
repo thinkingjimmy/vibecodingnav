@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-14",
+    kind: "board",
+    source: "nextjs.org / surgehq.ai / cognition.com",
+    text: tx(
+      "**Next.js、sudo 与 FrontierCode**：基线是 12-11 的 7d2f6b1。WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。Next.js 全应用 pass@1 换成 December 12 的 13 行，不进综合分。Fable 5.2 是 42%，第 1。Neon 官方 harness 写成 Pi，21%，与没有模型页的 GPT 6.2 Astra 并列第 3。Haiku 5.5 与 GLM 5.3 Flash 都是 0%，并列第 12，图表没写 harness。pass@4 当前榜 18 行，新增没有模型页的 GPT-6.3 Astra（high）100%。Previously measured 仍是 25 行。综合分仍用 pass@4。sudo 主榜 28 行，新增 GPT 6.3 Astra 39.4%，第 4，没有模型页。Fable 仍是 52.2%。FrontierCode 仍是 132 题，149 行。GPT-6.3 Astra max 精确值 0.4412（页面 44.1%），第 5。Fable xhigh 仍是 0.5018。10-28 快照没动。框架评测表的并列沿用来源顺序。",
+      "**Next.js, sudo, and FrontierCode**: the baseline is 7d2f6b1 from Dec 11. The WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. The Next.js full-app pass@1 board is now the December 12 set of 13 rows and does not enter the composite. Fable 5.2 is 42% at #1. The official harness on Neon is Pi, at 21%, tied with GPT 6.2 Astra at #3. GPT 6.2 Astra has no model page. Haiku 5.5 and GLM 5.3 Flash both score 0% and share #12. The chart does not name a harness for either. The pass@4 current board has 18 rows. New row: GPT-6.3 Astra (high) at 100%, with no model page. Previously measured is still 25 rows. The composite still uses pass@4. The sudo main board has 28 rows. New row: GPT 6.3 Astra at 39.4%, #4, with no model page. Fable is still 52.2%. FrontierCode is still 132 tasks, now 149 rows. GPT-6.3 Astra max is exactly 0.4412 (page 44.1%) at #5. Fable xhigh is still 0.5018. The Oct 28 snapshot was not touched. Tied rows on framework evals now follow source order.",
+    ),
+  },
+  {
     date: "12-11",
     kind: "board",
     source: "nextjs.org",
