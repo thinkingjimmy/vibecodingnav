@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-15",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 124 题**：基线是 12-14 的 735c7bb。WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。Convex 先核对版本，仍是 124 题，哈希 32c305f6…，发布时间仍是 2026-11-18 16:28:13 SGT。有指南、无指南都是 38 行。站内上一份是 12-07 的 33 行。相对那份快照，两列都新增没有模型页的 GPT-6.3 Astra、Solar Mini 4.5、GLM 5.4、Qwen4 35B A3B，以及 DeepSeek V4.1 Flash 1214。1214 和 1017 分开。有指南 Fable 仍是第 1，精确值 0.9951612903225806（显示 99.52，5 次，2026-12-13 04:06:29 UTC）。无指南 Fable 仍是第 1，精确值 0.9612903225806452（显示 96.13，5 次，2026-12-13 04:13:53 UTC）。有指南 Sol 与 GPT-6.3 Astra 精确值都是 0.9838709677419355，并列第 5，来源 Sol 在前。1214 的最近一次是 2026-12-15 00:13 UTC，这是今天的新跑。GPT-6.3 Astra 的跑是 12-14。Terra 两列仍是 12-03 的 1 次。112 题归档未改。不进综合分。",
+      "**Convex 124 tasks**: the baseline is 735c7bb from Dec 14. The WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. The Convex version was checked first. It is still 124 tasks, hash 32c305f6…, minted 2026-11-18 16:28:13 SGT. Both columns have 38 rows. The previous snapshot on this site is the 33-row fetch from Dec 7. Relative to that snapshot, both columns add GPT-6.3 Astra, Solar Mini 4.5, GLM 5.4, and Qwen4 35B A3B, which have no model page, plus DeepSeek V4.1 Flash 1214. 1214 stays separate from 1017. With Guidelines, Fable is still #1 at exactly 0.9951612903225806 (display 99.52, 5 runs, 2026-12-13 04:06:29 UTC). No Guidelines, Fable is still #1 at exactly 0.9612903225806452 (display 96.13, 5 runs, 2026-12-13 04:13:53 UTC). With Guidelines, Sol and GPT-6.3 Astra are both exactly 0.9838709677419355 and share #5, with Sol first. 1214's latest run is 2026-12-15 00:13 UTC. That is today's new run. GPT-6.3 Astra's runs are from Dec 14. Terra is still the single Dec 3 run on both columns. The 112-task archive was not changed. Convex does not enter the composite.",
+    ),
+  },
+  {
     date: "12-14",
     kind: "board",
     source: "nextjs.org / surgehq.ai / cognition.com",

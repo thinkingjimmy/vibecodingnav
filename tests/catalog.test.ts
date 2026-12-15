@@ -537,21 +537,21 @@ describe("picks", () => {
     expect(uplift.find((row) => row.name === "Claude Sonnet 5.5")?.delta).toBe("+9.0");
 
     const convex = getItem("en", "library", "convex")?.evalView;
-    expect(convex?.rows).toHaveLength(33);
+    expect(convex?.rows).toHaveLength(38);
     expect(convex?.rows.map((row) => row.name).slice(0, 8)).toEqual([
       "Claude Fable 5.2",
       "GPT-6.2 Astra",
+      "GPT-6.3 Astra",
       "Gemini 4 Neon",
-      "GPT-6.1 Sol",
-      "Gemini 4 Argon",
       "Claude Opus 5.5",
+      "Gemini 4 Argon",
+      "GPT-6.1 Sol",
       "Gemini 4 Carbon",
-      "GPT-6.2 Sol",
     ]);
-    expect(convex?.rows[0]).toMatchObject({ baseline: "95.7", assisted: "99.46", rank: 1, delta: "+3.76" });
+    expect(convex?.rows[0]).toMatchObject({ baseline: "96.13", assisted: "99.52", rank: 1, delta: "+3.39" });
     expect(convex?.rows[1]?.href).toBeUndefined();
     expect(convex?.rows[2]?.href).toBeUndefined();
-    expect(convex?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.32", assisted: "98.79" });
+    expect(convex?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.86", assisted: "98.66" });
     expect(convex?.rows[0]?.web).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Amazon Ergo")?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "GPT-6.1 Terra")).toMatchObject({ baseline: "87.9", assisted: "95.97" });
@@ -560,8 +560,8 @@ describe("picks", () => {
     expect(convex?.showAssisted).toBe(true);
     const rules = getItem("zh", "prompt", "convex-ai-rules")?.evalView;
     expect(rules?.mode).toBe("uplift");
-    expect(rules?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.32", assisted: "98.79", delta: "+8.47" });
-    expect(rules?.rows.find((row) => row.name === "GPT-6.1 Sol")).toMatchObject({ baseline: "90.73", assisted: "98.39", delta: "+7.66" });
+    expect(rules?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.86", assisted: "98.66", delta: "+7.8" });
+    expect(rules?.rows.find((row) => row.name === "GPT-6.1 Sol")).toMatchObject({ baseline: "90.59", assisted: "98.39", delta: "+7.8" });
     expect(rules?.rows.find((row) => row.name === "Claude Fable 5.1")).toBeUndefined();
   });
 
@@ -575,17 +575,20 @@ describe("picks", () => {
     expect(argon?.runCount).toBe(10);
     const assisted = content.results.filter((row) => row.benchmark === "convex-evals" && row.arm === "assisted" && row.version === "112");
     const currentAssisted = content.results.filter((row) => row.benchmark === "convex-evals" && row.arm === "assisted" && row.version === "124");
-    expect(currentAssisted.find((row) => row.modelSlug === "claude-fable-5-2")).toMatchObject({ score: 99.46, rank: 1, asOf: "2026-12-07" });
-    expect(currentAssisted.find((row) => row.modelSlug === "gemini-4-argon")).toMatchObject({ score: 98.79, rank: 3, asOf: "2026-12-07" });
-    expect(currentAssisted.find((row) => row.modelSlug === "claude-opus-5-5")).toMatchObject({ score: 98.79, rank: 3, asOf: "2026-12-07" });
-    expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")).toMatchObject({ score: 98.99, rank: 2 });
+    expect(currentAssisted.find((row) => row.modelSlug === "claude-fable-5-2")).toMatchObject({ score: 99.52, rank: 1, asOf: "2026-12-15" });
+    expect(currentAssisted.find((row) => row.modelSlug === "gemini-4-argon")).toMatchObject({ score: 98.79, rank: 3, asOf: "2026-12-15" });
+    expect(currentAssisted.find((row) => row.modelSlug === "claude-opus-5-5")).toMatchObject({ score: 98.66, rank: 4, asOf: "2026-12-15" });
+    expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")).toMatchObject({ score: 98.87, rank: 2 });
     expect(currentAssisted.find((row) => row.label === "Gemini 4 Neon")?.modelSlug).toBeUndefined();
-    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-sol")).toMatchObject({ score: 98.39, rank: 5, asOf: "2026-12-07" });
-    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Astra")).toMatchObject({ score: 97.04, rank: 7 });
-    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Sol")).toMatchObject({ score: 93.2, rank: 12 });
-    expect(currentAssisted.find((row) => row.modelSlug === "muse-wonder")).toMatchObject({ score: 93.01, rank: 13 });
-    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-luna")).toMatchObject({ score: 86.29, rank: 21 });
-    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-terra")).toMatchObject({ score: 95.97, rank: 8 });
+    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-sol")).toMatchObject({ score: 98.39, rank: 5, asOf: "2026-12-15" });
+    expect(currentAssisted.find((row) => row.label === "GPT-6.3 Astra")).toMatchObject({ score: 98.39, rank: 5 });
+    expect(currentAssisted.find((row) => row.label === "GPT-6.3 Astra")?.modelSlug).toBeUndefined();
+    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Astra")).toMatchObject({ score: 97.12, rank: 8 });
+    expect(currentAssisted.find((row) => row.label === "GPT-6.2 Sol")).toMatchObject({ score: 93.28, rank: 13 });
+    expect(currentAssisted.find((row) => row.modelSlug === "muse-wonder")).toMatchObject({ score: 93.01, rank: 14 });
+    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-luna")).toMatchObject({ score: 85.75, rank: 24 });
+    expect(currentAssisted.find((row) => row.modelSlug === "gpt-6-1-terra")).toMatchObject({ score: 95.97, rank: 9 });
+    expect(currentAssisted.find((row) => row.modelSlug === "deepseek-v4-1-flash" && row.effort === "1214")).toMatchObject({ score: 90.32, rank: 18 });
     expect(currentAssisted.find((row) => row.label === "Step 5 Preview")?.modelSlug).toBeUndefined();
     expect(assisted.find((row) => row.modelSlug === "claude-fable-5-2")).toMatchObject({ score: 98.81, rank: 1, asOf: "2026-11-18" });
     expect(assisted.find((row) => row.modelSlug === "gemini-4-argon")).toMatchObject({ score: 98.66, rank: 2, asOf: "2026-11-18" });
@@ -607,9 +610,9 @@ describe("picks", () => {
     expect(archivedConvex?.archived).toBe(true);
     expect(archivedConvex?.evalBoard?.showWeb).toBe(true);
     expect(archivedConvex?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.54", assisted: "98.81" });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.7", assisted: "99.46", rank: 1 });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ assisted: "98.79", rank: 5 });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "91.13", assisted: "98.99", rank: 3 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "96.13", assisted: "99.52", rank: 1 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ assisted: "98.79", rank: 6 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "90.97", assisted: "98.87", rank: 4 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.some((row) => row.name === "Gemini 3.1 Pro Preview")).toBe(false);
     const summary = getModel("zh", "claude-fable-5-2")?.summary ?? "";
     expect(summary).toContain("0.9880952380952381");
@@ -676,7 +679,7 @@ describe("picks", () => {
     expect(react?.rows.some((row) => row.rank === 17)).toBe(true);
 
     const scores = getModel("zh", "claude-opus-5-5")?.scoreRows.filter((row) => row.name === "Supabase Evals" || row.name === "Convex Evals") ?? [];
-    expect(scores.map((row) => row.score)).toEqual(["90.0", "98.79"]);
+    expect(scores.map((row) => row.score)).toEqual(["90.0", "98.66"]);
     expect(getBenchmark("en", "convex-evals")?.version).toBe("32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453");
     expect(getBenchmark("en", "reactbench")?.domain).toBe("Ecosystem eval");
   });
