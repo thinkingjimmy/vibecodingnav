@@ -53,54 +53,54 @@
     "sourceIndex": 0
   },
   {
-    "averageRunCostUsd": 3.966650285714285,
-    "averageRunCostUsdErrorBar": 0.022494688704633694,
-    "averageRunDurationMs": 8023.624122529776,
-    "averageRunDurationMsErrorBar": 1625.7945238198747,
+    "averageRunCostUsd": 3.9671177500000003,
+    "averageRunCostUsdErrorBar": 0.021078171230861226,
+    "averageRunDurationMs": 7929.336285784982,
+    "averageRunDurationMsErrorBar": 1541.1159033565407,
     "averageWebFetchesPerEval": null,
     "averageWebSearchesEstimated": false,
     "averageWebSearchesPerEval": null,
     "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "formattedName": "OpenAI: GPT-6.2 Astra",
-    "latestRunId": "jn79vt493mwqt712bjypebrgp98kt0fh",
-    "latestRunTime": 1796890046180.2822,
+    "latestRunId": "jn7br6xtaszcgd1m2pxm7py12h8m5kn5",
+    "latestRunTime": 1797350800230.8943,
     "matchesSelectedBenchmark": true,
     "model": "openai/gpt-6.2-astra",
     "modelId": "k57cjszsr1ed08ev2vtraa3czx8jf4z3",
     "openRouterFirstSeenAt": 1794938423000,
     "runCostIsEstimated": false,
-    "runCount": 7,
+    "runCount": 8,
     "scoreBenchmarkEvalCount": 124,
     "scoreBenchmarkMintedAt": 1794990493379,
     "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "scoreErrorBars": {
       "000-fundamentals": 0,
-      "001-data_modeling": 0.02058394741834604,
-      "002-queries": 0.012497396646852945,
+      "001-data_modeling": 0.019454053757827876,
+      "002-queries": 0.011811389781538343,
       "003-mutations": 0,
-      "004-actions": 0.04517539514526255,
-      "005-idioms": 0.03499271061118825,
+      "004-actions": 0.0484122918275927,
+      "005-idioms": 0.04330127018922192,
       "006-clients": 0,
-      "007-components": 1.1102230246251565e-16,
+      "007-components": 0,
       "008-vector_search": 0,
       "009-file_storage": 0,
       "010-errors": 0
     },
     "scores": {
       "000-fundamentals": 0.9090909090909091,
-      "001-data_modeling": 0.9915966386554622,
-      "002-queries": 0.9591836734693878,
+      "001-data_modeling": 0.9926470588235294,
+      "002-queries": 0.9598214285714286,
       "003-mutations": 1,
-      "004-actions": 0.9714285714285714,
-      "005-idioms": 0.8857142857142859,
+      "004-actions": 0.9625,
+      "005-idioms": 0.8750000000000001,
       "006-clients": 1,
-      "007-components": 0.6956521739130436,
+      "007-components": 0.6956521739130435,
       "008-vector_search": 1,
       "009-file_storage": 1,
       "010-errors": 1
     },
-    "totalScore": 0.9135944700460829,
-    "totalScoreErrorBar": 0.007101859450425082,
+    "totalScore": 0.912298387096774,
+    "totalScoreErrorBar": 0.007476006539410943,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
     "sourceIndex": 1
@@ -159,59 +159,6 @@
     "sourceIndex": 2
   },
   {
-    "averageRunCostUsd": 6.706410000000001,
-    "averageRunCostUsdErrorBar": 0.055613702232452926,
-    "averageRunDurationMs": 27387.332114024,
-    "averageRunDurationMsErrorBar": 771.0736792172339,
-    "averageWebFetchesPerEval": null,
-    "averageWebSearchesEstimated": false,
-    "averageWebSearchesPerEval": null,
-    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
-    "formattedName": "Google: Gemini 4 Neon",
-    "latestRunId": "jn70mar8z0qvsab6v84tmm2p9d8kt7g0",
-    "latestRunTime": 1796875602127.2136,
-    "matchesSelectedBenchmark": true,
-    "model": "google/gemini-4-neon",
-    "modelId": "k57e7bedsg801mbzza0px2rmwn8jwq57",
-    "openRouterFirstSeenAt": 1795006977000,
-    "runCostIsEstimated": false,
-    "runCount": 5,
-    "scoreBenchmarkEvalCount": 124,
-    "scoreBenchmarkMintedAt": 1794990493379,
-    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
-    "scoreErrorBars": {
-      "000-fundamentals": 0,
-      "001-data_modeling": 0,
-      "002-queries": 1.1102230246251565e-16,
-      "003-mutations": 0,
-      "004-actions": 0,
-      "005-idioms": 0,
-      "006-clients": 0,
-      "007-components": 0.0325361511893386,
-      "008-vector_search": 0,
-      "009-file_storage": 0,
-      "010-errors": 0
-    },
-    "scores": {
-      "000-fundamentals": 1,
-      "001-data_modeling": 1,
-      "002-queries": 0.9642857142857142,
-      "003-mutations": 1,
-      "004-actions": 1,
-      "005-idioms": 0.7,
-      "006-clients": 1,
-      "007-components": 0.6869565217391305,
-      "008-vector_search": 1,
-      "009-file_storage": 1,
-      "010-errors": 1
-    },
-    "totalScore": 0.9096774193548386,
-    "totalScoreErrorBar": 0.006034931268990222,
-    "webSearchTelemetryEvalCount": 0,
-    "webUsageEvalCount": 0,
-    "sourceIndex": 3
-  },
-  {
     "averageRunCostUsd": 4.146882,
     "averageRunCostUsdErrorBar": 0.04742999999999986,
     "averageRunDurationMs": 10347.941102756893,
@@ -262,60 +209,60 @@
     "totalScoreErrorBar": 0.007603298722435988,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 4
+    "sourceIndex": 3
   },
   {
-    "averageRunCostUsd": 2.2257925962059617,
-    "averageRunCostUsdErrorBar": 0.694517962647503,
-    "averageRunDurationMs": 19264.013039355144,
-    "averageRunDurationMsErrorBar": 3292.952662420927,
+    "averageRunCostUsd": 6.726102000000001,
+    "averageRunCostUsdErrorBar": 0.06720325550150082,
+    "averageRunDurationMs": 27369.40288781279,
+    "averageRunDurationMsErrorBar": 705.0315369404866,
     "averageWebFetchesPerEval": null,
     "averageWebSearchesEstimated": false,
     "averageWebSearchesPerEval": null,
     "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
-    "formattedName": "Google: Gemini 4 Argon",
-    "latestRunId": "jn71kekr3w0dqymdc5n707vdan8kjn8t",
-    "latestRunTime": 1796529944027.0627,
+    "formattedName": "Google: Gemini 4 Neon",
+    "latestRunId": "jn7d0ampnftc27r3beq8h883rh8m509r",
+    "latestRunTime": 1797322035350.3623,
     "matchesSelectedBenchmark": true,
-    "model": "google/gemini-4-argon",
-    "modelId": "k5710bbwkcrj1rdzznsdswhvb98g6mqe",
-    "openRouterFirstSeenAt": 1791907477000,
-    "runCostIsEstimated": true,
-    "runCount": 3,
+    "model": "google/gemini-4-neon",
+    "modelId": "k57e7bedsg801mbzza0px2rmwn8jwq57",
+    "openRouterFirstSeenAt": 1795006977000,
+    "runCostIsEstimated": false,
+    "runCount": 6,
     "scoreBenchmarkEvalCount": 124,
     "scoreBenchmarkMintedAt": 1794990493379,
     "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
     "scoreErrorBars": {
       "000-fundamentals": 0,
-      "001-data_modeling": 1.1102230246251565e-16,
+      "001-data_modeling": 0,
       "002-queries": 0,
-      "003-mutations": 0.04714045207910316,
+      "003-mutations": 0,
       "004-actions": 0,
       "005-idioms": 1.1102230246251565e-16,
       "006-clients": 0,
-      "007-components": 0.04099169746008974,
+      "007-components": 0.03240678228260563,
       "008-vector_search": 0,
-      "009-file_storage": 0,
+      "009-file_storage": 0.07453559924999298,
       "010-errors": 0
     },
     "scores": {
       "000-fundamentals": 1,
-      "001-data_modeling": 0.9411764705882352,
+      "001-data_modeling": 1,
       "002-queries": 0.9642857142857143,
-      "003-mutations": 0.9666666666666667,
+      "003-mutations": 1,
       "004-actions": 1,
-      "005-idioms": 0.6999999999999998,
+      "005-idioms": 0.7000000000000001,
       "006-clients": 1,
-      "007-components": 0.7246376811594203,
+      "007-components": 0.6811594202898551,
       "008-vector_search": 1,
-      "009-file_storage": 1,
+      "009-file_storage": 0.9666666666666667,
       "010-errors": 1
     },
-    "totalScore": 0.9059139784946236,
-    "totalScoreErrorBar": 0.010058218781650372,
+    "totalScore": 0.907258064516129,
+    "totalScoreErrorBar": 0.007721186352873687,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 5
+    "sourceIndex": 4
   },
   {
     "averageRunCostUsd": 1.3399055000000004,
@@ -366,6 +313,59 @@
     },
     "totalScore": 0.9059139784946236,
     "totalScoreErrorBar": 0.0038016493612179937,
+    "webSearchTelemetryEvalCount": 0,
+    "webUsageEvalCount": 0,
+    "sourceIndex": 5
+  },
+  {
+    "averageRunCostUsd": 2.4804484471544717,
+    "averageRunCostUsdErrorBar": 0.7458654085000577,
+    "averageRunDurationMs": 18120.266475944933,
+    "averageRunDurationMsErrorBar": 3472.336609784085,
+    "averageWebFetchesPerEval": null,
+    "averageWebSearchesEstimated": false,
+    "averageWebSearchesPerEval": null,
+    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "formattedName": "Google: Gemini 4 Argon",
+    "latestRunId": "jn79d6hye55e49c4f2rzj0hs398m78g1",
+    "latestRunTime": 1797379925459.754,
+    "matchesSelectedBenchmark": true,
+    "model": "google/gemini-4-argon",
+    "modelId": "k5710bbwkcrj1rdzznsdswhvb98g6mqe",
+    "openRouterFirstSeenAt": 1791907477000,
+    "runCostIsEstimated": true,
+    "runCount": 4,
+    "scoreBenchmarkEvalCount": 124,
+    "scoreBenchmarkMintedAt": 1794990493379,
+    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "scoreErrorBars": {
+      "000-fundamentals": 0,
+      "001-data_modeling": 0,
+      "002-queries": 0,
+      "003-mutations": 0.043301270189221926,
+      "004-actions": 0,
+      "005-idioms": 0,
+      "006-clients": 0,
+      "007-components": 0.0360502694603848,
+      "008-vector_search": 0,
+      "009-file_storage": 0,
+      "010-errors": 0.10825317547305482
+    },
+    "scores": {
+      "000-fundamentals": 1,
+      "001-data_modeling": 0.9411764705882353,
+      "002-queries": 0.9642857142857143,
+      "003-mutations": 0.975,
+      "004-actions": 1,
+      "005-idioms": 0.7,
+      "006-clients": 1,
+      "007-components": 0.7282608695652174,
+      "008-vector_search": 1,
+      "009-file_storage": 1,
+      "010-errors": 0.9375
+    },
+    "totalScore": 0.9052419354838709,
+    "totalScoreErrorBar": 0.00878810270875135,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
     "sourceIndex": 6
@@ -795,6 +795,59 @@
     "sourceIndex": 14
   },
   {
+    "averageRunCostUsd": 6.513884000000001,
+    "averageRunCostUsdErrorBar": 0,
+    "averageRunDurationMs": 32894.739583333336,
+    "averageRunDurationMsErrorBar": 0,
+    "averageWebFetchesPerEval": null,
+    "averageWebSearchesEstimated": false,
+    "averageWebSearchesPerEval": null,
+    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "formattedName": "SpaceXSI: Grok 4.7",
+    "latestRunId": "jn756xwgrhqxmyesq7c1yg0s918m502w",
+    "latestRunTime": 1797377947314.884,
+    "matchesSelectedBenchmark": true,
+    "model": "x-ai/grok-4.7",
+    "modelId": "k575946jzvrcgrpm5jq5w729ad8evdne",
+    "openRouterFirstSeenAt": 1790007541000,
+    "runCostIsEstimated": false,
+    "runCount": 1,
+    "scoreBenchmarkEvalCount": 124,
+    "scoreBenchmarkMintedAt": 1794990493379,
+    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "scoreErrorBars": {
+      "000-fundamentals": 0,
+      "001-data_modeling": 0,
+      "002-queries": 0,
+      "003-mutations": 0,
+      "004-actions": 0,
+      "005-idioms": 0,
+      "006-clients": 0,
+      "007-components": 0,
+      "008-vector_search": 0,
+      "009-file_storage": 0,
+      "010-errors": 0
+    },
+    "scores": {
+      "000-fundamentals": 0.9090909090909091,
+      "001-data_modeling": 0.9411764705882353,
+      "002-queries": 0.8928571428571429,
+      "003-mutations": 0.9,
+      "004-actions": 0.6,
+      "005-idioms": 0.7,
+      "006-clients": 1,
+      "007-components": 0.43478260869565216,
+      "008-vector_search": 0.3333333333333333,
+      "009-file_storage": 1,
+      "010-errors": 1
+    },
+    "totalScore": 0.7741935483870968,
+    "totalScoreErrorBar": 0,
+    "webSearchTelemetryEvalCount": 0,
+    "webUsageEvalCount": 0,
+    "sourceIndex": 15
+  },
+  {
     "averageRunCostUsd": 0.19584391799999995,
     "averageRunCostUsdErrorBar": 0,
     "averageRunDurationMs": 8951.404255319148,
@@ -843,59 +896,6 @@
     },
     "totalScore": 0.7580645161290323,
     "totalScoreErrorBar": 0,
-    "webSearchTelemetryEvalCount": 0,
-    "webUsageEvalCount": 0,
-    "sourceIndex": 15
-  },
-  {
-    "averageRunCostUsd": 0.279973947057377,
-    "averageRunCostUsdErrorBar": 0.02103333205737709,
-    "averageRunDurationMs": 8846.783092324806,
-    "averageRunDurationMsErrorBar": 661.5072302558401,
-    "averageWebFetchesPerEval": null,
-    "averageWebSearchesEstimated": false,
-    "averageWebSearchesPerEval": null,
-    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
-    "formattedName": "DeepSeek: DeepSeek V4.1 Flash",
-    "latestRunId": "jn7b7apy41f57nercgj3549dc18kbyhx",
-    "latestRunTime": 1796173280400,
-    "matchesSelectedBenchmark": true,
-    "model": "deepseek/deepseek-v4.1-flash",
-    "modelId": "k570mtwry15bh30nhd9a63y3fn8e72d3",
-    "openRouterFirstSeenAt": 1789021285000,
-    "runCostIsEstimated": true,
-    "runCount": 2,
-    "scoreBenchmarkEvalCount": 124,
-    "scoreBenchmarkMintedAt": 1794990493379,
-    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
-    "scoreErrorBars": {
-      "000-fundamentals": 0,
-      "001-data_modeling": 0,
-      "002-queries": 0.01785714285714285,
-      "003-mutations": 0,
-      "004-actions": 0,
-      "005-idioms": 0.10000000000000003,
-      "006-clients": 0,
-      "007-components": 0.06521739130434782,
-      "008-vector_search": 0,
-      "009-file_storage": 0.10000000000000003,
-      "010-errors": 0.125
-    },
-    "scores": {
-      "000-fundamentals": 0.8181818181818182,
-      "001-data_modeling": 0.8823529411764706,
-      "002-queries": 0.9107142857142858,
-      "003-mutations": 0.9,
-      "004-actions": 0.9,
-      "005-idioms": 0.7,
-      "006-clients": 1,
-      "007-components": 0.2826086956521739,
-      "008-vector_search": 0,
-      "009-file_storage": 0.7,
-      "010-errors": 0.625
-    },
-    "totalScore": 0.7258064516129032,
-    "totalScoreErrorBar": 0.024193548387096753,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
     "sourceIndex": 16
@@ -954,6 +954,59 @@
     "sourceIndex": 17
   },
   {
+    "averageRunCostUsd": 0.2470629331463272,
+    "averageRunCostUsdErrorBar": 0.04961052017059705,
+    "averageRunDurationMs": 8453.293145887219,
+    "averageRunDurationMsErrorBar": 775.4976163828038,
+    "averageWebFetchesPerEval": null,
+    "averageWebSearchesEstimated": false,
+    "averageWebSearchesPerEval": null,
+    "benchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "formattedName": "DeepSeek: DeepSeek V4.1 Flash",
+    "latestRunId": "jn799bh1yzmhfs8heyv5q3vqc18m5d36",
+    "latestRunTime": 1797322935353.3738,
+    "matchesSelectedBenchmark": true,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "modelId": "k570mtwry15bh30nhd9a63y3fn8e72d3",
+    "openRouterFirstSeenAt": 1789021285000,
+    "runCostIsEstimated": true,
+    "runCount": 3,
+    "scoreBenchmarkEvalCount": 124,
+    "scoreBenchmarkMintedAt": 1794990493379,
+    "scoreBenchmarkVersion": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+    "scoreErrorBars": {
+      "000-fundamentals": 0.0857099128710967,
+      "001-data_modeling": 0.027729677693590107,
+      "002-queries": 0.029160592175990246,
+      "003-mutations": 0.04714045207910316,
+      "004-actions": 0.09428090415820636,
+      "005-idioms": 0.09428090415820638,
+      "006-clients": 0,
+      "007-components": 0.0542269186488977,
+      "008-vector_search": 0,
+      "009-file_storage": 0.09428090415820638,
+      "010-errors": 0.11785113019775792
+    },
+    "scores": {
+      "000-fundamentals": 0.7575757575757577,
+      "001-data_modeling": 0.9019607843137255,
+      "002-queries": 0.8928571428571429,
+      "003-mutations": 0.8666666666666667,
+      "004-actions": 0.8333333333333334,
+      "005-idioms": 0.6666666666666666,
+      "006-clients": 1,
+      "007-components": 0.2753623188405797,
+      "008-vector_search": 0,
+      "009-file_storage": 0.7333333333333334,
+      "010-errors": 0.5833333333333334
+    },
+    "totalScore": 0.706989247311828,
+    "totalScoreErrorBar": 0.03314201076865043,
+    "webSearchTelemetryEvalCount": 0,
+    "webUsageEvalCount": 0,
+    "sourceIndex": 18
+  },
+  {
     "averageRunCostUsd": 0.2495342354,
     "averageRunCostUsdErrorBar": 0.02406322120674013,
     "averageRunDurationMs": 5800.291564162817,
@@ -1004,7 +1057,7 @@
     "totalScoreErrorBar": 0.02600728305902759,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 18
+    "sourceIndex": 19
   },
   {
     "averageRunCostUsd": 1.68175820046,
@@ -1057,7 +1110,7 @@
     "totalScoreErrorBar": 0.01923264518985781,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 19
+    "sourceIndex": 20
   },
   {
     "averageRunCostUsd": 0.09142712500000003,
@@ -1110,7 +1163,7 @@
     "totalScoreErrorBar": 0.020560562554809654,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 20
+    "sourceIndex": 21
   },
   {
     "averageRunCostUsd": 0.12454111502133533,
@@ -1163,7 +1216,7 @@
     "totalScoreErrorBar": 0.028063328441683584,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 21
+    "sourceIndex": 22
   },
   {
     "averageRunCostUsd": 1.6534648499999998,
@@ -1216,7 +1269,7 @@
     "totalScoreErrorBar": 0.052419354838709686,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 22
+    "sourceIndex": 23
   },
   {
     "averageRunCostUsd": 2.4816765,
@@ -1269,7 +1322,7 @@
     "totalScoreErrorBar": 0.024193548387096753,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 23
+    "sourceIndex": 24
   },
   {
     "averageRunCostUsd": 0.18893903333333337,
@@ -1322,7 +1375,7 @@
     "totalScoreErrorBar": 0.03314201076865043,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 24
+    "sourceIndex": 25
   },
   {
     "averageRunCostUsd": 0.22786594999999998,
@@ -1375,7 +1428,7 @@
     "totalScoreErrorBar": 0,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 25
+    "sourceIndex": 26
   },
   {
     "averageRunCostUsd": 0.12310910553948173,
@@ -1428,7 +1481,7 @@
     "totalScoreErrorBar": 0.012892020223958942,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 26
+    "sourceIndex": 27
   },
   {
     "averageRunCostUsd": 1.5497115256625724,
@@ -1481,7 +1534,7 @@
     "totalScoreErrorBar": 0.060483870967741965,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 27
+    "sourceIndex": 28
   },
   {
     "averageRunCostUsd": 0.04342444575,
@@ -1534,7 +1587,7 @@
     "totalScoreErrorBar": 0,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 28
+    "sourceIndex": 29
   },
   {
     "averageRunCostUsd": 0.09697704542045311,
@@ -1587,7 +1640,7 @@
     "totalScoreErrorBar": 0.01316929969238269,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 29
+    "sourceIndex": 30
   },
   {
     "averageRunCostUsd": 0.5171526466666667,
@@ -1640,7 +1693,7 @@
     "totalScoreErrorBar": 0.039690384570519884,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 30
+    "sourceIndex": 31
   },
   {
     "averageRunCostUsd": 0.7070949994931707,
@@ -1693,7 +1746,7 @@
     "totalScoreErrorBar": 0,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 31
+    "sourceIndex": 32
   },
   {
     "averageRunCostUsd": 0.37143240270000005,
@@ -1746,7 +1799,7 @@
     "totalScoreErrorBar": 0.020161290322580655,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 32
+    "sourceIndex": 33
   },
   {
     "averageRunCostUsd": 0.07608151314786885,
@@ -1799,7 +1852,7 @@
     "totalScoreErrorBar": 0.03225806451612903,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 33
+    "sourceIndex": 34
   },
   {
     "averageRunCostUsd": 0.11536340241942526,
@@ -1852,7 +1905,7 @@
     "totalScoreErrorBar": 0.0040322580645161255,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 34
+    "sourceIndex": 35
   },
   {
     "averageRunCostUsd": 0.15916299000000003,
@@ -1905,7 +1958,7 @@
     "totalScoreErrorBar": 0,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 35
+    "sourceIndex": 36
   },
   {
     "averageRunCostUsd": 0.20386703408290016,
@@ -1958,7 +2011,7 @@
     "totalScoreErrorBar": 0.01742134596346199,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 36
+    "sourceIndex": 37
   },
   {
     "averageRunCostUsd": 0.039266866818556886,
@@ -2011,6 +2064,6 @@
     "totalScoreErrorBar": 0.020161290322580655,
     "webSearchTelemetryEvalCount": 0,
     "webUsageEvalCount": 0,
-    "sourceIndex": 37
+    "sourceIndex": 38
   }
 ]

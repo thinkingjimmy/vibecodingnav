@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-16",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 124 题**：基线是 12-15 的 1a1bdac。WebDev 公开页仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。Convex 先核对版本，仍是 124 题，哈希 32c305f6…，发布时间仍是 2026-11-18 16:28:13 SGT。有指南仍是 38 行，无指南 39 行。无指南新增 Grok 4.7，精确值 0.7741935483870968（显示 77.42，1 次，2026-12-15 23:39:07 UTC / 2026-12-16 07:39:07 SGT），第 16，用已有模型页。有指南没有新增。Fable 两列仍是第 1，精确值没变。有指南 Argon 新跑为 0.9919354838709676（显示 99.19，3 次，2026-12-16 00:12:02 UTC），第 2。Neon 新跑为 0.9905913978494624（显示 99.06，6 次，2026-12-15 08:07:14 UTC），第 3。精确值不同，不是并列。没有日期后缀的 DeepSeek V4.1 Flash 两列都是新跑，不和 1214、1017 合并。Sol 与没有模型页的 GPT-6.3 Astra 有指南仍并列第 5。Terra 两列仍是 12-03 的 1 次。112 题归档未改。不进综合分。",
+      "**Convex 124 tasks**: the baseline is 1a1bdac from Dec 15. The WebDev page is still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. The Convex version was checked first. It is still 124 tasks, hash 32c305f6…, minted 2026-11-18 16:28:13 SGT. With Guidelines is still 38 rows. No Guidelines is 39. No Guidelines adds Grok 4.7 at exactly 0.7741935483870968 (display 77.42, 1 run, 2026-12-15 23:39:07 UTC / 2026-12-16 07:39:07 SGT) at #16, on the existing model page. With Guidelines added nothing. Fable is still #1 on both columns, and the exact values did not change. With Guidelines, Argon is a new run at 0.9919354838709676 (display 99.19, 3 runs, 2026-12-16 00:12:02 UTC) at #2. Neon is a new run at 0.9905913978494624 (display 99.06, 6 runs, 2026-12-15 08:07:14 UTC) at #3. The exact values differ, so they are not tied. The undated DeepSeek V4.1 Flash row is a new run on both columns and is not merged with 1214 or 1017. With Guidelines, Sol and GPT-6.3 Astra, which has no model page, still share #5. Terra is still the single Dec 3 run on both columns. The 112-task archive was not changed. Convex does not enter the composite.",
+    ),
+  },
+  {
     date: "12-15",
     kind: "board",
     source: "convex.dev",

@@ -573,7 +573,7 @@ test("framework evals stay on separate boards", async ({ page }) => {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/zh/libraries/convex/");
-  await expect(page.getByText("98.79").first()).toBeVisible();
+  await expect(page.getByText("99.19").first()).toBeVisible();
   await page.goto("/zh/benchmarks/convex-evals/");
   await page.getByRole("button", { name: "112 题" }).click();
   await expect(page.locator("[data-archived=true]")).toBeVisible();
