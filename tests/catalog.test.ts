@@ -137,6 +137,7 @@ describe("picks", () => {
       ["GPT 6.3 Astra", 39.4],
       ["GPT 6.2 Astra", 38.3],
       ["Gemini 4 Neon", 38.3],
+      ["Gemini Helium", 38.3],
       ["GPT 6.2 Sol", 36.1],
       ["GPT 6.1 Sol", 33.9],
       ["Claude Fable 5.1", 32.2],
@@ -163,6 +164,13 @@ describe("picks", () => {
     expect(getModel("en", "claude-sonnet-5-5")?.appearances.some((row) => row.href === "/scenarios/web-frontend/")).toBe(true);
     expect(getModel("en", "claude-opus-5-5")?.appearances.some((row) => row.href === "/scenarios/android-app/")).toBe(true);
     expect(getModel("zh", "gemini-3-8-flash")?.scoreRows.some((row) => row.name === "sudo L7" && row.score === "10.6")).toBe(true);
+    const sudo = getBenchmark("zh", "sudo-l7")?.leaderboard ?? [];
+    expect(sudo).toHaveLength(29);
+    expect(sudo.filter((row) => row.scoreNumber === 38.3).map((row) => [row.rank, row.name, row.href])).toEqual([
+      [5, "GPT 6.2 Astra", undefined],
+      [5, "Gemini 4 Neon", undefined],
+      [5, "Gemini Helium", undefined],
+    ]);
   });
 
   it("keeps one board per scenario on the home page and the scenario list", () => {
@@ -213,9 +221,9 @@ describe("picks", () => {
     const android = getScenario("zh", "android-app");
     expect(android?.boards.map((board) => [board.id, board.rows.length])).toEqual([
       ["current", 24],
-      ["sudo", 28],
+      ["sudo", 29],
       ["deepswe", 28],
-      ["frontiercode", 149],
+      ["frontiercode", 153],
     ]);
     expect(android?.boards[0]?.rows.map((row) => [row.rank, row.name, row.agent, row.effort, row.score, row.ci, row.completion, row.latency, row.price])).toEqual([
       [1, "Claude Fable 5.2", "claude-code", "max", "40.0", "24.0–54.7", "87.7", "84.3", "$2989.6"],
@@ -374,7 +382,7 @@ describe("picks", () => {
     expect(opus?.cells[0]?.tip).toContain("claude-opus-5.5-max");
     expect(opus?.cells[0]?.tip).toContain("max");
     const fable = web?.fusion.rows.find((row) => row.slug === "claude-fable-5-1");
-    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 9, null, 14, null, 3]);
+    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 10, null, 15, null, 3]);
     expect(fable).toMatchObject({ compositeLabel: "77", count: 5 });
     expect(web?.fusion.rows[0]?.slug).toBe("claude-opus-5-5");
     expect(web?.fusion.rows[1]?.slug).toBe("claude-fable-5-2");
@@ -396,7 +404,7 @@ describe("picks", () => {
       null,
       null,
       3,
-      18,
+      19,
     ]);
     expect(opus55?.cells.map((cell) => cell?.rank ?? null)).toEqual([3, 3, null, 2]);
     expect(opus55).toMatchObject({ compositeLabel: "91", count: 3, total: 4 });
@@ -438,7 +446,13 @@ describe("picks", () => {
       "/zh/scenarios/android-app/",
       "/zh/scenarios/cli-devops/",
     ]);
-    expect(getBenchmark("zh", "frontiercode")?.leaderboard).toHaveLength(149);
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard).toHaveLength(153);
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "Gemini Helium" && row.effort === "xhigh")).toMatchObject({
+      rank: 13,
+      score: "37.0%",
+      agent: "antigravity-cli",
+    });
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "Gemini Helium" && row.effort === "xhigh")?.href).toBeUndefined();
     expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "GPT-6.3 Astra" && row.effort === "max")).toMatchObject({
       rank: 5,
       score: "44.1%",

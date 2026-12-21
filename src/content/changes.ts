@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-21",
+    kind: "board",
+    source: "surgehq.ai / cognition.com",
+    text: tx(
+      "**sudo 与 FrontierCode**：基线是 12-16 的 b3e7e5e。WebDev 公开页、code/webdev 和 webdev.json 仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。静态公开页即使只露出前 15 名和帕累托前沿，也不写入。sudo 主榜 29 行。新增 Gemini Helium（xHigh reasoning）38.3%，没有模型页。它与 GPT 6.2 Astra、Gemini 4 Neon 都是 38.3%，三行并列第 5，来源顺序是 Astra、Neon、Helium。其余分数没变。Fable 仍是 52.2%。FrontierCode 仍是 132 题，153 行。页面 changelog 写 Dec 18, 2026：Added Gemini Helium。Helium xhigh 精确值 0.3696（页面 37.0%），第 13，没有模型页。Fable xhigh 仍是 0.5018。10-28 快照没动。Helium 不进综合分。Web、Android、CLI 前五没变。",
+      "**sudo and FrontierCode**: the baseline is b3e7e5e from Dec 16. The WebDev page, code/webdev, and webdev.json are still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. A partial top-15 or Pareto view, if one were public, was not written. The sudo main board has 29 rows. New row: Gemini Helium (xHigh reasoning) at 38.3%, with no model page. It ties GPT 6.2 Astra and Gemini 4 Neon at 38.3%. The three rows share #5, in source order Astra, Neon, Helium. The other scores did not change. Fable is still 52.2%. FrontierCode is still 132 tasks, now 153 rows. The page changelog says Dec 18, 2026: Added Gemini Helium. Helium xhigh is exactly 0.3696 (page 37.0%) at #13, with no model page. Fable xhigh is still 0.5018. The Oct 28 snapshot was not touched. Helium does not enter the composite. The Web, Android, and CLI top fives did not change.",
+    ),
+  },
+  {
     date: "12-16",
     kind: "board",
     source: "convex.dev",

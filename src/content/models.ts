@@ -91,8 +91,8 @@ export const models: Model[] = [
     priceLabel: "$10 / $50",
     headlines: ["eqbench-creative-writing", "lmarena-webdev"],
     summary: tx(
-      "EQ-Bench Creative Writing v3 第 1（Elo 2174.8）。WebDev 第五，1763 分。Terminal-Bench 与 GPT-6.1 Sol 并列 58.2%。sudo L7 第 11，31.1%。分数没变。前面新增了没有模型页的 GPT 6.3 Astra。",
-      "First on EQ-Bench Creative Writing v3 (Elo 2174.8). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. 11th on sudo L7 at 31.1%. The score did not change. GPT 6.3 Astra, which has no model page, was added above it.",
+      "EQ-Bench Creative Writing v3 第 1（Elo 2174.8）。WebDev 第五，1763 分。Terminal-Bench 与 GPT-6.1 Sol 并列 58.2%。sudo L7 第 12，31.1%。分数没变。前面新增了没有模型页的 Gemini Helium。",
+      "First on EQ-Bench Creative Writing v3 (Elo 2174.8). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. 12th on sudo L7 at 31.1%. The score did not change. Gemini Helium, which has no model page, was added above it.",
     ),
     why: [
       tx("EQ-Bench Creative Writing Elo 仍居首，2174.8。Slop 来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局）。DeepSeek 是第 4，来源 28.35，Elo 仍是 1580（52 局），机械分仍是 22.3。机械轴没变。", "Still first on Creative Writing Elo, at 2174.8. On Slop, first in source order is GPT-6.2 Astra Pro, which has no model page, at source 18.11, Elo 1640 (37 games). Prose is #2, source still 19.70, Elo 1646 (82 games). DeepSeek is #4 at source 28.35. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. The mechanical axes did not change."),
@@ -134,8 +134,8 @@ export const models: Model[] = [
     priceLabel: "$2 / $10",
     headlines: ["android-bench", "sudo-l7"],
     summary: tx(
-      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 8，33.9%。分数没变。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 第 4（78%），有 Skills 81%。",
-      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 8th on sudo L7 at 33.9%. The score did not change. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. 4th on Supabase without skills at 78%, 81% with skills.",
+      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 9，33.9%。分数没变。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 第 4（78%），有 Skills 81%。",
+      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 9th on sudo L7 at 33.9%. The score did not change. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. 4th on Supabase without skills at 78%, 81% with skills.",
     ),
     why: [tx("全栈、脚本和 Android 长程更看成本时，它是更划算的一档。", "When full-stack, scripting, or Android long-horizon work cares about cost, this is the cheaper tier.")],
     whyNot: [tx("不是任何一张活跃榜的第一名。纯前端 Opus 与 Sonnet 仍然更高。", "It is not first on an active board. Opus and Sonnet still score higher for frontend.")],
@@ -317,8 +317,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "sudo L7 第 26，10.6%（High）。分数没变。Grok 4.7 是 12.2%，排在它前面。",
-      "26th on sudo L7 at 10.6% (High). The score did not change. Grok 4.7 is at 12.2%, ahead of this row.",
+      "sudo L7 第 27，10.6%（High）。分数没变。Grok 4.7 是 12.2%，排在它前面。",
+      "27th on sudo L7 at 10.6% (High). The score did not change. Grok 4.7 is at 12.2%, ahead of this row.",
     ),
     why: [tx("官方 sudo L7 榜收录了这一档。", "The official sudo L7 board includes this tier.")],
     whyNot: [tx("10.6% 离榜首的 45% 很远，不适合当作生产级判断的默认模型。", "10.6% is far from the 45% leaders. A poor default for production judgment.")],
@@ -397,8 +397,8 @@ export const models: Model[] = [
     fetchedAt: "2026-11-09",
     headlines: ["eqbench-creative-writing", "lmarena-webdev", "android-bench"],
     summary: tx(
-      "EQ-Bench Creative Writing v3 第 2（Elo 2169.8）。WebDev 第 13（max，1686）。Android Bench 2.0 长程第 9（max，24.0%，kimi-code，open weights）。sudo L7 与 Qwen 3.8 Max 并列第 16（16.7%）。分数没变。与 Kimi K3 不是同一行。",
-      "2nd on EQ-Bench Creative Writing v3 (Elo 2169.8). 13th on WebDev at max (1686). 9th on Android Bench 2.0 long-horizon at max (24.0%, kimi-code, open weights). Ties Qwen 3.8 Max at #16 on sudo L7 (16.7%). The score did not change. A different row from Kimi K3.",
+      "EQ-Bench Creative Writing v3 第 2（Elo 2169.8）。WebDev 第 13（max，1686）。Android Bench 2.0 长程第 9（max，24.0%，kimi-code，open weights）。sudo L7 与 Qwen 3.8 Max 并列第 17（16.7%）。分数没变。与 Kimi K3 不是同一行。",
+      "2nd on EQ-Bench Creative Writing v3 (Elo 2169.8). 13th on WebDev at max (1686). 9th on Android Bench 2.0 long-horizon at max (24.0%, kimi-code, open weights). Ties Qwen 3.8 Max at #17 on sudo L7 (16.7%). The score did not change. A different row from Kimi K3.",
     ),
     why: [
       tx("创意写作 Elo 紧贴榜首 Astra；WebDev 在第 13，Android 长程第 9。", "Creative Writing Elo sits just behind leader Astra; 13th on WebDev and 9th on Android long-horizon."),

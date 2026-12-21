@@ -9,6 +9,15 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-21
+
+### 变更
+
+- LMArena WebDev 没有改。`lmarena.ai/leaderboard/webdev`、`arena.ai/leaderboard/code/webdev` 和 `arena.ai/leaderboard/webdev.json` 仍是 Cloudflare 403，普通无头浏览器也是 Attention Required。没有完整 173 行表。静态公开页即使只露出前 15 名和帕累托前沿，也不写入。快照仍是 2026-11-13 的 159 行。
+- sudo L7 公开主榜从 28 行增到 29 行。新增 Gemini Helium（xHigh reasoning）38.3%，没有模型页。它与 GPT 6.2 Astra、Gemini 4 Neon 都是 38.3%，三行并列第 5，来源顺序是 Astra、Neon、Helium。其余 28 行分数没变。Fable 5.2 仍是 52.2%，第 1。
+- FrontierCode 当前 Main 仍是 132 题。从 `https://cognition.com/data/frontier-code-2.0/data.json` 导入 38 个模型、153 行。页面 changelog 写 Dec 18, 2026：Added Gemini Helium。Helium 四个推理档，最高档 xhigh 精确值 0.3696，页面一位小数 37.0%，第 13，没有模型页。其余模型格子没变，只是名次顺延。10-28 快照没动。
+- Gemini Helium 没有模型页，不进场景综合分。Web、Android、CLI 前五没有变。
+
 ## 2026-12-16
 
 ### 变更
