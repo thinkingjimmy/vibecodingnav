@@ -9,6 +9,14 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-22
+
+### 变更
+
+- LMArena WebDev 没有改。公开页、`arena.ai/leaderboard/code/webdev` 和 `arena.ai/leaderboard/webdev.json` 仍是 Cloudflare 403，普通无头浏览器也是 Attention Required。没有完整 175 行表。监测的 Dec 21、1,157,233 票、175 个模型，以及前 15 名和帕累托前沿，都没有写入。快照仍是 2026-11-13 的 159 行。
+- FrontierCode 当前 Main 仍是 132 题。从 `https://cognition.com/data/frontier-code-2.0/data.json` 导入 40 个模型、163 行。页面 changelog 写 Dec 20, 2026：Added Claude Opus 5.6 and Claude Sonnet 5.6。Opus 5.6 xhigh 精确值 0.576，页面 57.6%，第 1。Sonnet 5.6 xhigh 精确值 0.5206，页面 52.1%，第 2。两行都没有模型页。Fable 5.2 xhigh 仍是 0.5018（页面 50.2%），第 3。其余格子没变。10-28 快照没动。榜首变了，所以场景综合分按新榜首重新归一化。
+- Convex 两个口径仍是 124 题，同一哈希。有指南仍是 38 行，没有新增模型。GPT-6.3 Astra 重跑后从和第 5 的 GPT-6.1 Sol 并列变成单独第 6。无指南从 39 行增到 42 行，新增没有模型页的 Claude Opus 5.6（第 2）、Claude Sonnet 5.6（第 3）、Muse Ember 1.1（第 28）。无指南 Fable 新跑后仍是第 1，精确值 0.9610215053763441。不进场景综合分。112 题归档未改。
+
 ## 2026-12-21
 
 ### 变更

@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-22",
+    kind: "board",
+    source: "cognition.com / convex.dev",
+    text: tx(
+      "**FrontierCode 与 Convex**：基线是 12-21 的 0b59836。WebDev 公开页、code/webdev 和 webdev.json 仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。没有完整 175 行表，前 15 名和帕累托前沿也没写入。FrontierCode 仍是 132 题，163 行。页面 changelog 写 Dec 20, 2026：Added Claude Opus 5.6 and Claude Sonnet 5.6。Opus 5.6 xhigh 精确值 0.576（页面 57.6%），第 1。Sonnet 5.6 xhigh 精确值 0.5206（页面 52.1%），第 2。两行没有模型页。Fable xhigh 仍是 0.5018，第 3。10-28 快照没动。Convex 仍是 124 题，同一哈希。有指南 38 行，没有新增。GPT-6.3 Astra 重跑后不再和 GPT-6.1 Sol 并列第 5，现在单独第 6。无指南 42 行。新增没有模型页的 Opus 5.6（0.9596774193548387，第 2）、Sonnet 5.6（0.9435483870967742，第 3）、Muse Ember 1.1（0.6048387096774194，第 28）。无指南 Fable 新跑为 0.9610215053763441，仍是第 1。112 题归档没动。不进综合分。新榜首会让 FrontierCode 的归一化变，场景前五要按新综合分看。",
+      "**FrontierCode and Convex**: the baseline is 0b59836 from Dec 21. The WebDev page, code/webdev, and webdev.json are still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. There was no complete 175-row table, and a top-15 or Pareto view was not written. FrontierCode is still 132 tasks, now 163 rows. The page changelog says Dec 20, 2026: Added Claude Opus 5.6 and Claude Sonnet 5.6. Opus 5.6 xhigh is exactly 0.576 (page 57.6%) at #1. Sonnet 5.6 xhigh is exactly 0.5206 (page 52.1%) at #2. Neither has a model page. Fable xhigh is still 0.5018 at #3. The Oct 28 snapshot was not touched. Convex is still 124 tasks, same hash. With Guidelines has 38 rows and added nothing. GPT-6.3 Astra no longer shares #5 with GPT-6.1 Sol. It is #6 alone. No Guidelines has 42 rows. New rows, none with a model page: Opus 5.6 at 0.9596774193548387, #2; Sonnet 5.6 at 0.9435483870967742, #3; Muse Ember 1.1 at 0.6048387096774194, #28. No Guidelines, Fable is a new run at 0.9610215053763441 and is still #1. The 112-task archive was not touched. Convex does not enter the composite. The new FrontierCode leader changes that board's normalization, so the scenario top fives follow the new composites.",
+    ),
+  },
+  {
     date: "12-21",
     kind: "board",
     source: "surgehq.ai / cognition.com",

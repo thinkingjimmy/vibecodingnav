@@ -50,11 +50,11 @@ describe("composite method C", () => {
     // Web top-5 after FrontierCode 2.0 (weight 0.6, rate → ratio to leader)
     console.log("Web top-5 composite:", rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display]));
     expect(rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display])).toEqual([
-      [1, "claude-opus-5-5", 95],
-      [2, "claude-fable-5-2", 93],
-      [3, "claude-sonnet-5-5", 88],
-      [4, "gpt-6-astra", 83],
-      [5, "claude-fable-5-1", 77],
+      [1, "claude-opus-5-5", 93],
+      [2, "claude-fable-5-2", 91],
+      [3, "claude-sonnet-5-5", 86],
+      [4, "gpt-6-astra", 82],
+      [5, "claude-fable-5-1", 76],
     ]);
     expect(all.find((row) => row.key === "model:claude-fable-5-2")?.homeEligible).toBe(true);
     expect(all.some((row) => row.key.toLowerCase().includes("ernie"))).toBe(false);
@@ -65,7 +65,7 @@ describe("composite method C", () => {
       [1, 100],
       [3, 88],
       null,
-      [2, 94],
+      [4, 82],
     ]);
     expect(rows[3]?.coverage).toBeCloseTo(3.4 / 4.2, 5);
     expect(all.find((row) => row.key === "model:gemini-4-argon")?.homeEligible).toBe(true);
@@ -75,28 +75,28 @@ describe("composite method C", () => {
     const rows = computeComposite(scenarioBoards("android-app")).slice(0, 5);
     console.log("Android top-5 composite:", rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display]));
     expect(rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display])).toEqual([
-      [1, "claude-fable-5-2", 98],
-      [2, "claude-sonnet-5-5", 93],
-      [3, "claude-opus-5-5", 91],
-      [4, "label:Gemini 4 Neon", 83],
-      [5, "gpt-6-astra", 78],
+      [1, "claude-fable-5-2", 95],
+      [2, "claude-sonnet-5-5", 91],
+      [3, "claude-opus-5-5", 88],
+      [4, "label:Gemini 4 Neon", 80],
+      [5, "gpt-6-astra", 76],
     ]);
     expect(rows[0]?.cells.map((cell) => cell ? [cell.rank, Math.round(cell.normalized)] : null)).toEqual([
       [1, 100],
       [1, 100],
       null,
-      [1, 100],
+      [3, 87],
     ]);
   });
 
   it("matches the doc top-5 for CLI with DeepSWE and FrontierCode", () => {
     const cli = computeComposite(scenarioBoards("cli-devops")).slice(0, 5);
     expect(cli.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display])).toEqual([
-      [1, "claude-opus-5-5", 95],
-      [2, "gpt-6-astra", 92],
-      [3, "claude-sonnet-5-5", 90],
-      [4, "gpt-6-1-sol", 85],
-      [5, "claude-fable-5-1", 81],
+      [1, "claude-opus-5-5", 92],
+      [2, "gpt-6-astra", 89],
+      [3, "claude-sonnet-5-5", 86],
+      [4, "gpt-6-1-sol", 82],
+      [5, "claude-fable-5-1", 79],
     ]);
   });
 
@@ -177,13 +177,13 @@ describe("composite method C", () => {
       }
     }
     const web = getScenario("zh", "web-frontend")!.scoring.worked!;
-    expect(web).toMatchObject({ key: "model:claude-fable-5-2", composite: 93 });
-    expect(Math.round(web.numerator / web.denominator)).toBe(93);
+    expect(web).toMatchObject({ key: "model:claude-fable-5-2", composite: 91 });
+    expect(Math.round(web.numerator / web.denominator)).toBe(91);
   });
 
   it("wires composite into fused tables and home cards", () => {
     const web = getScenario("zh", "web-frontend");
-    expect(web?.fusion.rows[0]).toMatchObject({ slug: "claude-opus-5-5", compositeLabel: "95" });
+    expect(web?.fusion.rows[0]).toMatchObject({ slug: "claude-opus-5-5", compositeLabel: "93" });
     expect(web?.fusion.rows.map((row) => row.slug).slice(0, 5)).toEqual([
       "claude-opus-5-5",
       "claude-fable-5-2",
@@ -192,38 +192,38 @@ describe("composite method C", () => {
       "claude-fable-5-1",
     ]);
     expect(web?.fusion.rows.find((row) => row.slug === "claude-opus-5-5")?.cells.map((cell) => cell?.rank ?? null)).toEqual([
-      2, 1, 3, null, 2, 1, 1,
+      2, 1, 3, null, 4, 1, 1,
     ]);
 
     const home = getHome("zh").cards;
     expect(home[0]?.rows.map((row) => [row.name, row.score])).toEqual([
-      ["Claude Opus 5.5", "95"],
-      ["Claude Fable 5.2", "93"],
-      ["Claude Sonnet 5.5", "88"],
-      ["GPT-6 Astra", "83"],
-      ["Claude Fable 5.1", "77"],
+      ["Claude Opus 5.5", "93"],
+      ["Claude Fable 5.2", "91"],
+      ["Claude Sonnet 5.5", "86"],
+      ["GPT-6 Astra", "82"],
+      ["Claude Fable 5.1", "76"],
     ]);
     expect(home[0]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual([
       "#2 · 97",
       "#1 · 100",
       "#3 · 88",
       "—",
-    "#2 · 94",
+    "#4 · 82",
     "#1 · 100",
     "#1 · 100",
     ]);
 
     expect(home[0]?.rows.every((row) => !("boards" in row && row.boards))).toBe(true);
     expect(home[1]?.rows.map((row) => [row.name, row.score])).toEqual([
-      ["Claude Fable 5.2", "98"],
-      ["Claude Sonnet 5.5", "93"],
-      ["Claude Opus 5.5", "91"],
-      ["GPT-6 Astra", "78"],
-      ["GPT-6.1 Sol", "74"],
+      ["Claude Fable 5.2", "95"],
+      ["Claude Sonnet 5.5", "91"],
+      ["Claude Opus 5.5", "88"],
+      ["GPT-6 Astra", "76"],
+      ["GPT-6.1 Sol", "71"],
     ]);
     expect(home[1]?.rows[0]?.unit).toBeUndefined();
-    expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#1 · 100"]);
-    expect(home[2]?.rows.map((row) => row.score)).toEqual(["95", "92", "90", "85", "81"]);
+    expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#3 · 87"]);
+    expect(home[2]?.rows.map((row) => row.score)).toEqual(["92", "89", "86", "82", "79"]);
     expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "81" });
     expect(home[3]?.rows.map((row) => [row.name, row.score]).slice(0, 4)).toEqual([
       ["Kimi K3.1 Pro", "81"],

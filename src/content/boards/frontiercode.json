@@ -1,6 +1,126 @@
 [
   {
     "rank": 1,
+    "label": "Claude Opus 5.6",
+    "effort": "low",
+    "agent": "claude-code",
+    "score": 56.2,
+    "scoreText": "56.2%",
+    "passRate": "61.1%",
+    "flagRate": "0.0%",
+    "runCost": "$1.28",
+    "tokens": "23.9k"
+  },
+  {
+    "rank": 1,
+    "label": "Claude Opus 5.6",
+    "effort": "medium",
+    "agent": "claude-code",
+    "score": 56,
+    "scoreText": "56.0%",
+    "passRate": "61.1%",
+    "flagRate": "0.2%",
+    "runCost": "$1.35",
+    "tokens": "25.5k"
+  },
+  {
+    "rank": 1,
+    "label": "Claude Opus 5.6",
+    "effort": "high",
+    "agent": "claude-code",
+    "score": 55.7,
+    "scoreText": "55.7%",
+    "passRate": "60.9%",
+    "flagRate": "0.5%",
+    "runCost": "$1.82",
+    "tokens": "34.5k"
+  },
+  {
+    "rank": 1,
+    "label": "Claude Opus 5.6",
+    "effort": "xhigh",
+    "agent": "claude-code",
+    "score": 57.6,
+    "scoreText": "57.6%",
+    "passRate": "62.3%",
+    "flagRate": "0.0%",
+    "runCost": "$3.12",
+    "tokens": "60.5k"
+  },
+  {
+    "rank": 1,
+    "label": "Claude Opus 5.6",
+    "effort": "max",
+    "agent": "claude-code",
+    "score": 56,
+    "scoreText": "56.0%",
+    "passRate": "61.1%",
+    "flagRate": "0.3%",
+    "runCost": "$12.68",
+    "tokens": "269.5k"
+  },
+  {
+    "rank": 2,
+    "label": "Claude Sonnet 5.6",
+    "effort": "low",
+    "agent": "claude-code",
+    "score": 42.1,
+    "scoreText": "42.1%",
+    "passRate": "46.2%",
+    "flagRate": "0.0%",
+    "runCost": "$0.48",
+    "tokens": "17.2k"
+  },
+  {
+    "rank": 2,
+    "label": "Claude Sonnet 5.6",
+    "effort": "medium",
+    "agent": "claude-code",
+    "score": 46.6,
+    "scoreText": "46.6%",
+    "passRate": "50.8%",
+    "flagRate": "0.0%",
+    "runCost": "$0.59",
+    "tokens": "21.4k"
+  },
+  {
+    "rank": 2,
+    "label": "Claude Sonnet 5.6",
+    "effort": "high",
+    "agent": "claude-code",
+    "score": 49.5,
+    "scoreText": "49.5%",
+    "passRate": "53.8%",
+    "flagRate": "0.0%",
+    "runCost": "$0.96",
+    "tokens": "37.3k"
+  },
+  {
+    "rank": 2,
+    "label": "Claude Sonnet 5.6",
+    "effort": "xhigh",
+    "agent": "claude-code",
+    "score": 52.1,
+    "scoreText": "52.1%",
+    "passRate": "56.5%",
+    "flagRate": "0.0%",
+    "runCost": "$1.61",
+    "tokens": "67.0k"
+  },
+  {
+    "rank": 2,
+    "label": "Claude Sonnet 5.6",
+    "effort": "max",
+    "agent": "claude-code",
+    "score": 52,
+    "scoreText": "52.0%",
+    "passRate": "56.6%",
+    "flagRate": "0.0%",
+    "runCost": "$3.79",
+    "tokens": "159.7k"
+  },
+  {
+    "rank": 3,
     "label": "Claude Fable 5.2",
     "effort": "low",
     "agent": "claude-code",
@@ -13,7 +133,7 @@
     "modelSlug": "claude-fable-5-2"
   },
   {
-    "rank": 1,
+    "rank": 3,
     "label": "Claude Fable 5.2",
     "effort": "medium",
     "agent": "claude-code",
@@ -26,7 +146,7 @@
     "modelSlug": "claude-fable-5-2"
   },
   {
-    "rank": 1,
+    "rank": 3,
     "label": "Claude Fable 5.2",
     "effort": "high",
     "agent": "claude-code",
@@ -39,7 +159,7 @@
     "modelSlug": "claude-fable-5-2"
   },
   {
-    "rank": 1,
+    "rank": 3,
     "label": "Claude Fable 5.2",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -52,7 +172,7 @@
     "modelSlug": "claude-fable-5-2"
   },
   {
-    "rank": 1,
+    "rank": 3,
     "label": "Claude Fable 5.2",
     "effort": "max",
     "agent": "claude-code",
@@ -65,7 +185,7 @@
     "modelSlug": "claude-fable-5-2"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "label": "Claude Opus 5.5",
     "effort": "low",
     "agent": "claude-code",
@@ -78,7 +198,7 @@
     "modelSlug": "claude-opus-5-5"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "label": "Claude Opus 5.5",
     "effort": "medium",
     "agent": "claude-code",
@@ -91,7 +211,7 @@
     "modelSlug": "claude-opus-5-5"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "label": "Claude Opus 5.5",
     "effort": "high",
     "agent": "claude-code",
@@ -104,7 +224,7 @@
     "modelSlug": "claude-opus-5-5"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "label": "Claude Opus 5.5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -117,7 +237,7 @@
     "modelSlug": "claude-opus-5-5"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "label": "Claude Opus 5.5",
     "effort": "max",
     "agent": "claude-code",
@@ -130,7 +250,7 @@
     "modelSlug": "claude-opus-5-5"
   },
   {
-    "rank": 3,
+    "rank": 5,
     "label": "Gemini 4 Neon",
     "effort": "low",
     "agent": "antigravity-cli",
@@ -142,7 +262,7 @@
     "tokens": "21.0k"
   },
   {
-    "rank": 3,
+    "rank": 5,
     "label": "Gemini 4 Neon",
     "effort": "medium",
     "agent": "antigravity-cli",
@@ -154,7 +274,7 @@
     "tokens": "45.9k"
   },
   {
-    "rank": 3,
+    "rank": 5,
     "label": "Gemini 4 Neon",
     "effort": "high",
     "agent": "antigravity-cli",
@@ -166,7 +286,7 @@
     "tokens": "85.6k"
   },
   {
-    "rank": 3,
+    "rank": 5,
     "label": "Gemini 4 Neon",
     "effort": "xhigh",
     "agent": "antigravity-cli",
@@ -178,7 +298,7 @@
     "tokens": "128.0k"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "label": "GPT-6.2 Astra",
     "effort": "low",
     "agent": "codex",
@@ -190,7 +310,7 @@
     "tokens": "8.2k"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "label": "GPT-6.2 Astra",
     "effort": "medium",
     "agent": "codex",
@@ -202,7 +322,7 @@
     "tokens": "14.4k"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "label": "GPT-6.2 Astra",
     "effort": "high",
     "agent": "codex",
@@ -214,7 +334,7 @@
     "tokens": "24.5k"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "label": "GPT-6.2 Astra",
     "effort": "xhigh",
     "agent": "codex",
@@ -226,7 +346,7 @@
     "tokens": "28.6k"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "label": "GPT-6.2 Astra",
     "effort": "max",
     "agent": "codex",
@@ -238,7 +358,7 @@
     "tokens": "46.0k"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "label": "GPT-6.3 Astra",
     "effort": "low",
     "agent": "codex",
@@ -250,7 +370,7 @@
     "tokens": "3.0k"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "label": "GPT-6.3 Astra",
     "effort": "medium",
     "agent": "codex",
@@ -262,7 +382,7 @@
     "tokens": "6.0k"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "label": "GPT-6.3 Astra",
     "effort": "high",
     "agent": "codex",
@@ -274,7 +394,7 @@
     "tokens": "11.1k"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "label": "GPT-6.3 Astra",
     "effort": "xhigh",
     "agent": "codex",
@@ -286,7 +406,7 @@
     "tokens": "17.9k"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "label": "GPT-6.3 Astra",
     "effort": "max",
     "agent": "codex",
@@ -298,7 +418,7 @@
     "tokens": "37.7k"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "label": "GPT-6 Astra",
     "effort": "low",
     "agent": "codex",
@@ -311,7 +431,7 @@
     "modelSlug": "gpt-6-astra"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "label": "GPT-6 Astra",
     "effort": "medium",
     "agent": "codex",
@@ -324,7 +444,7 @@
     "modelSlug": "gpt-6-astra"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "label": "GPT-6 Astra",
     "effort": "high",
     "agent": "codex",
@@ -337,7 +457,7 @@
     "modelSlug": "gpt-6-astra"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "label": "GPT-6 Astra",
     "effort": "xhigh",
     "agent": "codex",
@@ -350,7 +470,7 @@
     "modelSlug": "gpt-6-astra"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "label": "GPT-6 Astra",
     "effort": "max",
     "agent": "codex",
@@ -363,7 +483,7 @@
     "modelSlug": "gpt-6-astra"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "label": "GPT-6.2 Sol",
     "effort": "low",
     "agent": "codex",
@@ -375,7 +495,7 @@
     "tokens": "9.8k"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "label": "GPT-6.2 Sol",
     "effort": "medium",
     "agent": "codex",
@@ -387,7 +507,7 @@
     "tokens": "16.5k"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "label": "GPT-6.2 Sol",
     "effort": "high",
     "agent": "codex",
@@ -399,7 +519,7 @@
     "tokens": "22.4k"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "label": "GPT-6.2 Sol",
     "effort": "xhigh",
     "agent": "codex",
@@ -411,7 +531,7 @@
     "tokens": "26.4k"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "label": "GPT-6.2 Sol",
     "effort": "max",
     "agent": "codex",
@@ -423,7 +543,7 @@
     "tokens": "38.1k"
   },
   {
-    "rank": 8,
+    "rank": 10,
     "label": "Gemini 4 Carbon",
     "effort": "low",
     "agent": "antigravity-cli",
@@ -436,7 +556,7 @@
     "modelSlug": "gemini-4-carbon"
   },
   {
-    "rank": 8,
+    "rank": 10,
     "label": "Gemini 4 Carbon",
     "effort": "medium",
     "agent": "antigravity-cli",
@@ -449,7 +569,7 @@
     "modelSlug": "gemini-4-carbon"
   },
   {
-    "rank": 8,
+    "rank": 10,
     "label": "Gemini 4 Carbon",
     "effort": "high",
     "agent": "antigravity-cli",
@@ -462,7 +582,7 @@
     "modelSlug": "gemini-4-carbon"
   },
   {
-    "rank": 9,
+    "rank": 11,
     "label": "Claude Sonnet 5.5",
     "effort": "low",
     "agent": "claude-code",
@@ -475,7 +595,7 @@
     "modelSlug": "claude-sonnet-5-5"
   },
   {
-    "rank": 9,
+    "rank": 11,
     "label": "Claude Sonnet 5.5",
     "effort": "medium",
     "agent": "claude-code",
@@ -488,7 +608,7 @@
     "modelSlug": "claude-sonnet-5-5"
   },
   {
-    "rank": 9,
+    "rank": 11,
     "label": "Claude Sonnet 5.5",
     "effort": "high",
     "agent": "claude-code",
@@ -501,7 +621,7 @@
     "modelSlug": "claude-sonnet-5-5"
   },
   {
-    "rank": 9,
+    "rank": 11,
     "label": "Claude Sonnet 5.5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -514,7 +634,7 @@
     "modelSlug": "claude-sonnet-5-5"
   },
   {
-    "rank": 9,
+    "rank": 11,
     "label": "Claude Sonnet 5.5",
     "effort": "max",
     "agent": "claude-code",
@@ -527,7 +647,7 @@
     "modelSlug": "claude-sonnet-5-5"
   },
   {
-    "rank": 10,
+    "rank": 12,
     "label": "SWE-2.1",
     "effort": "low",
     "agent": "devin-cli",
@@ -539,7 +659,7 @@
     "tokens": "31.2k"
   },
   {
-    "rank": 10,
+    "rank": 12,
     "label": "SWE-2.1",
     "effort": "medium",
     "agent": "devin-cli",
@@ -551,7 +671,7 @@
     "tokens": "48.6k"
   },
   {
-    "rank": 10,
+    "rank": 12,
     "label": "SWE-2.1",
     "effort": "high",
     "agent": "devin-cli",
@@ -563,7 +683,7 @@
     "tokens": "72.3k"
   },
   {
-    "rank": 10,
+    "rank": 12,
     "label": "SWE-2.1",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -575,7 +695,7 @@
     "tokens": "147.8k"
   },
   {
-    "rank": 10,
+    "rank": 12,
     "label": "SWE-2.1",
     "effort": "max",
     "agent": "devin-cli",
@@ -587,7 +707,7 @@
     "tokens": "284.5k"
   },
   {
-    "rank": 11,
+    "rank": 13,
     "label": "GPT-6.1 Sol",
     "effort": "low",
     "agent": "codex",
@@ -600,7 +720,7 @@
     "modelSlug": "gpt-6-1-sol"
   },
   {
-    "rank": 11,
+    "rank": 13,
     "label": "GPT-6.1 Sol",
     "effort": "medium",
     "agent": "codex",
@@ -613,7 +733,7 @@
     "modelSlug": "gpt-6-1-sol"
   },
   {
-    "rank": 11,
+    "rank": 13,
     "label": "GPT-6.1 Sol",
     "effort": "high",
     "agent": "codex",
@@ -626,7 +746,7 @@
     "modelSlug": "gpt-6-1-sol"
   },
   {
-    "rank": 11,
+    "rank": 13,
     "label": "GPT-6.1 Sol",
     "effort": "xhigh",
     "agent": "codex",
@@ -639,7 +759,7 @@
     "modelSlug": "gpt-6-1-sol"
   },
   {
-    "rank": 11,
+    "rank": 13,
     "label": "GPT-6.1 Sol",
     "effort": "max",
     "agent": "codex",
@@ -652,7 +772,7 @@
     "modelSlug": "gpt-6-1-sol"
   },
   {
-    "rank": 12,
+    "rank": 14,
     "label": "Gemini 4 Hydrogen",
     "effort": "low",
     "agent": "antigravity-cli",
@@ -664,7 +784,7 @@
     "tokens": "15.0k"
   },
   {
-    "rank": 12,
+    "rank": 14,
     "label": "Gemini 4 Hydrogen",
     "effort": "medium",
     "agent": "antigravity-cli",
@@ -676,7 +796,7 @@
     "tokens": "37.8k"
   },
   {
-    "rank": 12,
+    "rank": 14,
     "label": "Gemini 4 Hydrogen",
     "effort": "high",
     "agent": "antigravity-cli",
@@ -688,7 +808,7 @@
     "tokens": "86.0k"
   },
   {
-    "rank": 12,
+    "rank": 14,
     "label": "Gemini 4 Hydrogen",
     "effort": "xhigh",
     "agent": "antigravity-cli",
@@ -700,7 +820,7 @@
     "tokens": "153.7k"
   },
   {
-    "rank": 13,
+    "rank": 15,
     "label": "Gemini Helium",
     "effort": "low",
     "agent": "antigravity-cli",
@@ -712,7 +832,7 @@
     "tokens": "10.8k"
   },
   {
-    "rank": 13,
+    "rank": 15,
     "label": "Gemini Helium",
     "effort": "medium",
     "agent": "antigravity-cli",
@@ -724,7 +844,7 @@
     "tokens": "25.2k"
   },
   {
-    "rank": 13,
+    "rank": 15,
     "label": "Gemini Helium",
     "effort": "high",
     "agent": "antigravity-cli",
@@ -736,7 +856,7 @@
     "tokens": "50.6k"
   },
   {
-    "rank": 13,
+    "rank": 15,
     "label": "Gemini Helium",
     "effort": "xhigh",
     "agent": "antigravity-cli",
@@ -748,7 +868,7 @@
     "tokens": "60.6k"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "label": "GPT-6 Sol",
     "effort": "low",
     "agent": "codex",
@@ -761,7 +881,7 @@
     "modelSlug": "gpt-6-sol"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "label": "GPT-6 Sol",
     "effort": "medium",
     "agent": "codex",
@@ -774,7 +894,7 @@
     "modelSlug": "gpt-6-sol"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "label": "GPT-6 Sol",
     "effort": "high",
     "agent": "codex",
@@ -787,7 +907,7 @@
     "modelSlug": "gpt-6-sol"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "label": "GPT-6 Sol",
     "effort": "xhigh",
     "agent": "codex",
@@ -800,7 +920,7 @@
     "modelSlug": "gpt-6-sol"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "label": "GPT-6 Sol",
     "effort": "max",
     "agent": "codex",
@@ -813,7 +933,7 @@
     "modelSlug": "gpt-6-sol"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "Claude Fable 5.1",
     "effort": "low",
     "agent": "claude-code",
@@ -826,7 +946,7 @@
     "modelSlug": "claude-fable-5-1"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "Claude Fable 5.1",
     "effort": "medium",
     "agent": "claude-code",
@@ -839,7 +959,7 @@
     "modelSlug": "claude-fable-5-1"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "Claude Fable 5.1",
     "effort": "high",
     "agent": "claude-code",
@@ -852,7 +972,7 @@
     "modelSlug": "claude-fable-5-1"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "Claude Fable 5.1",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -865,7 +985,7 @@
     "modelSlug": "claude-fable-5-1"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "label": "Claude Fable 5.1",
     "effort": "max",
     "agent": "claude-code",
@@ -878,7 +998,7 @@
     "modelSlug": "claude-fable-5-1"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Claude Haiku 5.5",
     "effort": "low",
     "agent": "claude-code",
@@ -891,7 +1011,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Claude Haiku 5.5",
     "effort": "medium",
     "agent": "claude-code",
@@ -904,7 +1024,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Claude Haiku 5.5",
     "effort": "high",
     "agent": "claude-code",
@@ -917,7 +1037,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Claude Haiku 5.5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -930,7 +1050,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "label": "Claude Haiku 5.5",
     "effort": "max",
     "agent": "claude-code",
@@ -943,7 +1063,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "label": "Grok 4.7",
     "effort": "low",
     "agent": "grok-build",
@@ -956,7 +1076,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "label": "Grok 4.7",
     "effort": "medium",
     "agent": "grok-build",
@@ -969,7 +1089,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "label": "Grok 4.7",
     "effort": "high",
     "agent": "grok-build",
@@ -982,7 +1102,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "label": "Grok 4.7",
     "effort": "xhigh",
     "agent": "grok-build",
@@ -995,7 +1115,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "GPT-5.6 Sol",
     "effort": "low",
     "agent": "codex",
@@ -1008,7 +1128,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "GPT-5.6 Sol",
     "effort": "medium",
     "agent": "codex",
@@ -1021,7 +1141,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "GPT-5.6 Sol",
     "effort": "high",
     "agent": "codex",
@@ -1034,7 +1154,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "GPT-5.6 Sol",
     "effort": "xhigh",
     "agent": "codex",
@@ -1047,7 +1167,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "label": "GPT-5.6 Sol",
     "effort": "max",
     "agent": "codex",
@@ -1060,7 +1180,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Claude Opus 5",
     "effort": "low",
     "agent": "claude-code",
@@ -1073,7 +1193,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Claude Opus 5",
     "effort": "medium",
     "agent": "claude-code",
@@ -1086,7 +1206,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Claude Opus 5",
     "effort": "high",
     "agent": "claude-code",
@@ -1099,7 +1219,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Claude Opus 5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -1112,7 +1232,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "label": "Claude Opus 5",
     "effort": "max",
     "agent": "claude-code",
@@ -1125,7 +1245,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 20,
+    "rank": 22,
     "label": "Gemini 4 Argon",
     "effort": "low",
     "agent": "devin-cli",
@@ -1138,7 +1258,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 20,
+    "rank": 22,
     "label": "Gemini 4 Argon",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1151,7 +1271,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 20,
+    "rank": 22,
     "label": "Gemini 4 Argon",
     "effort": "high",
     "agent": "devin-cli",
@@ -1164,7 +1284,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "label": "Muse Wonder 1.0",
     "effort": "low",
     "agent": "muse-code",
@@ -1177,7 +1297,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "label": "Muse Wonder 1.0",
     "effort": "medium",
     "agent": "muse-code",
@@ -1190,7 +1310,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "label": "Muse Wonder 1.0",
     "effort": "high",
     "agent": "muse-code",
@@ -1203,7 +1323,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "label": "Muse Wonder 1.0",
     "effort": "xhigh",
     "agent": "muse-code",
@@ -1216,7 +1336,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 22,
+    "rank": 24,
     "label": "SWE-2",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1228,7 +1348,7 @@
     "tokens": "28.7k"
   },
   {
-    "rank": 22,
+    "rank": 24,
     "label": "SWE-2",
     "effort": "high",
     "agent": "devin-cli",
@@ -1240,7 +1360,7 @@
     "tokens": "68.5k"
   },
   {
-    "rank": 22,
+    "rank": 24,
     "label": "SWE-2",
     "effort": "max",
     "agent": "devin-cli",
@@ -1252,7 +1372,7 @@
     "tokens": "97.6k"
   },
   {
-    "rank": 23,
+    "rank": 25,
     "label": "SWE-2 Flash",
     "effort": "low",
     "agent": "devin-cli",
@@ -1264,7 +1384,7 @@
     "tokens": "95.8k"
   },
   {
-    "rank": 23,
+    "rank": 25,
     "label": "SWE-2 Flash",
     "effort": "max",
     "agent": "devin-cli",
@@ -1276,7 +1396,7 @@
     "tokens": "91.1k"
   },
   {
-    "rank": 24,
+    "rank": 26,
     "label": "GPT-5.5",
     "effort": "low",
     "agent": "codex",
@@ -1289,7 +1409,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 24,
+    "rank": 26,
     "label": "GPT-5.5",
     "effort": "medium",
     "agent": "codex",
@@ -1302,7 +1422,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 24,
+    "rank": 26,
     "label": "GPT-5.5",
     "effort": "high",
     "agent": "codex",
@@ -1315,7 +1435,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 24,
+    "rank": 26,
     "label": "GPT-5.5",
     "effort": "xhigh",
     "agent": "codex",
@@ -1328,7 +1448,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "label": "GPT-6 Luna",
     "effort": "low",
     "agent": "codex",
@@ -1341,7 +1461,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "label": "GPT-6 Luna",
     "effort": "medium",
     "agent": "codex",
@@ -1354,7 +1474,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "label": "GPT-6 Luna",
     "effort": "high",
     "agent": "codex",
@@ -1367,7 +1487,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "label": "GPT-6 Luna",
     "effort": "xhigh",
     "agent": "codex",
@@ -1380,7 +1500,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "label": "GPT-6 Luna",
     "effort": "max",
     "agent": "codex",
@@ -1393,7 +1513,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "none",
     "agent": "devin-cli",
@@ -1405,7 +1525,7 @@
     "tokens": "62.6k"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "low",
     "agent": "devin-cli",
@@ -1417,7 +1537,7 @@
     "tokens": "36.9k"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1429,7 +1549,7 @@
     "tokens": "59.2k"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "high",
     "agent": "devin-cli",
@@ -1441,7 +1561,7 @@
     "tokens": "89.7k"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -1453,7 +1573,7 @@
     "tokens": "100.2k"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "label": "Inkling 2 Small",
     "effort": "max",
     "agent": "devin-cli",
@@ -1465,7 +1585,7 @@
     "tokens": "95.4k"
   },
   {
-    "rank": 27,
+    "rank": 29,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "low",
     "agent": "devin-cli",
@@ -1478,7 +1598,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 27,
+    "rank": 29,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "high",
     "agent": "devin-cli",
@@ -1491,7 +1611,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 27,
+    "rank": 29,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "max",
     "agent": "devin-cli",
@@ -1504,7 +1624,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 28,
+    "rank": 30,
     "label": "GLM 5.3",
     "effort": "low",
     "agent": "devin-cli",
@@ -1517,7 +1637,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 28,
+    "rank": 30,
     "label": "GLM 5.3",
     "effort": "high",
     "agent": "devin-cli",
@@ -1530,7 +1650,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 28,
+    "rank": 30,
     "label": "GLM 5.3",
     "effort": "max",
     "agent": "devin-cli",
@@ -1543,7 +1663,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 29,
+    "rank": 31,
     "label": "Kimi K3.1 Pro",
     "effort": "low",
     "agent": "devin-cli",
@@ -1556,7 +1676,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 29,
+    "rank": 31,
     "label": "Kimi K3.1 Pro",
     "effort": "high",
     "agent": "devin-cli",
@@ -1569,7 +1689,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 29,
+    "rank": 31,
     "label": "Kimi K3.1 Pro",
     "effort": "max",
     "agent": "devin-cli",
@@ -1582,7 +1702,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 30,
+    "rank": 32,
     "label": "Mistral Large 4",
     "effort": "low",
     "agent": "mistral-vibe",
@@ -1594,7 +1714,7 @@
     "tokens": "28.4k"
   },
   {
-    "rank": 30,
+    "rank": 32,
     "label": "Mistral Large 4",
     "effort": "medium",
     "agent": "mistral-vibe",
@@ -1606,7 +1726,7 @@
     "tokens": "51.2k"
   },
   {
-    "rank": 30,
+    "rank": 32,
     "label": "Mistral Large 4",
     "effort": "high",
     "agent": "mistral-vibe",
@@ -1618,7 +1738,7 @@
     "tokens": "88.1k"
   },
   {
-    "rank": 31,
+    "rank": 33,
     "label": "Kimi K3",
     "effort": "low",
     "agent": "devin-cli",
@@ -1631,7 +1751,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 31,
+    "rank": 33,
     "label": "Kimi K3",
     "effort": "high",
     "agent": "devin-cli",
@@ -1644,7 +1764,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 31,
+    "rank": 33,
     "label": "Kimi K3",
     "effort": "max",
     "agent": "devin-cli",
@@ -1657,7 +1777,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 32,
+    "rank": 34,
     "label": "SWE-1.7",
     "effort": "na",
     "agent": "devin-cli",
@@ -1669,7 +1789,7 @@
     "tokens": "89.3k"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "label": "Claude Opus 4.8",
     "effort": "low",
     "agent": "claude-code",
@@ -1682,7 +1802,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "label": "Claude Opus 4.8",
     "effort": "medium",
     "agent": "claude-code",
@@ -1695,7 +1815,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "label": "Claude Opus 4.8",
     "effort": "high",
     "agent": "claude-code",
@@ -1708,7 +1828,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "label": "Claude Opus 4.8",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -1721,7 +1841,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "label": "Claude Opus 4.8",
     "effort": "max",
     "agent": "claude-code",
@@ -1734,7 +1854,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 34,
+    "rank": 36,
     "label": "GLM 5.3 Flash",
     "effort": "low",
     "agent": "devin-cli",
@@ -1747,7 +1867,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 34,
+    "rank": 36,
     "label": "GLM 5.3 Flash",
     "effort": "high",
     "agent": "devin-cli",
@@ -1760,7 +1880,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 34,
+    "rank": 36,
     "label": "GLM 5.3 Flash",
     "effort": "max",
     "agent": "devin-cli",
@@ -1773,7 +1893,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 35,
+    "rank": 37,
     "label": "Muse Spark Open",
     "effort": "low",
     "agent": "devin-cli",
@@ -1785,7 +1905,7 @@
     "tokens": "4.5k"
   },
   {
-    "rank": 35,
+    "rank": 37,
     "label": "Muse Spark Open",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1797,7 +1917,7 @@
     "tokens": "11.6k"
   },
   {
-    "rank": 35,
+    "rank": 37,
     "label": "Muse Spark Open",
     "effort": "high",
     "agent": "devin-cli",
@@ -1809,7 +1929,7 @@
     "tokens": "33.8k"
   },
   {
-    "rank": 35,
+    "rank": 37,
     "label": "Muse Spark Open",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -1821,7 +1941,7 @@
     "tokens": "44.6k"
   },
   {
-    "rank": 36,
+    "rank": 38,
     "label": "Inkling Small",
     "effort": "high",
     "agent": "devin-cli",
@@ -1833,7 +1953,7 @@
     "tokens": "13.7k"
   },
   {
-    "rank": 36,
+    "rank": 38,
     "label": "Inkling Small",
     "effort": "max",
     "agent": "devin-cli",
@@ -1845,7 +1965,7 @@
     "tokens": "39.1k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "minimal",
     "agent": "devin-cli",
@@ -1857,7 +1977,7 @@
     "tokens": "1.6k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "low",
     "agent": "devin-cli",
@@ -1869,7 +1989,7 @@
     "tokens": "3.5k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1881,7 +2001,7 @@
     "tokens": "7.2k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "high",
     "agent": "devin-cli",
@@ -1893,7 +2013,7 @@
     "tokens": "14.1k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -1905,7 +2025,7 @@
     "tokens": "23.2k"
   },
   {
-    "rank": 37,
+    "rank": 39,
     "label": "Beam 1.0",
     "effort": "max",
     "agent": "devin-cli",
@@ -1917,7 +2037,7 @@
     "tokens": "28.0k"
   },
   {
-    "rank": 38,
+    "rank": 40,
     "label": "SWE-1.6",
     "effort": "na",
     "agent": "devin-cli",
