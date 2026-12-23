@@ -131,6 +131,7 @@ describe("picks", () => {
       "https://surgehq.ai/blog/sudo-l7",
     ]);
     expect(getBenchmark("zh", "sudo-l7")?.leaderboard?.map((row) => [row.name, row.scoreNumber])).toEqual([
+      ["Claude Opus 5.6", 52.8],
       ["Claude Fable 5.2", 52.2],
       ["Claude Sonnet 5.5", 50.6],
       ["Claude Opus 5.5", 46.1],
@@ -165,11 +166,13 @@ describe("picks", () => {
     expect(getModel("en", "claude-opus-5-5")?.appearances.some((row) => row.href === "/scenarios/android-app/")).toBe(true);
     expect(getModel("zh", "gemini-3-8-flash")?.scoreRows.some((row) => row.name === "sudo L7" && row.score === "10.6")).toBe(true);
     const sudo = getBenchmark("zh", "sudo-l7")?.leaderboard ?? [];
-    expect(sudo).toHaveLength(29);
+    expect(sudo).toHaveLength(30);
+    expect(sudo[0]).toMatchObject({ name: "Claude Opus 5.6", rank: 1, scoreNumber: 52.8 });
+    expect(sudo[0]?.href).toBeUndefined();
     expect(sudo.filter((row) => row.scoreNumber === 38.3).map((row) => [row.rank, row.name, row.href])).toEqual([
-      [5, "GPT 6.2 Astra", undefined],
-      [5, "Gemini 4 Neon", undefined],
-      [5, "Gemini Helium", undefined],
+      [6, "GPT 6.2 Astra", undefined],
+      [6, "Gemini 4 Neon", undefined],
+      [6, "Gemini Helium", undefined],
     ]);
   });
 
@@ -221,7 +224,7 @@ describe("picks", () => {
     const android = getScenario("zh", "android-app");
     expect(android?.boards.map((board) => [board.id, board.rows.length])).toEqual([
       ["current", 24],
-      ["sudo", 29],
+      ["sudo", 30],
       ["deepswe", 28],
       ["frontiercode", 163],
     ]);
@@ -376,13 +379,13 @@ describe("picks", () => {
     ]);
     expect(web?.scoring.worked?.rows).toHaveLength(7);
     const opus = web?.fusion.rows.find((row) => row.slug === "claude-opus-5-5");
-    expect(opus?.cells.map((cell) => cell?.rank ?? null)).toEqual([2, 1, 3, null, 4, 1, 1]);
+    expect(opus?.cells.map((cell) => cell?.rank ?? null)).toEqual([2, 1, 4, null, 4, 1, 1]);
     expect(opus).toMatchObject({ compositeLabel: "93", count: 6, total: 7 });
     expect(opus?.cells[0]?.tip).toContain("1816");
     expect(opus?.cells[0]?.tip).toContain("claude-opus-5.5-max");
     expect(opus?.cells[0]?.tip).toContain("max");
     const fable = web?.fusion.rows.find((row) => row.slug === "claude-fable-5-1");
-    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 10, null, 17, null, 3]);
+    expect(fable?.cells.map((cell) => cell?.rank ?? null)).toEqual([7, 3, 11, null, 17, null, 3]);
     expect(fable).toMatchObject({ compositeLabel: "76", count: 5 });
     expect(web?.fusion.rows[0]?.slug).toBe("claude-opus-5-5");
     expect(web?.fusion.rows[1]?.slug).toBe("claude-fable-5-2");
@@ -397,7 +400,7 @@ describe("picks", () => {
     ]);
     expect(android?.fusion.columns.map((column) => column.icon)).toEqual(["android-logo", "scales", "road-horizon", "git-merge"]);
     expect(android?.scoring.chart?.caption).toContain("Android Bench");
-    expect(android?.scoring.worked?.composite).toBe(91);
+    expect(android?.scoring.worked?.composite).toBe(90);
     expect(android?.scoring.worked?.rows).toHaveLength(4);
     const opus55 = android?.fusion.rows.find((row) => row.slug === "claude-opus-5-5");
     expect(android?.fusion.rows.find((row) => row.slug === "claude-opus-5")?.cells.map((cell) => cell?.rank ?? null)).toEqual([
@@ -406,17 +409,17 @@ describe("picks", () => {
       3,
       21,
     ]);
-    expect(opus55?.cells.map((cell) => cell?.rank ?? null)).toEqual([3, 3, null, 4]);
+    expect(opus55?.cells.map((cell) => cell?.rank ?? null)).toEqual([3, 4, null, 4]);
     expect(opus55).toMatchObject({ compositeLabel: "88", count: 3, total: 4 });
     expect(opus55?.cells[0]?.tip).toContain("claude-code");
     expect(opus55?.cells[0]?.tip).toContain("37.3");
     expect(android?.fusion.rows[0]?.slug).toBe("claude-fable-5-2");
     expect(android?.fusion.rows.map((row) => [row.slug, row.compositeLabel]).slice(0, 5)).toEqual([
       ["claude-fable-5-2", "95"],
-      ["claude-sonnet-5-5", "91"],
+      ["claude-sonnet-5-5", "90"],
       ["claude-opus-5-5", "88"],
       [undefined, "80"],
-      ["gpt-6-astra", "76"],
+      ["gpt-6-astra", "75"],
     ]);
 
     const cli = getScenario("zh", "cli-devops");
@@ -528,9 +531,9 @@ describe("picks", () => {
     expect(home[1]?.rows[0]).toMatchObject({ name: "Claude Fable 5.2", rankLabel: "1", score: "95" });
     expect(home[1]?.rows.map((row) => [row.name, row.score])).toEqual([
       ["Claude Fable 5.2", "95"],
-      ["Claude Sonnet 5.5", "91"],
+      ["Claude Sonnet 5.5", "90"],
       ["Claude Opus 5.5", "88"],
-      ["GPT-6 Astra", "76"],
+      ["GPT-6 Astra", "75"],
       ["GPT-6.1 Sol", "71"],
     ]);
     expect(home[2]?.rows[0]).toMatchObject({ name: "Claude Opus 5.5", score: "92" });
@@ -672,26 +675,23 @@ describe("picks", () => {
     expect(next.find((row) => row.name === "Kimi K3")?.delta).toBe("+14.0");
     const app = getBenchmark("zh", "nextjs-app-evals");
     expect(app?.scenarios).toEqual([]);
-    expect(app?.board?.rows).toHaveLength(13);
+    expect(app?.board?.rows).toHaveLength(9);
     expect(app?.board?.rows.map((row) => [row.rank, row.name, row.baseline, row.cost])).toEqual([
-      [1, "Claude Fable 5.2", "42.0", "$7.46"],
-      [2, "GPT 6.3 Astra", "25.0", "$3.81"],
-      [3, "Gemini 4 Neon", "21.0", "$2.58"],
-      [3, "GPT 6.2 Astra", "21.0", "$4.35"],
-      [5, "Claude Opus 5.5", "17.0", "$2.77"],
-      [6, "GPT 6.2 Sol", "8.0", "$0.98"],
-      [7, "Grok 4.7", "4.0", "$5.82"],
-      [7, "Kimi K3", "4.0", "$2.50"],
-      [7, "DeepSeek V4.1 Flash", "4.0", "$0.22"],
-      [7, "GPT 6 Luna", "4.0", "$0.09"],
-      [11, "Claude Sonnet 5.5", "3.0", "$0.65"],
-      [12, "Claude Haiku 5.5", "0.0", "$0.34"],
-      [12, "GLM 5.3 Flash", "0.0", "$0.58"],
+      [1, "Claude Fable 5.2", "44.0", "$6.60"],
+      [2, "Claude Opus 5.6", "42.0", "$2.84"],
+      [3, "Claude Sonnet 5.6", "27.0", "$1.48"],
+      [4, "GPT 6.3 Astra", "19.0", "$4.46"],
+      [5, "Gemini 4 Neon", "15.0", "$2.73"],
+      [5, "GPT 6.2 Sol", "15.0", "$0.89"],
+      [7, "DeepSeek V4.1 Flash", "4.0", "$0.14"],
+      [7, "GPT 6 Luna", "4.0", "$0.10"],
+      [9, "Claude Haiku 5.5", "0.0", "$0.22"],
     ]);
-    expect(app?.board?.rows[2]?.setting ?? "").toMatch(/^Pi/);
-    expect(app?.board?.rows[9]?.setting).toBe("1%–20%");
-    expect(app?.board?.rows[11]?.setting).toBe("0%–14%");
-    expect(app?.board?.rows[12]?.setting).toBe("0%–14%");
+    expect(app?.board?.rows[1]?.href).toBeUndefined();
+    expect(app?.board?.rows[2]?.href).toBeUndefined();
+    expect(app?.board?.rows[4]?.setting ?? "").toMatch(/^Pi/);
+    expect(app?.board?.rows[7]?.setting ?? "").toMatch(/^Codex/);
+    expect(app?.board?.rows[8]?.setting ?? "").toMatch(/^Claude Code/);
     expect(getScenario("zh", "web-frontend")?.fusion.columns.some((column) => column.id === "nextjs-app-evals")).toBe(false);
 
     const react = getItem("zh", "library", "react")?.evalView;

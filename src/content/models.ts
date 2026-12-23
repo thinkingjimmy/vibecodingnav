@@ -54,8 +54,8 @@ export const models: Model[] = [
       slugs: ["claude-sonnet-5-5", "gpt-6-astra", "gpt-6-1-sol", "glm-5-3"],
     },
     summary: tx(
-      "Terminal-Bench 仍排第一。Next.js 全应用 pass@1 是另一张榜，页面日期 December 12，17%，Claude Code，第 5。WebDev 正式第 2（max，1816），第 1 是 Fable 5.2（xHigh，1826）。Android Bench 2.0 长程第 2（37.3%）。sudo L7 第 3（46.1%）；Fable 5.2 以 52.2% 居首，Sonnet 5.5 第 2（50.6%）。",
-      "Still first on Terminal-Bench. On the separate Next.js full-app pass@1 board, dated December 12, it is 17% with Claude Code at #5. Official #2 on WebDev (max, 1816); Fable 5.2 (xHigh, 1826) is #1. Second on Android Bench 2.0 long-horizon at 37.3%. Third on sudo L7 at 46.1%; Fable 5.2 leads at 52.2%, and Sonnet 5.5 is 2nd at 50.6%.",
+      "Terminal-Bench 仍排第一。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。WebDev 正式第 2（max，1816），第 1 是 Fable 5.2（xHigh，1826）。Android Bench 2.0 长程第 2（37.3%）。sudo L7 第 4（46.1%）；没有模型页的 Claude Opus 5.6 以 52.8% 居首，Fable 5.2 是 52.2%，第 2，Sonnet 5.5 第 3（50.6%）。",
+      "Still first on Terminal-Bench. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero. Official #2 on WebDev (max, 1816); Fable 5.2 (xHigh, 1826) is #1. Second on Android Bench 2.0 long-horizon at 37.3%. Fourth on sudo L7 at 46.1%. Claude Opus 5.6, which has no model page, leads at 52.8%. Fable 5.2 is 52.2% at #2, and Sonnet 5.5 is 3rd at 50.6%.",
     ),
     why: [
       tx(
@@ -77,7 +77,7 @@ export const models: Model[] = [
         "For frontend only, Claude Sonnet 5.5 scores 1772 on WebDev at half the token price ($2 / $10).",
       ),
       tx("对延迟敏感：Android Bench 长程任务平均耗时 56.6 小时。", "Latency: the Android Bench long run averages 56.6 hours."),
-      tx("生产级判断：sudo L7 第 3（46.1%），低于 Fable 5.2 的 52.2% 和 Sonnet 5.5 的 50.6%。", "Production judgment: 3rd on sudo L7 at 46.1%, behind Fable 5.2 at 52.2% and Sonnet 5.5 at 50.6%."),
+      tx("生产级判断：sudo L7 第 4（46.1%），低于没有模型页的 Claude Opus 5.6 的 52.8%、Fable 5.2 的 52.2% 和 Sonnet 5.5 的 50.6%。", "Production judgment: 4th on sudo L7 at 46.1%, behind Claude Opus 5.6 at 52.8%, which has no model page, Fable 5.2 at 52.2%, and Sonnet 5.5 at 50.6%."),
     ],
   }),
   model({
@@ -91,8 +91,8 @@ export const models: Model[] = [
     priceLabel: "$10 / $50",
     headlines: ["eqbench-creative-writing", "lmarena-webdev"],
     summary: tx(
-      "EQ-Bench Creative Writing v3 第 1（Elo 2174.8）。WebDev 第五，1763 分。Terminal-Bench 与 GPT-6.1 Sol 并列 58.2%。sudo L7 第 12，31.1%。分数没变。前面新增了没有模型页的 Gemini Helium。",
-      "First on EQ-Bench Creative Writing v3 (Elo 2174.8). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. 12th on sudo L7 at 31.1%. The score did not change. Gemini Helium, which has no model page, was added above it.",
+      "EQ-Bench Creative Writing v3 第 1（Elo 2174.8）。WebDev 第五，1763 分。Terminal-Bench 与 GPT-6.1 Sol 并列 58.2%。sudo L7 第 13，31.1%。分数没变。前面新增了没有模型页的 Gemini Helium。",
+      "First on EQ-Bench Creative Writing v3 (Elo 2174.8). Fifth on WebDev at 1763. Tied at 58.2% on Terminal-Bench. 13th on sudo L7 at 31.1%. The score did not change. Gemini Helium, which has no model page, was added above it.",
     ),
     why: [
       tx("EQ-Bench Creative Writing Elo 仍居首，2174.8。Slop 来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局）。DeepSeek 是第 4，来源 28.35，Elo 仍是 1580（52 局），机械分仍是 22.3。机械轴没变。", "Still first on Creative Writing Elo, at 2174.8. On Slop, first in source order is GPT-6.2 Astra Pro, which has no model page, at source 18.11, Elo 1640 (37 games). Prose is #2, source still 19.70, Elo 1646 (82 games). DeepSeek is #4 at source 28.35. Its Elo is still 1580 (52 games) and its mechanical score is still 22.3. The mechanical axes did not change."),
@@ -111,11 +111,11 @@ export const models: Model[] = [
     priceLabel: "$2 / $10",
     headlines: ["android-bench", "sudo-l7", "lmarena-webdev"],
     summary: tx(
-      "Android Bench 2.0 长程第 1（40.0%，max，claude-code）。sudo L7 第 2（50.6% Adaptive/Max），Fable 5.2 以 52.2% 居首。WebDev 第三，1772 分（xHigh）。Supabase 无 Skills 第 5（77%），有 Skills 86%。Next.js 全应用 pass@1 是另一张榜，3%，第 11，成本 $0.65。图表没有写 harness。",
-      "First on Android Bench 2.0 long-horizon at 40.0% (max, claude-code). 2nd on sudo L7 at 50.6% Adaptive/Max; Fable 5.2 leads at 52.2%. Third on WebDev at 1772 (xHigh). 5th on Supabase without skills at 77%, 86% with skills. On the separate Next.js full-app pass@1 board it is 3% at #11, at $0.65. The chart does not name a harness.",
+      "Android Bench 2.0 长程第 1（40.0%，max，claude-code）。sudo L7 第 3（50.6% Adaptive/Max）。没有模型页的 Claude Opus 5.6 以 52.8% 居首，Fable 5.2 是 52.2%，第 2。WebDev 第三，1772 分（xHigh）。Supabase 无 Skills 第 5（77%），有 Skills 86%。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。",
+      "First on Android Bench 2.0 long-horizon at 40.0% (max, claude-code). 3rd on sudo L7 at 50.6% Adaptive/Max. Claude Opus 5.6, which has no model page, leads at 52.8%. Fable 5.2 is 52.2% at #2. Third on WebDev at 1772 (xHigh). 5th on Supabase without skills at 77%, 86% with skills. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero.",
     ),
     why: [
-      tx("Android 长程第一；sudo L7 第 2。做前端时比 Opus 少 44 分（1772 对 1816），价格是一半。", "Leads Android long-horizon and is 2nd on sudo L7. For frontend, 44 fewer WebDev points than Opus (1772 vs 1816) at half the price."),
+      tx("Android 长程第一；sudo L7 第 3。做前端时比 Opus 少 44 分（1772 对 1816），价格是一半。", "Leads Android long-horizon and is 3rd on sudo L7. For frontend, 44 fewer WebDev points than Opus (1772 vs 1816) at half the price."),
     ],
     whyNot: [
       tx("Android 长程平均耗时 70.7 小时、成本约 $1575。", "Android long-horizon averages 70.7 hours and about $1575."),
@@ -134,8 +134,8 @@ export const models: Model[] = [
     priceLabel: "$2 / $10",
     headlines: ["android-bench", "sudo-l7"],
     summary: tx(
-      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 9，33.9%。分数没变。Convex 有指南仍是 98.39，现在单独第 5。没有模型页的 GPT-6.3 Astra 重跑后是 97.98，第 6，不再并列。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 第 4（78%），有 Skills 81%。",
-      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 9th on sudo L7 at 33.9%. The score did not change. With Guidelines on Convex is still 98.39 and is now #5 alone. GPT-6.3 Astra, which has no model page, reran to 97.98 at #6, so the tie is gone. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. 4th on Supabase without skills at 78%, 81% with skills.",
+      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 10，33.9%。分数没变。Convex 有指南仍是 98.39，现在单独第 5。没有模型页的 GPT-6.3 Astra 重跑后是 97.98，第 6，不再并列。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 第 4（78%），有 Skills 81%。",
+      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 10th on sudo L7 at 33.9%. The score did not change. With Guidelines on Convex is still 98.39 and is now #5 alone. GPT-6.3 Astra, which has no model page, reran to 97.98 at #6, so the tie is gone. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. 4th on Supabase without skills at 78%, 81% with skills.",
     ),
     why: [tx("全栈、脚本和 Android 长程更看成本时，它是更划算的一档。", "When full-stack, scripting, or Android long-horizon work cares about cost, this is the cheaper tier.")],
     whyNot: [tx("不是任何一张活跃榜的第一名。纯前端 Opus 与 Sonnet 仍然更高。", "It is not first on an active board. Opus and Sonnet still score higher for frontend.")],
@@ -186,8 +186,8 @@ export const models: Model[] = [
     fetchedAt: "2026-11-12",
     headlines: ["lmarena-webdev", "convex-evals"],
     summary: tx(
-      "WebDev 正式第 1（xHigh，1826，1,445 票）。Next.js 全应用 pass@1 是另一张榜，页面日期 December 12，42%，第 1，Claude Code，成本 $7.46。pass@4 的 AGENTS.md 榜 high 档基线仍是 100%，与另外 6 行并列第 1，来源顺序第 7。sudo L7 第 1（Adaptive/Max，52.2%）。FrontierCode 当前 132 题 Main 的最高档仍是 xhigh 50.2%（精确值 0.5018），第 3。没有模型页的 Claude Opus 5.6 xhigh 精确值 0.576（页面 57.6%）第 1，Claude Sonnet 5.6 xhigh 精确值 0.5206（页面 52.1%）第 2。2026-10-28 的快照不和这张榜相减。当前 Convex 124 题无指南第 1，精确值 0.9610215053763441（显示 96.1，6 次，最近一次 2026-12-20 04:05:12 UTC）。有指南第 1，精确值仍是 0.9951612903225806（显示 99.52，5 次，最近一次仍是 2026-12-13 04:06:29 UTC）。有指南第 2 是 Argon 的新跑，精确值 0.9919354838709676（显示 99.19，3 次，2026-12-16 00:12:02 UTC）。没有模型页的 Neon 是第 3，精确值 0.9905913978494624（显示 99.06，6 次，2026-12-15 08:07:14 UTC）。两行精确值不同，不是并列。Opus 有指南仍是 0.9865591397849464（显示 98.66，3 次），第 4。112 题历史版本仍是无指南 95.54%（2026-11-12）和有指南 98.81%（3 次，精确值 0.9880952380952381）。那份历史榜 Argon 是 98.66%（10 次，精确值 0.9866071428571429），分差约 0.0015，不是有意义的胜出。不要把 112 题和 124 题相减。和 Fable 5.1 不是同一行。",
-      "Official #1 on WebDev (xHigh, 1826, 1,445 votes). On the separate Next.js full-app pass@1 board, dated December 12, it is #1 at 42% with Claude Code, at $7.46. On the pass@4 AGENTS.md board the high tier is still 100%, sharing #1 with six other rows; the source lists it seventh. First on sudo L7 (Adaptive/Max, 52.2%). On the current FrontierCode 132-task Main set its best effort is still xhigh at 50.2% (exact 0.5018), now #3. Claude Opus 5.6 xhigh is exact 0.576 (page 57.6%) at #1, and Claude Sonnet 5.6 xhigh is exact 0.5206 (page 52.1%) at #2. Neither has a model page. The 2026-10-28 snapshot is not subtracted from that board. On the current Convex 124-task board, No Guidelines is #1 at exactly 0.9610215053763441 (display 96.1, 6 runs, latest 2026-12-20 04:05:12 UTC). With Guidelines is still #1 at exactly 0.9951612903225806 (display 99.52, 5 runs, latest still 2026-12-13 04:06:29 UTC). With Guidelines #2 is a new Argon run at exactly 0.9919354838709676 (display 99.19, 3 runs, 2026-12-16 00:12:02 UTC). Neon, which has no model page, is #3 at exactly 0.9905913978494624 (display 99.06, 6 runs, 2026-12-15 08:07:14 UTC). The exact values differ, so they are not tied. Opus with guidelines is still exactly 0.9865591397849464 (display 98.66, 3 runs) at #4. The archived 112-task version is still 95.54% without guidelines (2026-11-12) and 98.81% with guidelines (3 runs, exact 0.9880952380952381). On that archive Argon is 98.66% (10 runs, exact 0.9866071428571429). The gap is about 0.0015, not a meaningful win. Do not subtract the 112-task scores from the 124-task scores. A different row from Fable 5.1.",
+      "WebDev 正式第 1（xHigh，1826，1,445 票）。Next.js 全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，44%，第 1，Claude Code，成本 $6.60。不能和上一份 16.5.1 快照相减。pass@4 的 AGENTS.md 榜 high 档基线仍是 100%，与另外 6 行并列第 1，来源顺序第 7。sudo L7 第 2（Adaptive/Max，52.2%）。没有模型页的 Claude Opus 5.6 是 52.8%，第 1。FrontierCode 当前 132 题 Main 的最高档仍是 xhigh 50.2%（精确值 0.5018），第 3。没有模型页的 Claude Opus 5.6 xhigh 精确值 0.576（页面 57.6%）第 1，Claude Sonnet 5.6 xhigh 精确值 0.5206（页面 52.1%）第 2。2026-10-28 的快照不和这张榜相减。当前 Convex 124 题无指南第 1，精确值 0.9610215053763441（显示 96.1，6 次，最近一次 2026-12-20 04:05:12 UTC）。有指南第 1，精确值仍是 0.9951612903225806（显示 99.52，5 次，最近一次仍是 2026-12-13 04:06:29 UTC）。有指南第 2 是 Argon 的新跑，精确值 0.9919354838709676（显示 99.19，3 次，2026-12-16 00:12:02 UTC）。没有模型页的 Neon 是第 3，精确值 0.9905913978494624（显示 99.06，6 次，2026-12-15 08:07:14 UTC）。两行精确值不同，不是并列。Opus 有指南仍是 0.9865591397849464（显示 98.66，3 次），第 4。112 题历史版本仍是无指南 95.54%（2026-11-12）和有指南 98.81%（3 次，精确值 0.9880952380952381）。那份历史榜 Argon 是 98.66%（10 次，精确值 0.9866071428571429），分差约 0.0015，不是有意义的胜出。不要把 112 题和 124 题相减。和 Fable 5.1 不是同一行。",
+      "Official #1 on WebDev (xHigh, 1826, 1,445 votes). On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is #1 at 44% with Claude Code, at $6.60. That score is not subtracted from the previous 16.5.1 snapshot. On the pass@4 AGENTS.md board the high tier is still 100%, sharing #1 with six other rows; the source lists it seventh. Second on sudo L7 (Adaptive/Max, 52.2%). Claude Opus 5.6, which has no model page, is #1 at 52.8%. On the current FrontierCode 132-task Main set its best effort is still xhigh at 50.2% (exact 0.5018), now #3. Claude Opus 5.6 xhigh is exact 0.576 (page 57.6%) at #1, and Claude Sonnet 5.6 xhigh is exact 0.5206 (page 52.1%) at #2. Neither has a model page. The 2026-10-28 snapshot is not subtracted from that board. On the current Convex 124-task board, No Guidelines is #1 at exactly 0.9610215053763441 (display 96.1, 6 runs, latest 2026-12-20 04:05:12 UTC). With Guidelines is still #1 at exactly 0.9951612903225806 (display 99.52, 5 runs, latest still 2026-12-13 04:06:29 UTC). With Guidelines #2 is a new Argon run at exactly 0.9919354838709676 (display 99.19, 3 runs, 2026-12-16 00:12:02 UTC). Neon, which has no model page, is #3 at exactly 0.9905913978494624 (display 99.06, 6 runs, 2026-12-15 08:07:14 UTC). The exact values differ, so they are not tied. Opus with guidelines is still exactly 0.9865591397849464 (display 98.66, 3 runs) at #4. The archived 112-task version is still 95.54% without guidelines (2026-11-12) and 98.81% with guidelines (3 runs, exact 0.9880952380952381). On that archive Argon is 98.66% (10 runs, exact 0.9866071428571429). The gap is about 0.0015, not a meaningful win. Do not subtract the 112-task scores from the 124-task scores. A different row from Fable 5.1.",
     ),
     why: [tx("WebDev 正式第 1。FrontierCode 当前 Main 最高档仍是 50.2%，第 3。124 题两列仍是第 1。无指南最近一次是 12-20，有指南最近一次仍是 12-13。不和 112 题相减。", "Official #1 on WebDev. Best effort on the current FrontierCode Main set is still 50.2%, at #3. Both 124-task columns are still #1. The latest No Guidelines run is Dec 20, and the latest With Guidelines run is still Dec 13. They are not subtracted from the 112-task scores.")],
     whyNot: [
@@ -317,8 +317,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "sudo L7 第 27，10.6%（High）。分数没变。Grok 4.7 是 12.2%，排在它前面。",
-      "27th on sudo L7 at 10.6% (High). The score did not change. Grok 4.7 is at 12.2%, ahead of this row.",
+      "sudo L7 第 28，10.6%（High）。分数没变。Grok 4.7 是 12.2%，排在它前面。",
+      "28th on sudo L7 at 10.6% (High). The score did not change. Grok 4.7 is at 12.2%, ahead of this row.",
     ),
     why: [tx("官方 sudo L7 榜收录了这一档。", "The official sudo L7 board includes this tier.")],
     whyNot: [tx("10.6% 离榜首的 45% 很远，不适合当作生产级判断的默认模型。", "10.6% is far from the 45% leaders. A poor default for production judgment.")],
@@ -397,8 +397,8 @@ export const models: Model[] = [
     fetchedAt: "2026-11-09",
     headlines: ["eqbench-creative-writing", "lmarena-webdev", "android-bench"],
     summary: tx(
-      "EQ-Bench Creative Writing v3 第 2（Elo 2169.8）。WebDev 第 13（max，1686）。Android Bench 2.0 长程第 9（max，24.0%，kimi-code，open weights）。sudo L7 与 Qwen 3.8 Max 并列第 17（16.7%）。分数没变。与 Kimi K3 不是同一行。",
-      "2nd on EQ-Bench Creative Writing v3 (Elo 2169.8). 13th on WebDev at max (1686). 9th on Android Bench 2.0 long-horizon at max (24.0%, kimi-code, open weights). Ties Qwen 3.8 Max at #17 on sudo L7 (16.7%). The score did not change. A different row from Kimi K3.",
+      "EQ-Bench Creative Writing v3 第 2（Elo 2169.8）。WebDev 第 13（max，1686）。Android Bench 2.0 长程第 9（max，24.0%，kimi-code，open weights）。sudo L7 与 Qwen 3.8 Max 并列第 18（16.7%）。分数没变。与 Kimi K3 不是同一行。",
+      "2nd on EQ-Bench Creative Writing v3 (Elo 2169.8). 13th on WebDev at max (1686). 9th on Android Bench 2.0 long-horizon at max (24.0%, kimi-code, open weights). Ties Qwen 3.8 Max at #18 on sudo L7 (16.7%). The score did not change. A different row from Kimi K3.",
     ),
     why: [
       tx("创意写作 Elo 紧贴榜首 Astra；WebDev 在第 13，Android 长程第 9。", "Creative Writing Elo sits just behind leader Astra; 13th on WebDev and 9th on Android long-horizon."),
@@ -416,8 +416,8 @@ export const models: Model[] = [
     context: "1M",
     priceLabel: "$3 / $15",
     summary: tx(
-      "Android Bench 1.0 第四，90.2%，成本 $112.9，但平均耗时 29.6 小时。WebDev 第二十，1658 分。2.0 长程第 21（max）12.0%。Next.js 全应用 pass@1 是另一张榜，4%，Pi，与 Grok 4.7、DeepSeek V4.1 Flash、GPT 6 Luna 并列第 7，来源顺序在 Grok 之后。",
-      "Fourth on Android Bench 1.0 at 90.2% and $112.9, with a 29.6 hour average. Twentieth on WebDev at 1658. 21st on 2.0 long-horizon (max) at 12.0%. On the separate Next.js full-app pass@1 board it is 4% with Pi, sharing #7 with Grok 4.7, DeepSeek V4.1 Flash, and GPT 6 Luna, listed after Grok.",
+      "Android Bench 1.0 第四，90.2%，成本 $112.9，但平均耗时 29.6 小时。WebDev 第二十，1658 分。2.0 长程第 21（max）12.0%。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。",
+      "Fourth on Android Bench 1.0 at 90.2% and $112.9, with a 29.6 hour average. Twentieth on WebDev at 1658. 21st on 2.0 long-horizon (max) at 12.0%. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero.",
     ),
     why: [tx("标准 Android 任务与头部几乎打平，成本低约三分之一。", "Nearly tied with the Android leaders, at about a third less cost.")],
     whyNot: [tx("29.6 小时约为 Claude Opus 5 的两倍多，不适合交互式开发。许可不是常见开源许可。", "29.6 hours is more than double Claude Opus 5, a poor fit for interactive work. The license is not a common open-source license.")],
@@ -431,7 +431,7 @@ export const models: Model[] = [
     licenseLabel: prop,
     context: "500K",
     priceLabel: "$2 / $6",
-    summary: tx("WebDev xhigh 1640 分，名次区间 23–27。上下文 500K，短于这张榜上的 1M 档。Next.js 全应用 pass@1 是另一张榜，4%，Pi，与 Kimi K3、DeepSeek V4.1 Flash、GPT 6 Luna 并列第 7，来源 Grok 在前。Convex 无指南是另一张榜，精确值仍是 0.7741935483870968（显示 77.42，1 次，2026-12-15 23:39:07 UTC），第 18。有指南还没有这一行。", "1640 on WebDev at xhigh, rank band 23–27. 500K context, shorter than the 1M tier. On the separate Next.js full-app pass@1 board it is 4% with Pi, sharing #7 with Kimi K3, DeepSeek V4.1 Flash, and GPT 6 Luna, and the source lists Grok first. On the separate Convex No Guidelines board it is still exactly 0.7741935483870968 (display 77.42, 1 run, 2026-12-15 23:39:07 UTC) at #18. The With Guidelines column does not have this row yet."),
+    summary: tx("WebDev xhigh 1640 分，名次区间 23–27。上下文 500K，短于这张榜上的 1M 档。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。Convex 无指南是另一张榜，精确值仍是 0.7741935483870968（显示 77.42，1 次，2026-12-15 23:39:07 UTC），第 18。有指南还没有这一行。", "1640 on WebDev at xhigh, rank band 23–27. 500K context, shorter than the 1M tier. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero. On the separate Convex No Guidelines board it is still exactly 0.7741935483870968 (display 77.42, 1 run, 2026-12-15 23:39:07 UTC) at #18. The With Guidelines column does not have this row yet."),
     why: [tx("token 价格 $2 / $6。", "Token price is $2 / $6.")],
     whyNot: [tx("名次区间宽，上下文也更短。", "The rank band is wide and the context is shorter.")],
   }),
@@ -535,7 +535,7 @@ export const models: Model[] = [
     vendorName: "Zhipu",
     license: "proprietary",
     licenseLabel: prop,
-    summary: tx("DeepSWE v1.1 Best（max）第 13，63.4%，平均单任务约 $0.48。Next.js 全应用 pass@1 是另一张榜，0%，与 Haiku 5.5 并列第 12，图表 Haiku 在前，成本 $0.58。图表没有写 harness。0% 是测到的 0。", "13th on DeepSWE v1.1 Best (max) at 63.4%, about $0.48 mean per task. On the separate Next.js full-app pass@1 board it is 0%, tied with Haiku 5.5 at #12, with Haiku first on the chart, at $0.58. The chart does not name a harness. 0% is a measured zero."),
+    summary: tx("DeepSWE v1.1 Best（max）第 13，63.4%，平均单任务约 $0.48。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。", "13th on DeepSWE v1.1 Best (max) at 63.4%, about $0.48 mean per task. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero."),
     why: [tx("DeepSWE 中前段，单任务成本明显低于同榜 GLM 5.3。", "Mid-front on DeepSWE, much cheaper per task than GLM 5.3 on that board.")],
     whyNot: [tx("和 GLM 5.3 不是同一行；更重的任务看完整档。", "A different row from GLM 5.3; use the full tier for heavier work.")],
   }),
@@ -549,7 +549,7 @@ export const models: Model[] = [
     context: "1M",
     priceLabel: "$0.30 / $1.20",
     fetchedAt: "2026-10-20",
-    summary: tx("Slop 全表第 4：来源 slop 28.35，页面 28，本站 72，人群 Elo 仍是 1580（52 局）。机械分仍是 22.3。来源从 32.49 到 28.35 是归一化。没有模型页的 GPT-6.2 Astra Pro 是第 1，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局），机械分仍是 16.4。页面默认会把 DeepSeek 这一行藏起来，本站保留。WebDev 和图生网页仍是 11 月 13 日快照。Android 长程第 17 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。Next.js 全应用 pass@1 是另一张榜，4%，Pi，与 Grok 4.7、Kimi K3、GPT 6 Luna 并列第 7，来源顺序在 Kimi 之后。", "4th on the full Slop table: source slop 28.35, page 28, this site 72, crowd Elo still 1580 (52 games). The mechanical score is still 22.3. The source move from 32.49 to 28.35 is normalization. GPT-6.2 Astra Pro, which has no model page, is #1 at source 18.11, Elo 1640 (37 games). Prose is #2 at source 19.70, Elo 1646 (82 games), mechanical score still 16.4. The page hides this DeepSeek row by default; this site keeps it. WebDev and image-to-webdev are still the Nov 13 snapshots. Android long-horizon #17 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT. On the separate Next.js full-app pass@1 board it is 4% with Pi, sharing #7 with Grok 4.7, Kimi K3, and GPT 6 Luna, listed after Kimi."),
+    summary: tx("Slop 全表第 4：来源 slop 28.35，页面 28，本站 72，人群 Elo 仍是 1580（52 局）。机械分仍是 22.3。来源从 32.49 到 28.35 是归一化。没有模型页的 GPT-6.2 Astra Pro 是第 1，来源 18.11，Elo 1640（37 局）。Prose 是第 2，来源仍是 19.70，Elo 1646（82 局），机械分仍是 16.4。页面默认会把 DeepSeek 这一行藏起来，本站保留。WebDev 和图生网页仍是 11 月 13 日快照。Android 长程第 17 是 DeepSeek V4.1 Flash 1017（high）17.3%。LMArena 这两档写的是 MIT。Next.js 全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，4%，Pi，与 GPT 6 Luna 并列第 7，来源 DeepSeek 在前。不能和上一份 16.5.1 快照相减。", "4th on the full Slop table: source slop 28.35, page 28, this site 72, crowd Elo still 1580 (52 games). The mechanical score is still 22.3. The source move from 32.49 to 28.35 is normalization. GPT-6.2 Astra Pro, which has no model page, is #1 at source 18.11, Elo 1640 (37 games). Prose is #2 at source 19.70, Elo 1646 (82 games), mechanical score still 16.4. The page hides this DeepSeek row by default; this site keeps it. WebDev and image-to-webdev are still the Nov 13 snapshots. Android long-horizon #17 is DeepSeek V4.1 Flash 1017 (high) at 17.3%. LMArena lists both dated tiers as MIT. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is 4% with Pi, sharing #7 with GPT 6 Luna, and the source lists DeepSeek first. That score is not subtracted from the previous 16.5.1 snapshot."),
     why: [tx("MIT，20261017 档在 WebDev 第 19。两档日期在原榜上分开保留。", "MIT. The 20261017 tier is 19th on WebDev. The two dated tiers stay separate on the source board.")],
     whyNot: [tx("融合表仍按既有 modelSlug 取这两档里名次更好的一行，没有新合成第三档。Android 那一行的 closed 标记不要改写成 MIT。", "The fused table still keeps the better rank of these two tiers under the existing model slug; no third tier was merged in. Do not rewrite the Android row's closed-weight mark as MIT.")],
   }),
@@ -658,8 +658,8 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "Next.js pass@4 当前榜第 12（high）86%，与 Kimi K3 并列，来源 Luna 在前。有 AGENTS.md 为 96%。全应用 pass@1 是另一张榜，4%，与 Grok 4.7、Kimi K3、DeepSeek V4.1 Flash 并列第 7，图表没写 harness，成本 $0.09，CI 1%–20%。Supabase 无 Skills 第 6（70%），有 Skills 77%。Android 长程第 22（default），10.7%，跑分成本 $5.3。",
-      "12th on the current Next.js pass@4 board at high with 86%, tied with Kimi K3 and listed first. 96% with AGENTS.md. On the separate full-app pass@1 board it is 4%, sharing #7 with Grok 4.7, Kimi K3, and DeepSeek V4.1 Flash. The chart does not name a harness. Cost is $0.09, CI 1%–20%. 6th on Supabase without skills at 70%, 77% with skills. 22nd on the Android long board (default) at 10.7%, run cost $5.3.",
+      "Next.js pass@4 当前榜第 12（high）86%，与 Kimi K3 并列，来源 Luna 在前。有 AGENTS.md 为 96%。全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，4%，Codex，与 DeepSeek V4.1 Flash 并列第 7，来源 DeepSeek 在前，成本 $0.10，CI 1%–14%。不能和上一份 16.5.1 快照相减。Supabase 无 Skills 第 6（70%），有 Skills 77%。Android 长程第 22（default），10.7%，跑分成本 $5.3。",
+      "12th on the current Next.js pass@4 board at high with 86%, tied with Kimi K3 and listed first. 96% with AGENTS.md. On the separate full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is 4% with Codex, sharing #7 with DeepSeek V4.1 Flash, and the source lists DeepSeek first. Cost is $0.10, CI 1%–14%. That score is not subtracted from the previous 16.5.1 snapshot. 6th on Supabase without skills at 70%, 77% with skills. 22nd on the Android long board (default) at 10.7%, run cost $5.3.",
     ),
     why: [
       tx("Next.js 基线 86%，成本 $0.011。有 AGENTS.md 为 96%。", "Next.js baseline is 86% at $0.011. With AGENTS.md it is 96%."),
@@ -701,8 +701,8 @@ export const models: Model[] = [
     licenseLabel: prop,
     headlines: ["slop-index"],
     summary: tx(
-      "The Slop Index 反转后第 35（来源 slop 43.24，页面 43，本站 57）。机械轴没变。Elo 1477 到 1487（61 到 64 局）。来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro。Next.js 全应用 pass@1 是另一张榜，0%，与 GLM 5.3 Flash 并列第 12，图表 Haiku 在前，成本 $0.34，CI 0%–14%。图表没有写 harness。0% 是测到的 0。Android Bench 2.0 长程第 16（max，20.7%，claude-code），分数没变。当前 Convex 124 题无指南新跑为 0.7923387096774193（显示 79.23，4 次，2026-12-19 02:05:21 UTC），第 14。Muse Wonder 新跑为 0.784274193548387（显示 78.43，4 次），第 17。有指南第 15，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
-      "35th on The Slop Index after inversion (source slop 43.24, page 43, this site 57). The mechanical axes did not change. Elo moved from 1477 to 1487 (61 to 64 games). First in source order is GPT-6.2 Astra Pro, which has no model page. On the separate Next.js full-app pass@1 board it is 0%, tied with GLM 5.3 Flash at #12 and listed first on the chart, at $0.34, CI 0%–14%. The chart does not name a harness. 0% is a measured zero. 16th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). The score did not change. On the current Convex 124-task board, No Guidelines is a new run at 0.7923387096774193 (display 79.23, 4 runs, 2026-12-19 02:05:21 UTC) at #14. Muse Wonder is a new run at 0.784274193548387 (display 78.43, 4 runs) at #17. With guidelines it is #15, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
+      "The Slop Index 反转后第 35（来源 slop 43.24，页面 43，本站 57）。机械轴没变。Elo 1477 到 1487（61 到 64 局）。来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro。Next.js 全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，0%，Claude Code，第 9，成本 $0.22，CI 0%–7%。0% 是测到的 0。不能和上一份 16.5.1 快照相减。Android Bench 2.0 长程第 16（max，20.7%，claude-code），分数没变。当前 Convex 124 题无指南新跑为 0.7923387096774193（显示 79.23，4 次，2026-12-19 02:05:21 UTC），第 14。Muse Wonder 新跑为 0.784274193548387（显示 78.43，4 次），第 17。有指南第 15，精确值仍是 0.9193548387096774（显示 91.94，2 次）。112 题有指南快照仍是第 21（显示 90.09），那是另一版本，不相减。",
+      "35th on The Slop Index after inversion (source slop 43.24, page 43, this site 57). The mechanical axes did not change. Elo moved from 1477 to 1487 (61 to 64 games). First in source order is GPT-6.2 Astra Pro, which has no model page. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is 0% with Claude Code at #9, at $0.22, CI 0%–7%. 0% is a measured zero. That score is not subtracted from the previous 16.5.1 snapshot. 16th on Android Bench 2.0 long-horizon (max, 20.7%, claude-code). The score did not change. On the current Convex 124-task board, No Guidelines is a new run at 0.7923387096774193 (display 79.23, 4 runs, 2026-12-19 02:05:21 UTC) at #14. Muse Wonder is a new run at 0.784274193548387 (display 78.43, 4 runs) at #17. With guidelines it is #15, still exactly 0.9193548387096774 (display 91.94, 2 runs). The 112-task with-guidelines snapshot is still #21 (display 90.09). That is another version and is not subtracted.",
     ),
     why: [
       tx("写文档主榜反转后看现场综合分；token 价格 $0.3。Slop 来源顺序第 1 是没有模型页的 GPT-6.2 Astra Pro。机械轴没变。", "The inverted docs board follows the live composite; token price $0.3. On the full Slop table, first in source order is GPT-6.2 Astra Pro, which has no model page. The mechanical axes did not change."),

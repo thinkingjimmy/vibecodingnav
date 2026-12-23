@@ -9,6 +9,15 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-22 晚
+
+### 变更
+
+- LMArena WebDev 没有改。公开页、`arena.ai/leaderboard/code/webdev` 和 `arena.ai/leaderboard/webdev.json` 仍是 Cloudflare 403，普通无头浏览器也是 Attention Required。没有完整 176 行表。监测的 Dec 21、1,158,475 票、176 个模型，以及前 15 名和帕累托前沿，都没有写入。快照仍是 2026-11-13 的 159 行。
+- sudo L7 公开主榜从 29 行增到 30 行。新增 Claude Opus 5.6（Adaptive/Max）52.8%，第 1，没有模型页。Fable 5.2 仍是 52.2%，第 2。其余 29 行分数没变，名次都往后移 1。GPT 6.2 Astra、Gemini 4 Neon、Gemini Helium 仍都是 38.3%，三行并列第 6，来源顺序是 Astra、Neon、Helium。
+- Next.js 全应用 pass@1 换成 December 22, 2026。口径改成 Next.js 16.5（16.5.1 和 16.5.3）的共同任务，9 行。不能和上一份 16.5.1 快照相减。Fable 5.2 是 44%，第 1。没有模型页的 Opus 5.6 是 42%，第 2；Sonnet 5.6 是 27%，第 3。Neon 与 GPT 6.2 Sol 都是 15%，并列第 5，来源 Neon 在前，Neon 的 harness 是 Pi。DeepSeek 与 Luna 都是 4%，并列第 7，来源 DeepSeek 在前。Haiku 是 0%，第 9。GPT 6.2 Astra、Opus 5.5、Grok 4.7、Kimi K3、Sonnet 5.5、GLM 5.3 Flash 不在新表里，不是 0 分。pass@4 的 AGENTS.md 榜仍是 December 12, 2026，没改。综合分仍用 pass@4。
+- sudo L7 的榜首从 52.2 换成 52.8，Web 和 Android 的综合分按新榜首重新归一化。
+
 ## 2026-12-22
 
 ### 变更

@@ -53,7 +53,7 @@ describe("composite method C", () => {
       [1, "claude-opus-5-5", 93],
       [2, "claude-fable-5-2", 91],
       [3, "claude-sonnet-5-5", 86],
-      [4, "gpt-6-astra", 82],
+      [4, "gpt-6-astra", 81],
       [5, "claude-fable-5-1", 76],
     ]);
     expect(all.find((row) => row.key === "model:claude-fable-5-2")?.homeEligible).toBe(true);
@@ -63,7 +63,7 @@ describe("composite method C", () => {
       [1, 100],
       [1, 100],
       [1, 100],
-      [3, 88],
+      [4, 87],
       null,
       [4, 82],
     ]);
@@ -76,14 +76,14 @@ describe("composite method C", () => {
     console.log("Android top-5 composite:", rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display]));
     expect(rows.map((row) => [row.rank, row.key.replace(/^model:/, ""), row.display])).toEqual([
       [1, "claude-fable-5-2", 95],
-      [2, "claude-sonnet-5-5", 91],
+      [2, "claude-sonnet-5-5", 90],
       [3, "claude-opus-5-5", 88],
       [4, "label:Gemini 4 Neon", 80],
-      [5, "gpt-6-astra", 76],
+      [5, "gpt-6-astra", 75],
     ]);
     expect(rows[0]?.cells.map((cell) => cell ? [cell.rank, Math.round(cell.normalized)] : null)).toEqual([
       [1, 100],
-      [1, 100],
+      [2, 99],
       null,
       [3, 87],
     ]);
@@ -192,7 +192,7 @@ describe("composite method C", () => {
       "claude-fable-5-1",
     ]);
     expect(web?.fusion.rows.find((row) => row.slug === "claude-opus-5-5")?.cells.map((cell) => cell?.rank ?? null)).toEqual([
-      2, 1, 3, null, 4, 1, 1,
+      2, 1, 4, null, 4, 1, 1,
     ]);
 
     const home = getHome("zh").cards;
@@ -200,13 +200,13 @@ describe("composite method C", () => {
       ["Claude Opus 5.5", "93"],
       ["Claude Fable 5.2", "91"],
       ["Claude Sonnet 5.5", "86"],
-      ["GPT-6 Astra", "82"],
+      ["GPT-6 Astra", "81"],
       ["Claude Fable 5.1", "76"],
     ]);
     expect(home[0]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual([
       "#2 · 97",
       "#1 · 100",
-      "#3 · 88",
+      "#4 · 87",
       "—",
     "#4 · 82",
     "#1 · 100",
@@ -216,13 +216,13 @@ describe("composite method C", () => {
     expect(home[0]?.rows.every((row) => !("boards" in row && row.boards))).toBe(true);
     expect(home[1]?.rows.map((row) => [row.name, row.score])).toEqual([
       ["Claude Fable 5.2", "95"],
-      ["Claude Sonnet 5.5", "91"],
+      ["Claude Sonnet 5.5", "90"],
       ["Claude Opus 5.5", "88"],
-      ["GPT-6 Astra", "76"],
+      ["GPT-6 Astra", "75"],
       ["GPT-6.1 Sol", "71"],
     ]);
     expect(home[1]?.rows[0]?.unit).toBeUndefined();
-    expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#1 · 100", "—", "#3 · 87"]);
+    expect(home[1]?.rows[0]?.detail?.boards.map((board) => board.value)).toEqual(["#1 · 100", "#2 · 99", "—", "#3 · 87"]);
     expect(home[2]?.rows.map((row) => row.score)).toEqual(["92", "89", "86", "82", "79"]);
     expect(home[3]?.rows[0]).toMatchObject({ name: "Kimi K3.1 Pro", score: "81" });
     expect(home[3]?.rows.map((row) => [row.name, row.score]).slice(0, 4)).toEqual([

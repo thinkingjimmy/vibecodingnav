@@ -12,6 +12,15 @@ export const changes: ChangeEntry[] = [
   {
     date: "12-22",
     kind: "board",
+    source: "surgehq.ai / nextjs.org",
+    text: tx(
+      "**sudo 与 Next.js 全应用**：基线是 90bbb37。WebDev 公开页、code/webdev 和 webdev.json 仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。没有完整 176 行表。sudo 主榜 30 行。新增没有模型页的 Claude Opus 5.6（Adaptive/Max）52.8%，第 1。Fable 5.2 仍是 52.2%，第 2。其余分数没变。GPT 6.2 Astra、Neon、Helium 仍都是 38.3%，并列第 6，来源 Astra、Neon、Helium。Next.js 全应用 pass@1 换成 December 22。口径改成 Next.js 16.5（16.5.1 和 16.5.3）共同任务，9 行，不能和上一份 16.5.1 快照相减。Fable 44%，第 1。没有模型页的 Opus 5.6 42%，第 2；Sonnet 5.6 27%，第 3。Neon 与 GPT 6.2 Sol 都是 15%，并列第 5，Neon 用 Pi。Haiku 0%，第 9。六行不在新表里，不是 0 分。pass@4 仍是 December 12，没改，综合分仍用它。sudo 榜首变了，Web 和 Android 综合分按新榜首归一化。",
+      "**sudo and Next.js full-app**: the baseline is 90bbb37. The WebDev page, code/webdev, and webdev.json are still Cloudflare 403, so the Nov 13 snapshot of 159 rows was not changed. There was no complete 176-row table. The sudo main board has 30 rows. New row: Claude Opus 5.6 (Adaptive/Max) at 52.8%, #1, with no model page. Fable 5.2 is still 52.2% at #2. The other scores did not change. GPT 6.2 Astra, Neon, and Helium are still all 38.3% and share #6, in source order Astra, Neon, Helium. The Next.js full-app pass@1 board is now December 22. The scope is the Next.js 16.5 common tasks (16.5.1 and 16.5.3), 9 rows, and these scores are not subtracted from the previous 16.5.1 snapshot. Fable is 44% at #1. Opus 5.6 is 42% at #2 and Sonnet 5.6 is 27% at #3. Neither has a model page. Neon and GPT 6.2 Sol both score 15% and share #5. Neon uses Pi. Haiku is 0% at #9. Six rows are not on the new table. That is not a zero. The pass@4 board is still December 12 and was not changed. The composite still uses it. The sudo leader changed, so Web and Android composites renormalize to the new leader.",
+    ),
+  },
+  {
+    date: "12-22",
+    kind: "board",
     source: "cognition.com / convex.dev",
     text: tx(
       "**FrontierCode 与 Convex**：基线是 12-21 的 0b59836。WebDev 公开页、code/webdev 和 webdev.json 仍是 Cloudflare 403，11 月 13 日的 159 行快照没改。没有完整 175 行表，前 15 名和帕累托前沿也没写入。FrontierCode 仍是 132 题，163 行。页面 changelog 写 Dec 20, 2026：Added Claude Opus 5.6 and Claude Sonnet 5.6。Opus 5.6 xhigh 精确值 0.576（页面 57.6%），第 1。Sonnet 5.6 xhigh 精确值 0.5206（页面 52.1%），第 2。两行没有模型页。Fable xhigh 仍是 0.5018，第 3。10-28 快照没动。Convex 仍是 124 题，同一哈希。有指南 38 行，没有新增。GPT-6.3 Astra 重跑后不再和 GPT-6.1 Sol 并列第 5，现在单独第 6。无指南 42 行。新增没有模型页的 Opus 5.6（0.9596774193548387，第 2）、Sonnet 5.6（0.9435483870967742，第 3）、Muse Ember 1.1（0.6048387096774194，第 28）。无指南 Fable 新跑为 0.9610215053763441，仍是第 1。112 题归档没动。不进综合分。新榜首会让 FrontierCode 的归一化变，场景前五要按新综合分看。",
