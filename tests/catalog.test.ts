@@ -226,7 +226,7 @@ describe("picks", () => {
       ["current", 24],
       ["sudo", 30],
       ["deepswe", 28],
-      ["frontiercode", 163],
+      ["frontiercode", 166],
     ]);
     expect(android?.boards[0]?.rows.map((row) => [row.rank, row.name, row.agent, row.effort, row.score, row.ci, row.completion, row.latency, row.price])).toEqual([
       [1, "Claude Fable 5.2", "claude-code", "max", "40.0", "24.0–54.7", "87.7", "84.3", "$2989.6"],
@@ -407,7 +407,7 @@ describe("picks", () => {
       null,
       null,
       3,
-      21,
+      22,
     ]);
     expect(opus55?.cells.map((cell) => cell?.rank ?? null)).toEqual([3, 4, null, 4]);
     expect(opus55).toMatchObject({ compositeLabel: "88", count: 3, total: 4 });
@@ -449,7 +449,13 @@ describe("picks", () => {
       "/zh/scenarios/android-app/",
       "/zh/scenarios/cli-devops/",
     ]);
-    expect(getBenchmark("zh", "frontiercode")?.leaderboard).toHaveLength(163);
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard).toHaveLength(166);
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "DeepSeek V4.1 Flash 1214" && row.effort === "max")).toMatchObject({
+      rank: 18,
+      score: "30.0%",
+      agent: "devin-cli",
+    });
+    expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "DeepSeek V4.1 Flash 1214" && row.effort === "max")?.href).toBe("/zh/models/deepseek-v4-1-flash/");
     expect(getBenchmark("zh", "frontiercode")?.leaderboard?.find((row) => row.name === "Gemini Helium" && row.effort === "xhigh")).toMatchObject({
       rank: 15,
       score: "37.0%",
@@ -560,10 +566,10 @@ describe("picks", () => {
     expect(uplift.find((row) => row.name === "Claude Sonnet 5.5")?.delta).toBe("+9.0");
 
     const convex = getItem("en", "library", "convex")?.evalView;
-    expect(convex?.rows).toHaveLength(42);
+    expect(convex?.rows).toHaveLength(43);
     expect(convex?.rows.map((row) => row.name).slice(0, 8)).toEqual([
-      "Claude Fable 5.2",
       "Claude Opus 5.6",
+      "Claude Fable 5.2",
       "Claude Sonnet 5.6",
       "GPT-6.3 Astra",
       "GPT-6.2 Astra",
@@ -571,9 +577,12 @@ describe("picks", () => {
       "Gemini 4 Neon",
       "GPT-6.1 Sol",
     ]);
-    expect(convex?.rows[0]).toMatchObject({ baseline: "96.1", assisted: "99.52", rank: 1, delta: "+3.42" });
-    expect(convex?.rows[1]?.href).toBeUndefined();
+    expect(convex?.rows[0]).toMatchObject({ baseline: "96.37", rank: 1 });
+    expect(convex?.rows[0]?.href).toBeUndefined();
+    expect(convex?.rows[1]).toMatchObject({ name: "Claude Fable 5.2", baseline: "96.1", assisted: "99.52", rank: 2 });
     expect(convex?.rows[2]?.href).toBeUndefined();
+    expect(convex?.rows.find((row) => row.name === "Mistral 5 Flash")).toMatchObject({ baseline: "67.74", rank: 25 });
+    expect(convex?.rows.find((row) => row.name === "Mistral 5 Flash")?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.86", assisted: "98.66" });
     expect(convex?.rows[0]?.web).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Amazon Ergo")?.href).toBeUndefined();
@@ -633,7 +642,8 @@ describe("picks", () => {
     expect(archivedConvex?.archived).toBe(true);
     expect(archivedConvex?.evalBoard?.showWeb).toBe(true);
     expect(archivedConvex?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.54", assisted: "98.81" });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "96.1", assisted: "99.52", rank: 1 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "96.1", assisted: "99.52", rank: 2 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Opus 5.6")).toMatchObject({ baseline: "96.37", rank: 1 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ baseline: "90.52", assisted: "99.19", rank: 9 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "90.78", assisted: "99.06", rank: 7 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Grok 4.7")).toMatchObject({ baseline: "77.42", rank: 18 });

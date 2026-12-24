@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-24",
+    kind: "board",
+    source: "cognition.com / convex.dev",
+    text: tx(
+      "**FrontierCode 与 Convex 无指南**：基线是 42fe714。WebDev 和图片转网页公开页仍是 Cloudflare 403，11 月 13 日的快照没改。没有完整 177 行表，也没有完整 75 行表。FrontierCode 41 个模型、166 行。新增 DeepSeek V4.1 Flash 1214，Devin CLI，max 精确值 0.3003（页面 30.0%），第 18，映射到已有模型页，和 1017 分开。其余 163 行格子没变。榜首仍是没有模型页的 Opus 5.6。Convex 仍是 124 题同一哈希。有指南 38 行没改。无指南 43 行。新增没有模型页的 Mistral 5 Flash，精确值 0.6774193548387096，第 25，不和并列第 23 的两行同分。没有模型页的 Opus 5.6 新跑为 0.9637096774193549，第 1。Fable 精确值没变，第 2。不进综合分。场景前五没变。",
+      "**FrontierCode and Convex No Guidelines**: the baseline is 42fe714. The WebDev and image-to-webdev pages are still Cloudflare 403, so the Nov 13 snapshots were not changed. There was no complete 177-row table and no complete 75-row table. FrontierCode has 41 models and 166 rows. New row: DeepSeek V4.1 Flash 1214, Devin CLI, max exact 0.3003 (page 30.0%) at #18, mapped to the existing model page and kept separate from 1017. The other 163 rows did not change. The leader is still Claude Opus 5.6, which has no model page. Convex is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines has 43 rows. New row: Mistral 5 Flash, which has no model page, at exactly 0.6774193548387096, #25, not tied with the two rows that share #23. Opus 5.6, which has no model page, is a new run at 0.9637096774193549 and is #1. Fable's exact value did not change, and it is #2. Convex does not enter the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-22",
     kind: "board",
     source: "surgehq.ai / nextjs.org",

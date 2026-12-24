@@ -999,6 +999,45 @@
   },
   {
     "rank": 18,
+    "label": "DeepSeek V4.1 Flash 1214",
+    "effort": "low",
+    "agent": "devin-cli",
+    "score": 22.9,
+    "scoreText": "22.9%",
+    "passRate": "25.6%",
+    "flagRate": "0.2%",
+    "runCost": "$0.25",
+    "tokens": "43.9k",
+    "modelSlug": "deepseek-v4-1-flash"
+  },
+  {
+    "rank": 18,
+    "label": "DeepSeek V4.1 Flash 1214",
+    "effort": "high",
+    "agent": "devin-cli",
+    "score": 26.2,
+    "scoreText": "26.2%",
+    "passRate": "29.5%",
+    "flagRate": "0.2%",
+    "runCost": "$0.37",
+    "tokens": "60.6k",
+    "modelSlug": "deepseek-v4-1-flash"
+  },
+  {
+    "rank": 18,
+    "label": "DeepSeek V4.1 Flash 1214",
+    "effort": "max",
+    "agent": "devin-cli",
+    "score": 30,
+    "scoreText": "30.0%",
+    "passRate": "33.7%",
+    "flagRate": "0.3%",
+    "runCost": "$0.56",
+    "tokens": "87.0k",
+    "modelSlug": "deepseek-v4-1-flash"
+  },
+  {
+    "rank": 19,
     "label": "Claude Haiku 5.5",
     "effort": "low",
     "agent": "claude-code",
@@ -1011,7 +1050,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "label": "Claude Haiku 5.5",
     "effort": "medium",
     "agent": "claude-code",
@@ -1024,7 +1063,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "label": "Claude Haiku 5.5",
     "effort": "high",
     "agent": "claude-code",
@@ -1037,7 +1076,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "label": "Claude Haiku 5.5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -1050,7 +1089,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "label": "Claude Haiku 5.5",
     "effort": "max",
     "agent": "claude-code",
@@ -1063,7 +1102,7 @@
     "modelSlug": "claude-haiku-5-5"
   },
   {
-    "rank": 19,
+    "rank": 20,
     "label": "Grok 4.7",
     "effort": "low",
     "agent": "grok-build",
@@ -1076,7 +1115,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 19,
+    "rank": 20,
     "label": "Grok 4.7",
     "effort": "medium",
     "agent": "grok-build",
@@ -1089,7 +1128,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 19,
+    "rank": 20,
     "label": "Grok 4.7",
     "effort": "high",
     "agent": "grok-build",
@@ -1102,7 +1141,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 19,
+    "rank": 20,
     "label": "Grok 4.7",
     "effort": "xhigh",
     "agent": "grok-build",
@@ -1115,7 +1154,7 @@
     "modelSlug": "grok-4-7"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "label": "GPT-5.6 Sol",
     "effort": "low",
     "agent": "codex",
@@ -1128,7 +1167,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "label": "GPT-5.6 Sol",
     "effort": "medium",
     "agent": "codex",
@@ -1141,7 +1180,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "label": "GPT-5.6 Sol",
     "effort": "high",
     "agent": "codex",
@@ -1154,7 +1193,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "label": "GPT-5.6 Sol",
     "effort": "xhigh",
     "agent": "codex",
@@ -1167,7 +1206,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "label": "GPT-5.6 Sol",
     "effort": "max",
     "agent": "codex",
@@ -1180,7 +1219,7 @@
     "modelSlug": "gpt-5-6-sol"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "label": "Claude Opus 5",
     "effort": "low",
     "agent": "claude-code",
@@ -1193,7 +1232,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "label": "Claude Opus 5",
     "effort": "medium",
     "agent": "claude-code",
@@ -1206,7 +1245,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "label": "Claude Opus 5",
     "effort": "high",
     "agent": "claude-code",
@@ -1219,7 +1258,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "label": "Claude Opus 5",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -1232,7 +1271,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "label": "Claude Opus 5",
     "effort": "max",
     "agent": "claude-code",
@@ -1245,7 +1284,7 @@
     "modelSlug": "claude-opus-5"
   },
   {
-    "rank": 22,
+    "rank": 23,
     "label": "Gemini 4 Argon",
     "effort": "low",
     "agent": "devin-cli",
@@ -1258,7 +1297,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 22,
+    "rank": 23,
     "label": "Gemini 4 Argon",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1271,7 +1310,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 22,
+    "rank": 23,
     "label": "Gemini 4 Argon",
     "effort": "high",
     "agent": "devin-cli",
@@ -1284,7 +1323,7 @@
     "modelSlug": "gemini-4-argon"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "label": "Muse Wonder 1.0",
     "effort": "low",
     "agent": "muse-code",
@@ -1297,7 +1336,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "label": "Muse Wonder 1.0",
     "effort": "medium",
     "agent": "muse-code",
@@ -1310,7 +1349,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "label": "Muse Wonder 1.0",
     "effort": "high",
     "agent": "muse-code",
@@ -1323,7 +1362,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "label": "Muse Wonder 1.0",
     "effort": "xhigh",
     "agent": "muse-code",
@@ -1336,7 +1375,7 @@
     "modelSlug": "muse-wonder"
   },
   {
-    "rank": 24,
+    "rank": 25,
     "label": "SWE-2",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1348,7 +1387,7 @@
     "tokens": "28.7k"
   },
   {
-    "rank": 24,
+    "rank": 25,
     "label": "SWE-2",
     "effort": "high",
     "agent": "devin-cli",
@@ -1360,7 +1399,7 @@
     "tokens": "68.5k"
   },
   {
-    "rank": 24,
+    "rank": 25,
     "label": "SWE-2",
     "effort": "max",
     "agent": "devin-cli",
@@ -1372,7 +1411,7 @@
     "tokens": "97.6k"
   },
   {
-    "rank": 25,
+    "rank": 26,
     "label": "SWE-2 Flash",
     "effort": "low",
     "agent": "devin-cli",
@@ -1384,7 +1423,7 @@
     "tokens": "95.8k"
   },
   {
-    "rank": 25,
+    "rank": 26,
     "label": "SWE-2 Flash",
     "effort": "max",
     "agent": "devin-cli",
@@ -1396,7 +1435,7 @@
     "tokens": "91.1k"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "label": "GPT-5.5",
     "effort": "low",
     "agent": "codex",
@@ -1409,7 +1448,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "label": "GPT-5.5",
     "effort": "medium",
     "agent": "codex",
@@ -1422,7 +1461,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "label": "GPT-5.5",
     "effort": "high",
     "agent": "codex",
@@ -1435,7 +1474,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "label": "GPT-5.5",
     "effort": "xhigh",
     "agent": "codex",
@@ -1448,7 +1487,7 @@
     "modelSlug": "gpt-5-5"
   },
   {
-    "rank": 27,
+    "rank": 28,
     "label": "GPT-6 Luna",
     "effort": "low",
     "agent": "codex",
@@ -1461,7 +1500,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 27,
+    "rank": 28,
     "label": "GPT-6 Luna",
     "effort": "medium",
     "agent": "codex",
@@ -1474,7 +1513,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 27,
+    "rank": 28,
     "label": "GPT-6 Luna",
     "effort": "high",
     "agent": "codex",
@@ -1487,7 +1526,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 27,
+    "rank": 28,
     "label": "GPT-6 Luna",
     "effort": "xhigh",
     "agent": "codex",
@@ -1500,7 +1539,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 27,
+    "rank": 28,
     "label": "GPT-6 Luna",
     "effort": "max",
     "agent": "codex",
@@ -1513,7 +1552,7 @@
     "modelSlug": "gpt-6-luna"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "none",
     "agent": "devin-cli",
@@ -1525,7 +1564,7 @@
     "tokens": "62.6k"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "low",
     "agent": "devin-cli",
@@ -1537,7 +1576,7 @@
     "tokens": "36.9k"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1549,7 +1588,7 @@
     "tokens": "59.2k"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "high",
     "agent": "devin-cli",
@@ -1561,7 +1600,7 @@
     "tokens": "89.7k"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -1573,7 +1612,7 @@
     "tokens": "100.2k"
   },
   {
-    "rank": 28,
+    "rank": 29,
     "label": "Inkling 2 Small",
     "effort": "max",
     "agent": "devin-cli",
@@ -1585,7 +1624,7 @@
     "tokens": "95.4k"
   },
   {
-    "rank": 29,
+    "rank": 30,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "low",
     "agent": "devin-cli",
@@ -1598,7 +1637,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 29,
+    "rank": 30,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "high",
     "agent": "devin-cli",
@@ -1611,7 +1650,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 29,
+    "rank": 30,
     "label": "DeepSeek V4.1 Flash 1017",
     "effort": "max",
     "agent": "devin-cli",
@@ -1624,7 +1663,7 @@
     "modelSlug": "deepseek-v4-1-flash"
   },
   {
-    "rank": 30,
+    "rank": 31,
     "label": "GLM 5.3",
     "effort": "low",
     "agent": "devin-cli",
@@ -1637,7 +1676,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 30,
+    "rank": 31,
     "label": "GLM 5.3",
     "effort": "high",
     "agent": "devin-cli",
@@ -1650,7 +1689,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 30,
+    "rank": 31,
     "label": "GLM 5.3",
     "effort": "max",
     "agent": "devin-cli",
@@ -1663,7 +1702,7 @@
     "modelSlug": "glm-5-3"
   },
   {
-    "rank": 31,
+    "rank": 32,
     "label": "Kimi K3.1 Pro",
     "effort": "low",
     "agent": "devin-cli",
@@ -1676,7 +1715,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 31,
+    "rank": 32,
     "label": "Kimi K3.1 Pro",
     "effort": "high",
     "agent": "devin-cli",
@@ -1689,7 +1728,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 31,
+    "rank": 32,
     "label": "Kimi K3.1 Pro",
     "effort": "max",
     "agent": "devin-cli",
@@ -1702,7 +1741,7 @@
     "modelSlug": "kimi-k3-1-pro"
   },
   {
-    "rank": 32,
+    "rank": 33,
     "label": "Mistral Large 4",
     "effort": "low",
     "agent": "mistral-vibe",
@@ -1714,7 +1753,7 @@
     "tokens": "28.4k"
   },
   {
-    "rank": 32,
+    "rank": 33,
     "label": "Mistral Large 4",
     "effort": "medium",
     "agent": "mistral-vibe",
@@ -1726,7 +1765,7 @@
     "tokens": "51.2k"
   },
   {
-    "rank": 32,
+    "rank": 33,
     "label": "Mistral Large 4",
     "effort": "high",
     "agent": "mistral-vibe",
@@ -1738,7 +1777,7 @@
     "tokens": "88.1k"
   },
   {
-    "rank": 33,
+    "rank": 34,
     "label": "Kimi K3",
     "effort": "low",
     "agent": "devin-cli",
@@ -1751,7 +1790,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 33,
+    "rank": 34,
     "label": "Kimi K3",
     "effort": "high",
     "agent": "devin-cli",
@@ -1764,7 +1803,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 33,
+    "rank": 34,
     "label": "Kimi K3",
     "effort": "max",
     "agent": "devin-cli",
@@ -1777,7 +1816,7 @@
     "modelSlug": "kimi-k3"
   },
   {
-    "rank": 34,
+    "rank": 35,
     "label": "SWE-1.7",
     "effort": "na",
     "agent": "devin-cli",
@@ -1789,7 +1828,7 @@
     "tokens": "89.3k"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "label": "Claude Opus 4.8",
     "effort": "low",
     "agent": "claude-code",
@@ -1802,7 +1841,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "label": "Claude Opus 4.8",
     "effort": "medium",
     "agent": "claude-code",
@@ -1815,7 +1854,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "label": "Claude Opus 4.8",
     "effort": "high",
     "agent": "claude-code",
@@ -1828,7 +1867,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "label": "Claude Opus 4.8",
     "effort": "xhigh",
     "agent": "claude-code",
@@ -1841,7 +1880,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 35,
+    "rank": 36,
     "label": "Claude Opus 4.8",
     "effort": "max",
     "agent": "claude-code",
@@ -1854,7 +1893,7 @@
     "modelSlug": "claude-opus-4-8"
   },
   {
-    "rank": 36,
+    "rank": 37,
     "label": "GLM 5.3 Flash",
     "effort": "low",
     "agent": "devin-cli",
@@ -1867,7 +1906,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 36,
+    "rank": 37,
     "label": "GLM 5.3 Flash",
     "effort": "high",
     "agent": "devin-cli",
@@ -1880,7 +1919,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 36,
+    "rank": 37,
     "label": "GLM 5.3 Flash",
     "effort": "max",
     "agent": "devin-cli",
@@ -1893,7 +1932,7 @@
     "modelSlug": "glm-5-3-flash"
   },
   {
-    "rank": 37,
+    "rank": 38,
     "label": "Muse Spark Open",
     "effort": "low",
     "agent": "devin-cli",
@@ -1905,7 +1944,7 @@
     "tokens": "4.5k"
   },
   {
-    "rank": 37,
+    "rank": 38,
     "label": "Muse Spark Open",
     "effort": "medium",
     "agent": "devin-cli",
@@ -1917,7 +1956,7 @@
     "tokens": "11.6k"
   },
   {
-    "rank": 37,
+    "rank": 38,
     "label": "Muse Spark Open",
     "effort": "high",
     "agent": "devin-cli",
@@ -1929,7 +1968,7 @@
     "tokens": "33.8k"
   },
   {
-    "rank": 37,
+    "rank": 38,
     "label": "Muse Spark Open",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -1941,7 +1980,7 @@
     "tokens": "44.6k"
   },
   {
-    "rank": 38,
+    "rank": 39,
     "label": "Inkling Small",
     "effort": "high",
     "agent": "devin-cli",
@@ -1953,7 +1992,7 @@
     "tokens": "13.7k"
   },
   {
-    "rank": 38,
+    "rank": 39,
     "label": "Inkling Small",
     "effort": "max",
     "agent": "devin-cli",
@@ -1965,7 +2004,7 @@
     "tokens": "39.1k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "minimal",
     "agent": "devin-cli",
@@ -1977,7 +2016,7 @@
     "tokens": "1.6k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "low",
     "agent": "devin-cli",
@@ -1989,7 +2028,7 @@
     "tokens": "3.5k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "medium",
     "agent": "devin-cli",
@@ -2001,7 +2040,7 @@
     "tokens": "7.2k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "high",
     "agent": "devin-cli",
@@ -2013,7 +2052,7 @@
     "tokens": "14.1k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "xhigh",
     "agent": "devin-cli",
@@ -2025,7 +2064,7 @@
     "tokens": "23.2k"
   },
   {
-    "rank": 39,
+    "rank": 40,
     "label": "Beam 1.0",
     "effort": "max",
     "agent": "devin-cli",
@@ -2037,7 +2076,7 @@
     "tokens": "28.0k"
   },
   {
-    "rank": 40,
+    "rank": 41,
     "label": "SWE-1.6",
     "effort": "na",
     "agent": "devin-cli",
