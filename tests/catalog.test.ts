@@ -566,7 +566,7 @@ describe("picks", () => {
     expect(uplift.find((row) => row.name === "Claude Sonnet 5.5")?.delta).toBe("+9.0");
 
     const convex = getItem("en", "library", "convex")?.evalView;
-    expect(convex?.rows).toHaveLength(43);
+    expect(convex?.rows).toHaveLength(44);
     expect(convex?.rows.map((row) => row.name).slice(0, 8)).toEqual([
       "Claude Opus 5.6",
       "Claude Fable 5.2",
@@ -577,12 +577,16 @@ describe("picks", () => {
       "Gemini 4 Neon",
       "GPT-6.1 Sol",
     ]);
-    expect(convex?.rows[0]).toMatchObject({ baseline: "96.37", rank: 1 });
+    expect(convex?.rows[0]).toMatchObject({ baseline: "96.51", rank: 1 });
     expect(convex?.rows[0]?.href).toBeUndefined();
     expect(convex?.rows[1]).toMatchObject({ name: "Claude Fable 5.2", baseline: "96.1", assisted: "99.52", rank: 2 });
     expect(convex?.rows[2]?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Mistral 5 Flash")).toMatchObject({ baseline: "67.74", rank: 25 });
     expect(convex?.rows.find((row) => row.name === "Mistral 5 Flash")?.href).toBeUndefined();
+    expect(convex?.rows.find((row) => row.name === "MiniMax M4")).toMatchObject({ baseline: "66.94", rank: 27 });
+    expect(convex?.rows.find((row) => row.name === "MiniMax M4")?.href).toBeUndefined();
+    expect(convex?.rows.find((row) => row.name === "GPT-6.3 Astra")).toMatchObject({ baseline: "91.61", rank: 4 });
+    expect(convex?.rows.find((row) => row.name === "Claude Sonnet 5.6")).toMatchObject({ baseline: "95.97", rank: 3 });
     expect(convex?.rows.find((row) => row.name === "Claude Opus 5.5")).toMatchObject({ baseline: "90.86", assisted: "98.66" });
     expect(convex?.rows[0]?.web).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Amazon Ergo")?.href).toBeUndefined();
@@ -643,7 +647,7 @@ describe("picks", () => {
     expect(archivedConvex?.evalBoard?.showWeb).toBe(true);
     expect(archivedConvex?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "95.54", assisted: "98.81" });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Fable 5.2")).toMatchObject({ baseline: "96.1", assisted: "99.52", rank: 2 });
-    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Opus 5.6")).toMatchObject({ baseline: "96.37", rank: 1 });
+    expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Claude Opus 5.6")).toMatchObject({ baseline: "96.51", rank: 1 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Argon")).toMatchObject({ baseline: "90.52", assisted: "99.19", rank: 9 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Gemini 4 Neon")).toMatchObject({ baseline: "90.78", assisted: "99.06", rank: 7 });
     expect(current?.versions?.find((version) => version.id === "124")?.evalBoard?.rows.find((row) => row.name === "Grok 4.7")).toMatchObject({ baseline: "77.42", rank: 18 });

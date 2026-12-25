@@ -430,7 +430,7 @@ export const results: Result[] = [
   fw("supabase-evals", "2026-10-30", "gpt-6-luna", 77, { arm: "assisted", effort: "medium", setting: "medium · Codex" }),
   ...nextjsBoard(),
   ...nextjsAppBoard(),
-  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-24", "124"),
+  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-25", "124"),
   ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-12-22", "124"),
   ...convexArm(convexNoRows as ConvexSource[], "baseline", "2026-11-12", "112"),
   ...convexArm(convexWithRows as ConvexSource[], "assisted", "2026-11-18", "112"),

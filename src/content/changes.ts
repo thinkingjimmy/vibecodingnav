@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-25",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 无指南**：基线是 7572f65。仍是 124 题同一哈希。有指南 38 行没改。无指南 44 行。新增没有模型页的 MiniMax M4，精确值 0.6693548387096774（显示 66.94，1 次），第 27，没有新建模型页。没有模型页的 Opus 5.6 新跑为 0.9650537634408604，仍是第 1。Sonnet 5.6 新跑为 0.9596774193548386，仍是第 3。GPT-6.3 Astra 新跑为 0.9161290322580644，仍是第 4。1214 精确值没变，次数到 6，仍是第 19。1017 新跑为 0.7048387096774194，第 21。没有日期后缀的 DeepSeek 行精确值没变，第 20。三行分开。GLM 5.4 新跑为 0.40322580645161293，第 37。Fable 精确值没变，第 2。112 题归档没改，无指南仍是 2026-11-12。不进综合分。场景前五没变。",
+      "**Convex No Guidelines**: the baseline is 7572f65. It is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines has 44 rows. New row: MiniMax M4, which has no model page, at exactly 0.6693548387096774 (display 66.94, 1 run) at #27. No model page was created. Opus 5.6, which has no model page, is a new run at 0.9650537634408604 and is still #1. Sonnet 5.6 is a new run at 0.9596774193548386 and is still #3. GPT-6.3 Astra is a new run at 0.9161290322580644 and is still #4. 1214's exact value did not change; the run count is 6 and it is still #19. 1017 is a new run at 0.7048387096774194 at #21. The undated DeepSeek row's exact value did not change, and it is #20. The three rows stay separate. GLM 5.4 is a new run at 0.40322580645161293 at #37. Fable's exact value did not change, and it is #2. The 112-task archive was not changed. No Guidelines on that archive is still 2026-11-12. Convex does not enter the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-24",
     kind: "board",
     source: "cognition.com / convex.dev",
