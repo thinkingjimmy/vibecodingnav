@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-28",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 无指南**：基线是 01b5cad。仍是 124 题同一哈希。有指南 38 行没改。无指南 45 行。新增没有模型页的 Hy4.1 flash，精确值 0.6370967741935484，和 Gemini 3.8 Flash 并列第 29，来源 Gemini 在前。它和 Hy4 flash 分开，没有新建模型页。没有模型页的 Opus 5.6 新跑为 0.965725806451613，仍是第 1。Sonnet 5.6 新跑为 0.9637096774193548，第 2。Fable 精确值没变，第 3。另外十二行也是重跑。112 题归档没改，无指南仍是 2026-11-12。不进综合分。场景前五没变。",
+      "**Convex No Guidelines**: the baseline is 01b5cad. It is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines has 45 rows. New row: Hy4.1 flash, which has no model page, at exactly 0.6370967741935484. It ties Gemini 3.8 Flash at #29, with Gemini first. It stays separate from Hy4 flash, and no model page was created. Opus 5.6, which has no model page, is a new run at 0.965725806451613 and is still #1. Sonnet 5.6 is a new run at 0.9637096774193548 at #2. Fable's exact value did not change, and it is #3. Twelve other rows are also reruns. The 112-task archive was not changed. No Guidelines on that archive is still 2026-11-12. Convex does not enter the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-25",
     kind: "board",
     source: "convex.dev",

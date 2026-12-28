@@ -9,6 +9,13 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-28
+
+### 变更
+
+- Convex 124 题有指南仍是 38 行，和上一份相同，没有改。无指南从 44 行增到 45 行。新增没有模型页的 Hy4.1 flash，精确值 0.6370967741935484（显示 63.71，2 次，2026-12-26 20:05:57 SGT）。它和 Gemini 3.8 Flash 精确值相同，两行并列第 29，来源 Gemini 在前。Hy4.1 flash 和 Hy4 flash 分开，没有新建模型页。
+- 无指南十四次重跑。没有模型页的 Claude Opus 5.6 为 0.965725806451613（显示 96.57，4 次），仍是第 1。Claude Sonnet 5.6 为 0.9637096774193548（显示 96.37，4 次），第 2。Fable 精确值没变，第 3。另外重跑了 Opus 5.5、Argon、GPT-6.2 Sol、Sonnet 5.5、Amazon Ergo、Muse Wonder、GPT-6 Luna、Hy4 flash、Mistral 5 Flash、Muse Ember 1.1、Inkling 2 Mini、Qwen4 35B A3B。112 题归档没改，无指南仍是 2026-11-12。不进场景综合分。
+
 ## 2026-12-25
 
 ### 变更
