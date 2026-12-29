@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-29",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 无指南**：基线是 0402d41。WebDev 和图片转网页公开页仍是 Cloudflare 403，11 月 13 日的快照没改。没有完整 179 行表，也没有完整 77 行表。Convex 仍是 124 题同一哈希。有指南 38 行没改。无指南仍是 45 行。Opus 5.6 原始浮点 0.9645161290322581，Sonnet 5.6 原始浮点 0.964516129032258，都是 598/620，显示 96.45，并列第 1，来源 Opus 在前。差 1 ULP，不是胜出。Fable 新跑为 0.95852534562212，仍是第 3。Neon 新跑后第 9。Hy4.1 flash 新跑后第 30，不再和 Gemini 3.8 Flash 并列。112 题归档没改，无指南仍是 2026-11-12。不进综合分。场景前五没变。",
+      "**Convex No Guidelines**: the baseline is 0402d41. The WebDev and image-to-webdev pages are still Cloudflare 403, so the Nov 13 snapshots were not changed. There was no complete 179-row table and no complete 77-row table. Convex is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines is still 45 rows. Opus 5.6 has raw float 0.9645161290322581 and Sonnet 5.6 has raw float 0.964516129032258. Both are 598/620 and display 96.45, and they share #1, with Opus first. The 1 ULP gap is not a win. Fable is a new run at 0.95852534562212 and is still #3. Neon is #9 after a new run. Hy4.1 flash is #30 after a new run and no longer ties Gemini 3.8 Flash. The 112-task archive was not changed. No Guidelines on that archive is still 2026-11-12. Convex does not enter the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-28",
     kind: "board",
     source: "convex.dev",

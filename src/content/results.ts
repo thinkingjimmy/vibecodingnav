@@ -165,16 +165,27 @@ function convexMoney(value: number) {
   return `$${value.toFixed(5).replace(/0+$/, "").replace(/\.$/, "")}`;
 }
 
+/** 124 题按通过次数和题数还原比例。原始浮点差 1 ULP 时，同一比例仍算并列。112 题归档仍按原始浮点排名。 */
+function convexSameRate(row: ConvexSource, previous: ConvexSource | undefined, version: string) {
+  if (!previous) return false;
+  if (version !== "124") return row.totalScore === previous.totalScore;
+  const runs = Math.round(row.runCount);
+  const previousRuns = Math.round(previous.runCount);
+  const passes = Math.round(row.totalScore * runs * 124);
+  const previousPasses = Math.round(previous.totalScore * previousRuns * 124);
+  return passes * previousRuns === previousPasses * runs;
+}
+
 function convexArm(rows: ConvexSource[], arm: "baseline" | "assisted", asOf: string, version: string): Result[] {
   const sorted = [...rows].sort((a, b) => b.totalScore - a.totalScore || a.sourceIndex - b.sourceIndex);
-  let last = Number.NaN;
+  let previous: ConvexSource | undefined;
   let rank = 0;
   const out: Result[] = [];
   sorted.forEach((row, index) => {
-    if (row.totalScore !== last) {
+    if (!convexSameRate(row, previous, version)) {
       rank = index + 1;
-      last = row.totalScore;
     }
+    previous = row;
     const mapped = CONVEX_MODEL[row.model];
     const runs = `${Math.round(row.runCount)} runs`;
     const score = Math.round(row.totalScore * 10000) / 100;
@@ -430,7 +441,7 @@ export const results: Result[] = [
   fw("supabase-evals", "2026-10-30", "gpt-6-luna", 77, { arm: "assisted", effort: "medium", setting: "medium · Codex" }),
   ...nextjsBoard(),
   ...nextjsAppBoard(),
-  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-28", "124"),
+  ...convexArm(convex124NoRows as ConvexSource[], "baseline", "2026-12-29", "124"),
   ...convexArm(convex124WithRows as ConvexSource[], "assisted", "2026-12-22", "124"),
   ...convexArm(convexNoRows as ConvexSource[], "baseline", "2026-11-12", "112"),
   ...convexArm(convexWithRows as ConvexSource[], "assisted", "2026-11-18", "112"),
