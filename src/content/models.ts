@@ -431,7 +431,7 @@ export const models: Model[] = [
     licenseLabel: prop,
     context: "500K",
     priceLabel: "$2 / $6",
-    summary: tx("WebDev xhigh 1640 分，名次区间 23–27。上下文 500K，短于这张榜上的 1M 档。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。Convex 无指南是另一张榜，精确值仍是 0.7741935483870968（显示 77.42，1 次，2026-12-15 23:39:07 UTC），第 18。有指南还没有这一行。", "1640 on WebDev at xhigh, rank band 23–27. 500K context, shorter than the 1M tier. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero. On the separate Convex No Guidelines board it is still exactly 0.7741935483870968 (display 77.42, 1 run, 2026-12-15 23:39:07 UTC) at #18. The With Guidelines column does not have this row yet."),
+    summary: tx("WebDev xhigh 1640 分，名次区间 23–27。上下文 500K，短于这张榜上的 1M 档。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。Convex 无指南是另一张榜，精确值 0.7701612903225806（显示 77.02，2 次，2026-12-29 16:05:11 UTC），仍是第 18。有指南还没有这一行。", "1640 on WebDev at xhigh, rank band 23–27. 500K context, shorter than the 1M tier. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero. On the separate Convex No Guidelines board it is exactly 0.7701612903225806 (display 77.02, 2 runs, 2026-12-29 16:05:11 UTC) and is still #18. The With Guidelines column does not have this row yet."),
     why: [tx("token 价格 $2 / $6。", "Token price is $2 / $6.")],
     whyNot: [tx("名次区间宽，上下文也更短。", "The rank band is wide and the context is shorter.")],
   }),

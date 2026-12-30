@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-30",
+    kind: "board",
+    source: "convex.dev",
+    text: tx(
+      "**Convex 无指南**：基线是 d496998。WebDev 公开页仍是 Cloudflare 403，11 月 13 日的快照没改。没有完整 180 行表。Convex 仍是 124 题同一哈希。有指南 38 行没改。无指南从 45 行增到 46 行。新增没有模型页的 Kimi K3.2 Flash，精确值 0.6048387096774194（显示 60.48，1 次，75/124），第 31，没有新建模型页。它和 Kimi K3.1 Pro、Kimi K3 分开。Grok 4.7 新跑为 0.7701612903225806（显示 77.02，2 次），仍是第 18。MiniMax M4 新跑为 0.6774193548387096（显示 67.74，2 次），第 24。Mistral 5 Flash 新跑为 0.6505376344086021（显示 65.05，3 次），仍是第 27。前 20 名次没变。Opus 5.6 与 Sonnet 5.6 仍都是 598/620，并列第 1。112 题归档没改，无指南仍是 2026-11-12。不进综合分。场景前五没变。",
+      "**Convex No Guidelines**: the baseline is d496998. The WebDev page is still Cloudflare 403, so the Nov 13 snapshot was not changed. There was no complete 180-row table. Convex is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines grew from 45 rows to 46. New row: Kimi K3.2 Flash, which has no model page, at exactly 0.6048387096774194 (display 60.48, 1 run, 75/124) at #31. No model page was created. It stays separate from Kimi K3.1 Pro and Kimi K3. Grok 4.7 is a new run at 0.7701612903225806 (display 77.02, 2 runs) and is still #18. MiniMax M4 is a new run at 0.6774193548387096 (display 67.74, 2 runs) at #24. Mistral 5 Flash is a new run at 0.6505376344086021 (display 65.05, 3 runs) and is still #27. The top 20 ranks did not change. Opus 5.6 and Sonnet 5.6 are still both 598/620 and share #1. The 112-task archive was not changed. No Guidelines on that archive is still 2026-11-12. Convex does not enter the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-29",
     kind: "board",
     source: "convex.dev",
