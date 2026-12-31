@@ -9,6 +9,14 @@
 
 本文件记录 VibeCodingNav（前身 AIEvalIndex）的有效迭代。最新记录置顶；尚未完成的工作留在 `docs/CURRENT.md`，只有已经落地的变化进入这里。
 
+## 2026-12-31
+
+### 变更
+
+- Supabase Evals 从 6 行增到 7 行。页面 changelog 写 Dec 29, 2026：Added Qwen 4, refreshed Kimi K3, and reran the declarative schema scenario for all models。Without skills 与 Benchmark 仍分列，名次按 Without skills。新增没有模型页的 Qwen4-35B-A3B（high，OpenCode），Without skills 71%，第 7，Benchmark 74%。没有新建模型页。
+- Without skills：Opus 5.5 仍是 90%，第 1。Grok 4.7 84%，第 2。GPT-6.1 Sol 与 Kimi K3 都是 83%，并列第 3，来源 Sol 在前。Sonnet 5.5 75%，第 5。Luna 74%，第 6。Benchmark 默认表：Opus 93%，Sonnet 86%，Grok 83%，Sol 与 Kimi 都是 81%，并列第 4，来源 Sol 在前，Luna 77%，Qwen 74%。分类分数 Build / Deploy / Investigate / Resolve 按公开表收录在说明里。不进场景综合分。
+- Convex 124 题有指南仍是 38 行，和上一份相同，没有改。无指南仍是 46 行，没有新增也没有删除。四次重跑。没有日期后缀的 DeepSeek V4.1 Flash 为 0.6935483870967742（显示 69.35，4 次，2026-12-30 12:05:40 SGT），第 20 到第 22。1017 精确值没变，第 21 到第 20。Inkling 2 Small 精确值没变，第 22 到第 21。三行分开。Muse Ember 1.1 为 0.5987903225806452（显示 59.88，4 次，2026-12-31 00:05:24 SGT），第 31。Hy4.1 flash 为 0.5786290322580645（显示 57.86，4 次，2026-12-30 12:05:42 SGT），第 32。Qwen4 35B A3B 为 0.3435483870967742（显示 34.35，5 次，2026-12-30 16:05:31 SGT），仍是第 42。前 19 名次和分数没变。Claude Opus 5.6 与 Claude Sonnet 5.6 仍都是 5 次、598/620，并列第 1。112 题归档没改，无指南仍是 2026-11-12。不进场景综合分。
+
 ## 2026-12-30
 
 ### 变更

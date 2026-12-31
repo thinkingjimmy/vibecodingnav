@@ -10,6 +10,15 @@ const tx = (zh: string, en: string): LText => ({ zh, en });
 
 export const changes: ChangeEntry[] = [
   {
+    date: "12-31",
+    kind: "board",
+    source: "supabase.com / convex.dev",
+    text: tx(
+      "**Supabase 与 Convex 无指南**：基线是 008cd62。Supabase 公开页 changelog 写 Dec 29, 2026：Added Qwen 4, refreshed Kimi K3, and reran the declarative schema scenario for all models。Without skills 与 Benchmark 分列。名次按 Without skills。7 行。新增没有模型页的 Qwen4-35B-A3B，Without skills 71%，第 7，没有新建模型页。Opus 5.5 无 Skills 仍是 90%，第 1。Grok 4.7 无 Skills 84%，第 2。GPT-6.1 Sol 与 Kimi K3 无 Skills 都是 83%，并列第 3，来源 Sol 在前。Benchmark 默认表：Opus 93%，Sonnet 86%，Grok 83%，Sol 与 Kimi 都是 81%，并列第 4，来源 Sol 在前。Convex 仍是 124 题同一哈希。有指南 38 行没改。无指南仍是 46 行。没有日期后缀的 DeepSeek V4.1 Flash 新跑为 0.6935483870967742，第 22。1017 精确值没变，第 20。Inkling 2 Small 精确值没变，第 21。三行分开。Muse Ember 1.1 新跑为 0.5987903225806452，第 31。Hy4.1 flash 新跑为 0.5786290322580645，第 32。Qwen4 35B A3B 新跑为 0.3435483870967742，仍是第 42。前 19 名次没变。Opus 5.6 与 Sonnet 5.6 仍都是 598/620，并列第 1。112 题归档没改，无指南仍是 2026-11-12。两张框架榜都不进综合分。场景前五没变。",
+      "**Supabase and Convex No Guidelines**: the baseline is 008cd62. The Supabase page changelog says Dec 29, 2026: Added Qwen 4, refreshed Kimi K3, and reran the declarative schema scenario for all models. Without skills and Benchmark stay in separate columns. Rank follows Without skills. There are 7 rows. New row: Qwen4-35B-A3B, which has no model page, at 71% without skills, #7. No model page was created. Opus 5.5 is still 90% without skills at #1. Grok 4.7 is 84% without skills at #2. GPT-6.1 Sol and Kimi K3 are both 83% without skills and share #3, with Sol first. The default Benchmark table: Opus 93%, Sonnet 86%, Grok 83%, and Sol and Kimi both 81%, sharing #4, with Sol first. Convex is still the same 124-task hash. With Guidelines stays at 38 rows and was not changed. No Guidelines is still 46 rows. The undated DeepSeek V4.1 Flash row is a new run at 0.6935483870967742, #22. 1017's exact value did not change, and it is #20. Inkling 2 Small's exact value did not change, and it is #21. The three rows stay separate. Muse Ember 1.1 is a new run at 0.5987903225806452, #31. Hy4.1 flash is a new run at 0.5786290322580645, #32. Qwen4 35B A3B is a new run at 0.3435483870967742 and is still #42. The top 19 ranks did not change. Opus 5.6 and Sonnet 5.6 are still both 598/620 and share #1. The 112-task archive was not changed. No Guidelines on that archive is still 2026-11-12. Neither framework board enters the composite. The scenario top fives did not change.",
+    ),
+  },
+  {
     date: "12-30",
     kind: "board",
     source: "convex.dev",

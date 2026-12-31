@@ -558,12 +558,20 @@ describe("picks", () => {
 
   it("keeps framework eval arms as separate scores", () => {
     const board = getItem("zh", "library", "supabase")?.evalView;
+    expect(board?.rows).toHaveLength(7);
     expect(board?.rows[0]).toMatchObject({ name: "Claude Opus 5.5", baseline: "90.0", rank: 1 });
+    expect(board?.rows[1]).toMatchObject({ name: "Grok 4.7", baseline: "84.0", rank: 2 });
+    expect(board?.rows[2]).toMatchObject({ name: "GPT-6.1 Sol", baseline: "83.0", rank: 3 });
+    expect(board?.rows[3]).toMatchObject({ name: "Kimi K3", baseline: "83.0", rank: 3 });
+    expect(board?.rows.find((row) => row.name === "Qwen4-35B-A3B")).toMatchObject({ baseline: "71.0", assisted: "74.0", rank: 7 });
+    expect(board?.rows.find((row) => row.name === "Qwen4-35B-A3B")?.href).toBeUndefined();
     const uplift = getItem("zh", "skill", "supabase-skills")?.evalView?.rows ?? [];
     expect(uplift.find((row) => row.name === "Claude Opus 5.5")?.delta).toBe("+3.0");
-    expect(uplift.find((row) => row.name === "GPT-6.1 Sol")?.delta).toBe("+3.0");
+    expect(uplift.find((row) => row.name === "GPT-6.1 Sol")?.delta).toBe("−2.0");
+    expect(uplift.find((row) => row.name === "Kimi K3")?.delta).toBe("−2.0");
     expect(uplift.find((row) => row.name === "Grok 4.7")?.delta).toBe("−1.0");
-    expect(uplift.find((row) => row.name === "Claude Sonnet 5.5")?.delta).toBe("+9.0");
+    expect(uplift.find((row) => row.name === "Claude Sonnet 5.5")?.delta).toBe("+11.0");
+    expect(uplift.find((row) => row.name === "Qwen4-35B-A3B")?.delta).toBe("+3.0");
 
     const convex = getItem("en", "library", "convex")?.evalView;
     expect(convex?.rows).toHaveLength(46);
@@ -586,9 +594,9 @@ describe("picks", () => {
     expect(convex?.rows.find((row) => row.name === "Mistral 5 Flash")?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "MiniMax M4")).toMatchObject({ baseline: "67.74", rank: 24 });
     expect(convex?.rows.find((row) => row.name === "MiniMax M4")?.href).toBeUndefined();
-    expect(convex?.rows.find((row) => row.name === "Kimi K3.2 Flash")).toMatchObject({ baseline: "60.48", rank: 31 });
+    expect(convex?.rows.find((row) => row.name === "Kimi K3.2 Flash")).toMatchObject({ baseline: "60.48", rank: 30 });
     expect(convex?.rows.find((row) => row.name === "Kimi K3.2 Flash")?.href).toBeUndefined();
-    expect(convex?.rows.find((row) => row.name === "Hy4.1 flash")).toMatchObject({ baseline: "61.83", rank: 30 });
+    expect(convex?.rows.find((row) => row.name === "Hy4.1 flash")).toMatchObject({ baseline: "57.86", rank: 32 });
     expect(convex?.rows.find((row) => row.name === "Hy4.1 flash")?.href).toBeUndefined();
     expect(convex?.rows.find((row) => row.name === "Gemini 3.8 Flash")).toMatchObject({ baseline: "63.71", rank: 29 });
     expect(convex?.rows.find((row) => row.name === "Hy4 flash")).toMatchObject({ baseline: "67.02", rank: 26 });

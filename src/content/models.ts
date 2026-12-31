@@ -111,8 +111,8 @@ export const models: Model[] = [
     priceLabel: "$2 / $10",
     headlines: ["android-bench", "sudo-l7", "lmarena-webdev"],
     summary: tx(
-      "Android Bench 2.0 长程第 1（40.0%，max，claude-code）。sudo L7 第 3（50.6% Adaptive/Max）。没有模型页的 Claude Opus 5.6 以 52.8% 居首，Fable 5.2 是 52.2%，第 2。WebDev 第三，1772 分（xHigh）。Supabase 无 Skills 第 5（77%），有 Skills 86%。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。",
-      "First on Android Bench 2.0 long-horizon at 40.0% (max, claude-code). 3rd on sudo L7 at 50.6% Adaptive/Max. Claude Opus 5.6, which has no model page, leads at 52.8%. Fable 5.2 is 52.2% at #2. Third on WebDev at 1772 (xHigh). 5th on Supabase without skills at 77%, 86% with skills. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero.",
+      "Android Bench 2.0 长程第 1（40.0%，max，claude-code）。sudo L7 第 3（50.6% Adaptive/Max）。没有模型页的 Claude Opus 5.6 以 52.8% 居首，Fable 5.2 是 52.2%，第 2。WebDev 第三，1772 分（xHigh）。Supabase 无 Skills 第 5（75%），有 Skills 86%。Next.js 全应用 pass@1 是另一张榜。页面日期 December 22，口径改成 Next.js 16.5 共同任务，这一行不在新表里，不是 0 分。",
+      "First on Android Bench 2.0 long-horizon at 40.0% (max, claude-code). 3rd on sudo L7 at 50.6% Adaptive/Max. Claude Opus 5.6, which has no model page, leads at 52.8%. Fable 5.2 is 52.2% at #2. Third on WebDev at 1772 (xHigh). 5th on Supabase without skills at 75%, 86% with skills. On the separate Next.js full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. This row is not on that new table. That is not a zero.",
     ),
     why: [
       tx("Android 长程第一；sudo L7 第 3。做前端时比 Opus 少 44 分（1772 对 1816），价格是一半。", "Leads Android long-horizon and is 3rd on sudo L7. For frontend, 44 fewer WebDev points than Opus (1772 vs 1816) at half the price."),
@@ -120,7 +120,7 @@ export const models: Model[] = [
     whyNot: [
       tx("Android 长程平均耗时 70.7 小时、成本约 $1575。", "Android long-horizon averages 70.7 hours and about $1575."),
       tx("Terminal-Bench 单次跑分 $7.3k，比第一名的 $4.7k 还贵。", "A Terminal-Bench run costs $7.3k, more than the leader's $4.7k."),
-      tx("Supabase 无 Skills 基线落后 Opus（77% vs 90%）。", "Trails Opus on the Supabase no-skills baseline (77% vs 90%)."),
+      tx("Supabase 无 Skills 基线落后 Opus（75% vs 90%）。", "Trails Opus on the Supabase no-skills baseline (75% vs 90%)."),
     ],
   }),
   model({
@@ -134,8 +134,8 @@ export const models: Model[] = [
     priceLabel: "$2 / $10",
     headlines: ["android-bench", "sudo-l7"],
     summary: tx(
-      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 10，33.9%。分数没变。Convex 有指南仍是 98.39，现在单独第 5。没有模型页的 GPT-6.3 Astra 重跑后是 97.98，第 6，不再并列。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 第 4（78%），有 Skills 81%。",
-      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 10th on sudo L7 at 33.9%. The score did not change. With Guidelines on Convex is still 98.39 and is now #5 alone. GPT-6.3 Astra, which has no model page, reran to 97.98 at #6, so the tie is gone. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. 4th on Supabase without skills at 78%, 81% with skills.",
+      "Terminal-Bench 并列第 3，58.2%，跑分成本 $634.24。sudo L7 第 10，33.9%。分数没变。Convex 有指南仍是 98.39，现在单独第 5。没有模型页的 GPT-6.3 Astra 重跑后是 97.98，第 6，不再并列。Android Bench 2.0 长程第 6，29.3%（max，codex）。分数没变。Supabase 无 Skills 与 Kimi K3 都是 83%，并列第 3，来源 Sol 在前。有 Skills 与 Kimi K3 都是 81%，并列第 4，来源 Sol 在前。",
+      "Ties for 3rd on Terminal-Bench at 58.2% and $634.24 a run. 10th on sudo L7 at 33.9%. The score did not change. With Guidelines on Convex is still 98.39 and is now #5 alone. GPT-6.3 Astra, which has no model page, reran to 97.98 at #6, so the tie is gone. 6th on Android Bench 2.0 long-horizon at 29.3% (max, codex). The score did not change. On Supabase without skills it ties Kimi K3 at 83% for #3, with Sol first. With skills it ties Kimi K3 at 81% for #4, with Sol first.",
     ),
     why: [tx("全栈、脚本和 Android 长程更看成本时，它是更划算的一档。", "When full-stack, scripting, or Android long-horizon work cares about cost, this is the cheaper tier.")],
     whyNot: [tx("不是任何一张活跃榜的第一名。纯前端 Opus 与 Sonnet 仍然更高。", "It is not first on an active board. Opus and Sonnet still score higher for frontend.")],
@@ -658,14 +658,14 @@ export const models: Model[] = [
     license: "proprietary",
     licenseLabel: prop,
     summary: tx(
-      "Next.js pass@4 当前榜第 12（high）86%，与 Kimi K3 并列，来源 Luna 在前。有 AGENTS.md 为 96%。全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，4%，Codex，与 DeepSeek V4.1 Flash 并列第 7，来源 DeepSeek 在前，成本 $0.10，CI 1%–14%。不能和上一份 16.5.1 快照相减。Supabase 无 Skills 第 6（70%），有 Skills 77%。Android 长程第 22（default），10.7%，跑分成本 $5.3。",
-      "12th on the current Next.js pass@4 board at high with 86%, tied with Kimi K3 and listed first. 96% with AGENTS.md. On the separate full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is 4% with Codex, sharing #7 with DeepSeek V4.1 Flash, and the source lists DeepSeek first. Cost is $0.10, CI 1%–14%. That score is not subtracted from the previous 16.5.1 snapshot. 6th on Supabase without skills at 70%, 77% with skills. 22nd on the Android long board (default) at 10.7%, run cost $5.3.",
+      "Next.js pass@4 当前榜第 12（high）86%，与 Kimi K3 并列，来源 Luna 在前。有 AGENTS.md 为 96%。全应用 pass@1 是另一张榜，页面日期 December 22，口径是 Next.js 16.5 共同任务，4%，Codex，与 DeepSeek V4.1 Flash 并列第 7，来源 DeepSeek 在前，成本 $0.10，CI 1%–14%。不能和上一份 16.5.1 快照相减。Supabase 无 Skills 第 6（74%），有 Skills 77%。没有模型页的 Qwen4-35B-A3B 无 Skills 是 71%，第 7。Android 长程第 22（default），10.7%，跑分成本 $5.3。",
+      "12th on the current Next.js pass@4 board at high with 86%, tied with Kimi K3 and listed first. 96% with AGENTS.md. On the separate full-app pass@1 board, dated December 22, the scope is the Next.js 16.5 common tasks. It is 4% with Codex, sharing #7 with DeepSeek V4.1 Flash, and the source lists DeepSeek first. Cost is $0.10, CI 1%–14%. That score is not subtracted from the previous 16.5.1 snapshot. 6th on Supabase without skills at 74%, 77% with skills. Qwen4-35B-A3B, which has no model page, is 71% without skills at #7. 22nd on the Android long board (default) at 10.7%, run cost $5.3.",
     ),
     why: [
       tx("Next.js 基线 86%，成本 $0.011。有 AGENTS.md 为 96%。", "Next.js baseline is 86% at $0.011. With AGENTS.md it is 96%."),
       tx("长程跑分成本 $5.3，是 Android 这张榜上最低的一档。", "A $5.3 long-horizon run, the lowest cost on the Android board."),
     ],
-    whyNot: [tx("Android 通过率 10.7%；Supabase 无 Skills 仍是公开榜最后。复杂多模块工作不要让它单挑。", "Android pass rate 10.7%; still last on the public Supabase no-skills board. Do not leave multi-module work to it alone.")],
+    whyNot: [tx("Android 通过率 10.7%；Supabase 无 Skills 是 74%，第 6。复杂多模块工作不要让它单挑。", "Android pass rate 10.7%; Supabase without skills is 74% at #6. Do not leave multi-module work to it alone.")],
   }),
   model({
     slug: "claude-sonnet-5",
